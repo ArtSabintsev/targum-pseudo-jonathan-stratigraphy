@@ -1,0 +1,659 @@
+{
+  "corpus_provenance": "ETCBC/CAL Targum XML Corpus 2026-11-25 (DOI: 10.5281/zenodo.24637153)",
+  "aligned_pentateuch_verses": 5822,
+  "stratum_counts": {
+    "S1_shared_palestinian": 552,
+    "S0_literal_or_minor": 4741,
+    "S2_true_unique_tgpsj": 529
+  },
+  "s1_palestinian_witness_sources": {
+    "neofiti_1": 456,
+    "fragment_targum": 73,
+    "cairo_genizah": 23
+  },
+  "s1_total_residual_lexemes": 15733,
+  "s2_total_residual_lexemes": 14920,
+  "test_1a_diplomatic_s2_minus_s1": {
+    "pure_ljla_per_100": {
+      "n_a": 529,
+      "n_b": 552,
+      "mean_a": 1.7132,
+      "mean_b": 1.3711,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.342,
+      "ratio_a_over_b": 1.249,
+      "cohens_d": 0.1072,
+      "perm_p": 0.076392,
+      "mannwhitney_p": 0.01173
+    },
+    "pure_jpa_per_100": {
+      "n_a": 529,
+      "n_b": 552,
+      "mean_a": 1.3659,
+      "mean_b": 1.717,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.3511,
+      "ratio_a_over_b": 0.796,
+      "cohens_d": -0.1195,
+      "perm_p": 0.050895,
+      "mannwhitney_p": 0.017
+    },
+    "arum_per_100": {
+      "n_a": 529,
+      "n_b": 552,
+      "mean_a": 0.6739,
+      "mean_b": 1.3733,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.6994,
+      "ratio_a_over_b": 0.491,
+      "cohens_d": -0.2985,
+      "perm_p": 0.0001,
+      "mannwhitney_p": 9.596e-07
+    },
+    "sla_per_100": {
+      "n_a": 529,
+      "n_b": 552,
+      "mean_a": 0.3641,
+      "mean_b": 0.2991,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.0649,
+      "ratio_a_over_b": 1.217,
+      "cohens_d": 0.0511,
+      "perm_p": 0.39686,
+      "mannwhitney_p": 0.7127
+    },
+    "emphatic_noun_share": {
+      "n_a": 400,
+      "n_b": 410,
+      "mean_a": 0.8778,
+      "mean_b": 0.8755,
+      "median_a": 1.0,
+      "median_b": 1.0,
+      "diff_a_minus_b": 0.0023,
+      "ratio_a_over_b": 1.003,
+      "cohens_d": 0.0126,
+      "perm_p": 0.868113,
+      "mannwhitney_p": 0.6838
+    }
+  },
+  "test_1a_by_book": {
+    "Genesis": {
+      "n_s1": 147,
+      "n_s2": 159,
+      "s1_pure_ljla": 0.8975,
+      "s2_pure_ljla": 0.9612,
+      "s1_pure_jpa": 2.6715,
+      "s2_pure_jpa": 2.0403,
+      "s1_arum": 1.4806,
+      "s2_arum": 0.7811
+    },
+    "Exodus": {
+      "n_s1": 121,
+      "n_s2": 110,
+      "s1_pure_ljla": 1.6466,
+      "s2_pure_ljla": 1.9584,
+      "s1_pure_jpa": 1.7635,
+      "s2_pure_jpa": 1.3894,
+      "s1_arum": 1.4662,
+      "s2_arum": 0.7664
+    },
+    "Leviticus": {
+      "n_s1": 50,
+      "n_s2": 60,
+      "s1_pure_ljla": 2.3046,
+      "s2_pure_ljla": 2.3492,
+      "s1_pure_jpa": 1.213,
+      "s2_pure_jpa": 0.5635,
+      "s1_arum": 1.1749,
+      "s2_arum": 0.409
+    },
+    "Numbers": {
+      "n_s1": 112,
+      "n_s2": 110,
+      "s1_pure_ljla": 0.8737,
+      "s2_pure_ljla": 1.6425,
+      "s1_pure_jpa": 0.996,
+      "s2_pure_jpa": 1.1486,
+      "s1_arum": 0.872,
+      "s2_arum": 0.4718
+    },
+    "Deuteronomy": {
+      "n_s1": 122,
+      "n_s2": 90,
+      "s1_pure_ljla": 1.7427,
+      "s2_pure_ljla": 2.4044,
+      "s1_pure_jpa": 1.3892,
+      "s2_pure_jpa": 0.9462,
+      "s1_arum": 1.6933,
+      "s2_arum": 0.7954
+    }
+  },
+  "test_1b_lobo_closed_class_overall_auroc": 0.593,
+  "test_1b_lobo_by_heldout_book": {
+    "Genesis": {
+      "n_test": 306,
+      "n_s1": 147,
+      "n_s2": 159,
+      "closed_class_auroc": 0.5922
+    },
+    "Exodus": {
+      "n_test": 231,
+      "n_s1": 121,
+      "n_s2": 110,
+      "closed_class_auroc": 0.5776
+    },
+    "Leviticus": {
+      "n_test": 110,
+      "n_s1": 50,
+      "n_s2": 60,
+      "closed_class_auroc": 0.4987
+    },
+    "Numbers": {
+      "n_test": 222,
+      "n_s1": 112,
+      "n_s2": 110,
+      "closed_class_auroc": 0.621
+    },
+    "Deuteronomy": {
+      "n_test": 212,
+      "n_s1": 122,
+      "n_s2": 90,
+      "closed_class_auroc": 0.6451
+    }
+  },
+  "top_s2_closed_class_lexemes": [
+    [
+      "dj_prep w_conj",
+      1.332
+    ],
+    [
+      "hjk_advb",
+      1.203
+    ],
+    [
+      ">pjlw_conj",
+      1.107
+    ],
+    [
+      "dj_conj jt_prep",
+      1.087
+    ],
+    [
+      ">w_conj",
+      1.086
+    ],
+    [
+      "w_conj b_prep",
+      1.081
+    ],
+    [
+      "mvwl_prep",
+      1.055
+    ],
+    [
+      "mk>_advb",
+      0.998
+    ],
+    [
+      "w_conj tmh_advb",
+      0.864
+    ],
+    [
+      "w_conj l_prep",
+      0.83
+    ],
+    [
+      "mn_prep w_conj",
+      0.828
+    ],
+    [
+      "l_prep >lhn_conj",
+      0.787
+    ],
+    [
+      "tmh_advb dj_prep",
+      0.785
+    ],
+    [
+      "qwbl_prep dj_conj",
+      0.77
+    ],
+    [
+      "dj_conj kd_conj",
+      0.768
+    ],
+    [
+      "hw>_pron dj_prep",
+      0.757
+    ],
+    [
+      "hhw>_pron",
+      0.729
+    ],
+    [
+      "w_conj <d_prep",
+      0.721
+    ],
+    [
+      "dj_conj dj_conj",
+      0.715
+    ],
+    [
+      "<l_prep <l_prep",
+      0.712
+    ]
+  ],
+  "top_s1_closed_class_lexemes": [
+    [
+      ">rwm_conj",
+      -1.582
+    ],
+    [
+      ">n_conj",
+      -1.407
+    ],
+    [
+      "h>_intj",
+      -1.238
+    ],
+    [
+      "qdm_prep",
+      -1.227
+    ],
+    [
+      "l_prep tmh_advb",
+      -1.03
+    ],
+    [
+      "l_prep mn_prep",
+      -0.999
+    ],
+    [
+      "mh_pron dj_conj",
+      -0.939
+    ],
+    [
+      "bzmn_prep dj_conj",
+      -0.892
+    ],
+    [
+      "mh_pron",
+      -0.892
+    ],
+    [
+      "hnwn_pron b_prep",
+      -0.877
+    ],
+    [
+      "mn_prep >rwm_conj",
+      -0.847
+    ],
+    [
+      "b_prep dj_conj",
+      -0.842
+    ],
+    [
+      "hnwn_pron l_prep",
+      -0.84
+    ],
+    [
+      ">nh_pron",
+      -0.832
+    ],
+    [
+      "hjk_prep",
+      -0.823
+    ],
+    [
+      "hnwn_pron",
+      -0.821
+    ],
+    [
+      "dj_conj w_conj",
+      -0.819
+    ],
+    [
+      "l_prep dj_prep",
+      -0.807
+    ],
+    [
+      "dj_prep hw>_pron",
+      -0.805
+    ],
+    [
+      "b_prep hdn_pron",
+      -0.796
+    ]
+  ],
+  "test_1c_head_to_head_neofiti_genizah_tgpsj": {
+    "n_paired_s1_verses_with_neofiti": 506,
+    "cairo_genizah_ground_truth": {
+      "n_major_expansion_verses": 297,
+      "mean_pure_ljla_per_100": 1.9303,
+      "mean_pure_jpa_per_100": 1.897,
+      "mean_arum_per_100": 2.2503
+    },
+    "neofiti1_on_s1_mean_pure_ljla": 0.9792,
+    "tgpsj_on_same_s1_mean_pure_ljla": 1.3433,
+    "tgpsj_on_s2_unique_mean_pure_ljla": 1.7132,
+    "wilcoxon_psj_vs_neo_ljla_p": 0.0007331,
+    "neofiti1_on_s1_mean_pure_jpa": 1.4786,
+    "tgpsj_on_same_s1_mean_pure_jpa": 1.7423,
+    "wilcoxon_psj_vs_neo_jpa_p": 0.01738,
+    "neofiti1_on_s1_mean_arum": 1.5027,
+    "tgpsj_on_same_s1_mean_arum": 1.3701,
+    "wilcoxon_psj_vs_neo_arum_p": 0.3151
+  },
+  "test_1d_mortensen_priestly_test": {
+    "pure_ljla_lev_num_minus_gen_exod": {
+      "n_a": 170,
+      "n_b": 269,
+      "mean_a": 1.8919,
+      "mean_b": 1.369,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.523,
+      "ratio_a_over_b": 1.382,
+      "cohens_d": 0.1642,
+      "perm_p": 0.09639,
+      "mannwhitney_p": 0.4113
+    },
+    "pure_jpa_lev_num_minus_gen_exod": {
+      "n_a": 170,
+      "n_b": 269,
+      "mean_a": 0.9421,
+      "mean_b": 1.7741,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.832,
+      "ratio_a_over_b": 0.531,
+      "cohens_d": -0.3003,
+      "perm_p": 0.0025,
+      "mannwhitney_p": 0.004311
+    },
+    "arum_lev_num_minus_gen_exod": {
+      "n_a": 170,
+      "n_b": 269,
+      "mean_a": 0.4496,
+      "mean_b": 0.7751,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.3255,
+      "ratio_a_over_b": 0.58,
+      "cohens_d": -0.187,
+      "perm_p": 0.057594,
+      "mannwhitney_p": 0.09188
+    }
+  },
+  "test_1e_neofiti_purified_dual_model": {
+    "n_old_s2_audited_verses_moved_to_s1_by_neofiti": 16,
+    "moved_to_s1_examples": [
+      {
+        "ref": "Deuteronomy 25:9",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.25,
+        "old_label": "EARLY_2T_TANNAITIC"
+      },
+      {
+        "ref": "Deuteronomy 5:17",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.895,
+        "old_label": "UNIQUE_OR_UNCERTAIN"
+      },
+      {
+        "ref": "Deuteronomy 5:18",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.714,
+        "old_label": "UNIQUE_OR_UNCERTAIN"
+      },
+      {
+        "ref": "Exodus 13:17",
+        "pal_source": "fragment_targum",
+        "pal_overlap": 0.625,
+        "old_label": "EARLY_2T_TANNAITIC"
+      },
+      {
+        "ref": "Exodus 20:13",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.9,
+        "old_label": "UNIQUE_OR_UNCERTAIN"
+      },
+      {
+        "ref": "Exodus 20:14",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.85,
+        "old_label": "UNIQUE_OR_UNCERTAIN"
+      },
+      {
+        "ref": "Exodus 20:2",
+        "pal_source": "fragment_targum",
+        "pal_overlap": 0.783,
+        "old_label": "DISAGREE"
+      },
+      {
+        "ref": "Exodus 20:3",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.811,
+        "old_label": "DISAGREE"
+      },
+      {
+        "ref": "Genesis 25:21",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.36,
+        "old_label": "CLASSICAL_AMORAIC"
+      },
+      {
+        "ref": "Genesis 27:41",
+        "pal_source": "neofiti_1",
+        "pal_overlap": 0.828,
+        "old_label": "CLASSICAL_AMORAIC"
+      }
+    ],
+    "purified_s2_vs_s1_by_era": {
+      "EARLY_2T_TANNAITIC": {
+        "n_a": 10,
+        "n_b": 552,
+        "mean_a": 2.0611,
+        "mean_b": 1.3711,
+        "median_a": 0.6411,
+        "median_b": 0.0,
+        "diff_a_minus_b": 0.6899,
+        "ratio_a_over_b": 1.503,
+        "cohens_d": 0.2209,
+        "perm_p": 0.488051,
+        "mannwhitney_p": 0.09821
+      },
+      "CLASSICAL_AMORAIC": {
+        "n_a": 19,
+        "n_b": 552,
+        "mean_a": 1.427,
+        "mean_b": 1.3711,
+        "median_a": 1.6667,
+        "median_b": 0.0,
+        "diff_a_minus_b": 0.0559,
+        "ratio_a_over_b": 1.041,
+        "cohens_d": 0.0182,
+        "perm_p": 0.939406,
+        "mannwhitney_p": 0.001055
+      },
+      "LATE_PRE_GEONIC": {
+        "n_a": 13,
+        "n_b": 552,
+        "mean_a": 1.0588,
+        "mean_b": 1.3711,
+        "median_a": 1.1561,
+        "median_b": 0.0,
+        "diff_a_minus_b": -0.3123,
+        "ratio_a_over_b": 0.772,
+        "cohens_d": -0.101,
+        "perm_p": 0.729227,
+        "mannwhitney_p": 0.02844
+      },
+      "UNIQUE_OR_UNCERTAIN": {
+        "n_a": 6,
+        "n_b": 552,
+        "mean_a": 1.6971,
+        "mean_b": 1.3711,
+        "median_a": 2.1391,
+        "median_b": 0.0,
+        "diff_a_minus_b": 0.3259,
+        "ratio_a_over_b": 1.238,
+        "cohens_d": 0.1048,
+        "perm_p": 0.784122,
+        "mannwhitney_p": 0.05793
+      }
+    },
+    "purified_LATE_minus_EARLY": {
+      "n_a": 13,
+      "n_b": 10,
+      "mean_a": 1.0588,
+      "mean_b": 2.0611,
+      "median_a": 1.1561,
+      "median_b": 0.6411,
+      "diff_a_minus_b": -1.0022,
+      "ratio_a_over_b": 0.514,
+      "cohens_d": -0.4378,
+      "perm_p": 0.358864,
+      "mannwhitney_p": 0.8461
+    }
+  },
+  "lexeme_rates_per_1k": {
+    "ARUM:>RWM": {
+      "s1_count": 165,
+      "s2_count": 87,
+      "s1_per_1k": 10.488,
+      "s2_per_1k": 5.831,
+      "ratio_s2_over_s1": 0.56
+    },
+    "JPA:BGJN": {
+      "s1_count": 42,
+      "s2_count": 39,
+      "s1_per_1k": 2.67,
+      "s2_per_1k": 2.614,
+      "ratio_s2_over_s1": 0.98
+    },
+    "JPA:HLJN": {
+      "s1_count": 11,
+      "s2_count": 5,
+      "s1_per_1k": 0.699,
+      "s2_per_1k": 0.335,
+      "ratio_s2_over_s1": 0.49
+    },
+    "JPA:KDW": {
+      "s1_count": 47,
+      "s2_count": 30,
+      "s1_per_1k": 2.987,
+      "s2_per_1k": 2.011,
+      "ratio_s2_over_s1": 0.67
+    },
+    "JPA:QWMJ": {
+      "s1_count": 12,
+      "s2_count": 4,
+      "s1_per_1k": 0.763,
+      "s2_per_1k": 0.268,
+      "ratio_s2_over_s1": 0.36
+    },
+    "JPA:SGJ": {
+      "s1_count": 12,
+      "s2_count": 10,
+      "s1_per_1k": 0.763,
+      "s2_per_1k": 0.67,
+      "ratio_s2_over_s1": 0.88
+    },
+    "JPA:VLJ": {
+      "s1_count": 5,
+      "s2_count": 10,
+      "s1_per_1k": 0.318,
+      "s2_per_1k": 0.67,
+      "ratio_s2_over_s1": 2.08
+    },
+    "JPA:XMJ": {
+      "s1_count": 123,
+      "s2_count": 86,
+      "s1_per_1k": 7.818,
+      "s2_per_1k": 5.764,
+      "ratio_s2_over_s1": 0.74
+    },
+    "JPA:Z<JR": {
+      "s1_count": 5,
+      "s2_count": 5,
+      "s1_per_1k": 0.318,
+      "s2_per_1k": 0.335,
+      "ratio_s2_over_s1": 1.05
+    },
+    "LJLA:<JLWJ": {
+      "s1_count": 16,
+      "s2_count": 27,
+      "s1_per_1k": 1.017,
+      "s2_per_1k": 1.81,
+      "ratio_s2_over_s1": 1.77
+    },
+    "LJLA:>PJLW": {
+      "s1_count": 1,
+      "s2_count": 11,
+      "s1_per_1k": 0.064,
+      "s2_per_1k": 0.737,
+      "ratio_s2_over_s1": 10.16
+    },
+    "LJLA:BGLL": {
+      "s1_count": 34,
+      "s2_count": 25,
+      "s1_per_1k": 2.161,
+      "s2_per_1k": 1.676,
+      "ratio_s2_over_s1": 0.78
+    },
+    "LJLA:HJK": {
+      "s1_count": 51,
+      "s2_count": 52,
+      "s1_per_1k": 3.242,
+      "s2_per_1k": 3.485,
+      "ratio_s2_over_s1": 1.07
+    },
+    "LJLA:HJKMH": {
+      "s1_count": 25,
+      "s2_count": 26,
+      "s1_per_1k": 1.589,
+      "s2_per_1k": 1.743,
+      "ratio_s2_over_s1": 1.1
+    },
+    "LJLA:HKDJN": {
+      "s1_count": 18,
+      "s2_count": 14,
+      "s1_per_1k": 1.144,
+      "s2_per_1k": 0.938,
+      "ratio_s2_over_s1": 0.82
+    },
+    "LJLA:MN_JD": {
+      "s1_count": 9,
+      "s2_count": 31,
+      "s1_per_1k": 0.572,
+      "s2_per_1k": 2.078,
+      "ratio_s2_over_s1": 3.59
+    },
+    "LJLA:MVWL": {
+      "s1_count": 25,
+      "s2_count": 54,
+      "s1_per_1k": 1.589,
+      "s2_per_1k": 3.619,
+      "ratio_s2_over_s1": 2.27
+    },
+    "SLA:>P": {
+      "s1_count": 10,
+      "s2_count": 8,
+      "s1_per_1k": 0.636,
+      "s2_per_1k": 0.536,
+      "ratio_s2_over_s1": 0.85
+    },
+    "SLA:BRM": {
+      "s1_count": 34,
+      "s2_count": 33,
+      "s1_per_1k": 2.161,
+      "s2_per_1k": 2.212,
+      "ratio_s2_over_s1": 1.02
+    }
+  }
+}
