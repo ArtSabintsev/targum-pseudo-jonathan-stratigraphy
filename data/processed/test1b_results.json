@@ -1,0 +1,4915 @@
+{
+  "test_1a_pure_morphosyntactic_s2_minus_s1": {
+    "pure_ljla_grammar_s2_minus_s1": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 1.0448,
+      "mean_b": 0.2936,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.7512,
+      "cohens_d": 0.3083,
+      "perm_p_two_sided": 0.0001,
+      "mannwhitney_p": 9.508e-05
+    },
+    "pure_jpa_non_arum_s2_minus_s1": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 1.8362,
+      "mean_b": 1.6599,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.1763,
+      "cohens_d": 0.0551,
+      "perm_p_two_sided": 0.482052,
+      "mannwhitney_p": 0.4156
+    }
+  },
+  "inter_rater_n": 80,
+  "inter_rater_raw_agreement": 0.775,
+  "inter_rater_cohens_kappa": 0.6991,
+  "antigravity_counts": {
+    "CLASSICAL_AMORAIC": 24,
+    "EARLY_2T_TANNAITIC": 21,
+    "UNIQUE_OR_UNCERTAIN": 15,
+    "LATE_PRE_GEONIC": 20
+  },
+  "grok_counts": {
+    "CLASSICAL_AMORAIC": 21,
+    "EARLY_2T_TANNAITIC": 20,
+    "UNIQUE_OR_UNCERTAIN": 18,
+    "LATE_PRE_GEONIC": 21
+  },
+  "consensus_pre_challenge_counts": {
+    "CLASSICAL_AMORAIC": 18,
+    "EARLY_2T_TANNAITIC": 17,
+    "UNIQUE_OR_UNCERTAIN": 11,
+    "DISAGREE": 18,
+    "LATE_PRE_GEONIC": 16
+  },
+  "final_post_challenge_counts": {
+    "CLASSICAL_AMORAIC": 21,
+    "EARLY_2T_TANNAITIC": 15,
+    "UNIQUE_OR_UNCERTAIN": 12,
+    "DISAGREE": 18,
+    "LATE_PRE_GEONIC": 14
+  },
+  "test_1b_final_LATE_minus_EARLY": {
+    "pure_ljla_per_100w": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 1.5063,
+      "mean_b": 0.9214,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.5849,
+      "cohens_d": 0.2657,
+      "perm_p_two_sided": 0.533447,
+      "mannwhitney_p": 0.8219
+    },
+    "pure_jpa_non_arum_per_100w": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 0.8603,
+      "mean_b": 1.0874,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.2271,
+      "cohens_d": -0.165,
+      "perm_p_two_sided": 0.657234,
+      "mannwhitney_p": 0.7925
+    },
+    "full_ljla_per_100w": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 1.5087,
+      "mean_b": 1.6467,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.138,
+      "cohens_d": -0.0556,
+      "perm_p_two_sided": 0.886311,
+      "mannwhitney_p": 0.867
+    },
+    "full_jpa_per_100w": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 1.5136,
+      "mean_b": 1.9919,
+      "median_a": 1.3487,
+      "median_b": 2.1978,
+      "diff_a_minus_b": -0.4783,
+      "cohens_d": -0.2534,
+      "perm_p_two_sided": 0.49935,
+      "mannwhitney_p": 0.5869
+    },
+    "hebraism_per_100w": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 0.0,
+      "mean_b": 0.6664,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.6664,
+      "cohens_d": -0.6795,
+      "perm_p_two_sided": 0.085591,
+      "mannwhitney_p": 0.04535
+    },
+    "greek_per_100w": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 0.0,
+      "mean_b": 0.0901,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.0901,
+      "cohens_d": -0.3586,
+      "perm_p_two_sided": 1.0,
+      "mannwhitney_p": 0.3697
+    },
+    "residual_len": {
+      "n_a": 14,
+      "n_b": 15,
+      "mean_a": 55.6429,
+      "mean_b": 50.5333,
+      "median_a": 56.0,
+      "median_b": 42.0,
+      "diff_a_minus_b": 5.1095,
+      "cohens_d": 0.2067,
+      "perm_p_two_sided": 0.610339,
+      "mannwhitney_p": 0.7431
+    }
+  },
+  "test_1b_final_LATE_minus_EARLY_AND_AMORAIC": {
+    "pure_ljla_per_100w": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 1.5063,
+      "mean_b": 1.2609,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.2455,
+      "cohens_d": 0.1259,
+      "perm_p_two_sided": 0.70373,
+      "mannwhitney_p": 0.5484
+    },
+    "pure_jpa_non_arum_per_100w": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 0.8603,
+      "mean_b": 1.0646,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.2042,
+      "cohens_d": -0.1466,
+      "perm_p_two_sided": 0.644436,
+      "mannwhitney_p": 0.7686
+    },
+    "full_ljla_per_100w": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 1.5087,
+      "mean_b": 1.7188,
+      "median_a": 0.0,
+      "median_b": 1.3086,
+      "diff_a_minus_b": -0.2101,
+      "cohens_d": -0.0926,
+      "perm_p_two_sided": 0.773623,
+      "mannwhitney_p": 0.5746
+    },
+    "full_jpa_per_100w": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 1.5136,
+      "mean_b": 2.0513,
+      "median_a": 1.3487,
+      "median_b": 2.0674,
+      "diff_a_minus_b": -0.5376,
+      "cohens_d": -0.2689,
+      "perm_p_two_sided": 0.40096,
+      "mannwhitney_p": 0.4451
+    },
+    "hebraism_per_100w": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 0.0,
+      "mean_b": 0.4762,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.4762,
+      "cohens_d": -0.4236,
+      "perm_p_two_sided": 0.225177,
+      "mannwhitney_p": 0.1122
+    },
+    "greek_per_100w": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 0.0,
+      "mean_b": 0.071,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.071,
+      "cohens_d": -0.2796,
+      "perm_p_two_sided": 0.589141,
+      "mannwhitney_p": 0.3903
+    },
+    "residual_len": {
+      "n_a": 14,
+      "n_b": 36,
+      "mean_a": 55.6429,
+      "mean_b": 56.1944,
+      "median_a": 56.0,
+      "median_b": 45.0,
+      "diff_a_minus_b": -0.5516,
+      "cohens_d": -0.0198,
+      "perm_p_two_sided": 0.950605,
+      "mannwhitney_p": 1.0
+    }
+  },
+  "test_1b_pre_challenge_LATE_minus_EARLY": {
+    "pure_ljla_per_100w": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 1.6549,
+      "mean_b": 0.813,
+      "median_a": 0.6024,
+      "median_b": 0.0,
+      "diff_a_minus_b": 0.8419,
+      "cohens_d": 0.4014,
+      "perm_p_two_sided": 0.272073,
+      "mannwhitney_p": 0.358
+    },
+    "pure_jpa_non_arum_per_100w": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 0.8285,
+      "mean_b": 1.2027,
+      "median_a": 0.0,
+      "median_b": 1.0989,
+      "diff_a_minus_b": -0.3742,
+      "cohens_d": -0.2842,
+      "perm_p_two_sided": 0.430857,
+      "mannwhitney_p": 0.4046
+    },
+    "full_ljla_per_100w": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 1.5453,
+      "mean_b": 1.6962,
+      "median_a": 0.3676,
+      "median_b": 1.3514,
+      "diff_a_minus_b": -0.1509,
+      "cohens_d": -0.065,
+      "perm_p_two_sided": 0.855414,
+      "mannwhitney_p": 0.745
+    },
+    "full_jpa_per_100w": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 1.4759,
+      "mean_b": 2.0008,
+      "median_a": 1.3487,
+      "median_b": 2.1739,
+      "diff_a_minus_b": -0.5248,
+      "cohens_d": -0.2932,
+      "perm_p_two_sided": 0.40046,
+      "mannwhitney_p": 0.4572
+    },
+    "hebraism_per_100w": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 0.0,
+      "mean_b": 0.588,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.588,
+      "cohens_d": -0.633,
+      "perm_p_two_sided": 0.075492,
+      "mannwhitney_p": 0.04538
+    },
+    "greek_per_100w": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 0.0,
+      "mean_b": 0.0795,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_a_minus_b": -0.0795,
+      "cohens_d": -0.3376,
+      "perm_p_two_sided": 1.0,
+      "mannwhitney_p": 0.3631
+    },
+    "residual_len": {
+      "n_a": 16,
+      "n_b": 17,
+      "mean_a": 62.5,
+      "mean_b": 50.2941,
+      "median_a": 56.0,
+      "median_b": 43.0,
+      "diff_a_minus_b": 12.2059,
+      "cohens_d": 0.4082,
+      "perm_p_two_sided": 0.266273,
+      "mannwhitney_p": 0.4382
+    }
+  },
+  "verses": [
+    {
+      "ref": "Deuteronomy 10:6",
+      "book": "Deuteronomy",
+      "residual_len": 68,
+      "antigravity": {
+        "ref": "Deuteronomy 10:6",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "y. Yoma 1:1 (38b); y. Sotah 1:10 (17c)",
+        "confidence": "high",
+        "rationale": "Amalek's attack after Aaron's death, Israel's retreat, the Levites' punitive battle killing eight families while losing four, and Israel's belated mourning for Aaron at Moserah match y. Yoma 1:1 (38b) and y. Sotah 1:10 (17c) verbatim."
+      },
+      "grok": {
+        "ref": "Deuteronomy 10:6",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "y. Sotah 1:10; y. Yoma 1:1; cf. b. Taanit 9a",
+        "confidence": "moderate",
+        "rationale": "Aaron's death, departure of the clouds, the backward marches, the Levite casualties, and mourning fixed at Moserah are the Yerushalmi's harmonization of Deut 10:6 with Num 33, with no secure tannaitic text of this narrative."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.4706
+      },
+      "features": {
+        "n_tokens": 68,
+        "jpa_count": 2,
+        "jpa_per_100w": 2.9412,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 3,
+        "sla_per_100w": 4.4118,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.9412,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "talia_youth": 1,
+            "bavot_prayer": 1
+          },
+          "ljla": {},
+          "sla": {
+            "taman_there": 2,
+            "af_also": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0978,
+      "pre_best_ref": "PRE 44:11",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Deuteronomy 25:9",
+      "book": "Deuteronomy",
+      "residual_len": 42,
+      "antigravity": {
+        "ref": "Deuteronomy 25:9",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Yevamot 12:1, 12:6",
+        "confidence": "high",
+        "rationale": "The halakhic chalitzah details—a sandal with a heel and leather laces, untying and removing it, and spitting spittle visible to the judges—reproduce m. Yevamot 12:1 and 12:6 verbatim (with foot-planting in b. Yevamot 106b)."
+      },
+      "grok": {
+        "ref": "Deuteronomy 25:9",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Yevamot 12:1–2, 12:6",
+        "confidence": "high",
+        "rationale": "A heeled, strapped halitzah sandal and spittle that must be visible to the judges are Mishnaic halitzah rules."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.381
+      },
+      "features": {
+        "n_tokens": 42,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.381,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.381,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0497,
+      "pre_best_ref": "PRE 24:3",
+      "adversarial_audit": {
+        "ref": "Deuteronomy 25:9",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Heel-sewn sandal, court, and spit visible to the judges are Mishnah Yevamot 12, not a bare reading of Deuteronomy 25:9 or a late midrash."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Deuteronomy 27:26",
+      "book": "Deuteronomy",
+      "residual_len": 76,
+      "antigravity": {
+        "ref": "Deuteronomy 27:26",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Sotah 7:5; t. Sotah 8:10-11",
+        "confidence": "high",
+        "rationale": "Turning faces toward Mount Gerizim for blessings and Mount Ebal for curses with communal Amen, plus the threefold covenant at Sinai, the Tent of Meeting, and the Plains of Moab, directly parallels m. Sotah 7:5 and t. Sotah 8:10-11."
+      },
+      "grok": {
+        "ref": "Deuteronomy 27:26",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Sotah 7:5; t. Sotah 8:10–11; b. Sotah 37a–b",
+        "confidence": "high",
+        "rationale": "Facing Gerizim for the blessing and Ebal for the curse, and covenants cut at Sinai, the Tent of Meeting, and the plains of Moab, are Mishnah/Tosefta; thirty-six is a numerical variant of that tannaitic count."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.3158
+      },
+      "features": {
+        "n_tokens": 76,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.3158,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -1.3158,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "ilin_these": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.049,
+      "pre_best_ref": "PRE 54:6",
+      "adversarial_audit": {
+        "ref": "Deuteronomy 27:26",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Face-turning toward Gerizim and Ebal and blessing/curse bi-khlal are the Mishnah Sotah 7:5 choreography; Bavli Sotah 37 only discusses that baraita."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Deuteronomy 28:15",
+      "book": "Deuteronomy",
+      "residual_len": 117,
+      "antigravity": {
+        "ref": "Deuteronomy 28:15",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Although the permanence of ancestral merit/covenant echoes Vayikra Rabbah 36:6 and b. Shabbat 55a, the dramatic prologue of cosmic darkness and the Patriarchs crying from their graves at Deut 28:15 answered by a Bat Kol is unique to the Palestinian Targum tradition."
+      },
+      "grok": {
+        "ref": "Deuteronomy 28:15",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The cosmic stillness, patriarchs crying from their graves, and the bat kol that their merit never lapses have no secure named primary parallel; b. Shabbat 55a debates whether that merit had already ended."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 3,
+        "pure_ljla_per_100w": 2.5641,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 0.8547
+      },
+      "features": {
+        "n_tokens": 117,
+        "jpa_count": 2,
+        "jpa_per_100w": 1.7094,
+        "ljla_count": 7,
+        "ljla_per_100w": 5.9829,
+        "sla_count": 1,
+        "sla_per_100w": 0.8547,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 4.2735,
+        "ljla_share": 0.7778,
+        "hits": {
+          "jpa": {
+            "ilin_these": 1,
+            "tsavah_cry": 1
+          },
+          "ljla": {
+            "heikhma_like": 1,
+            "ilavoi_upon": 1,
+            "dilma_lest": 1,
+            "afilu_even": 1,
+            "zekhuta_merit": 3
+          },
+          "sla": {
+            "af_also": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0427,
+      "pre_best_ref": "PRE 48:19",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Deuteronomy 32:24",
+      "book": "Deuteronomy",
+      "residual_len": 41,
+      "antigravity": {
+        "ref": "Deuteronomy 32:24",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "low",
+        "rationale": "While identifying Reshef and Ketev Meriri with harmful spirits and noon-demons parallels b. Berakhot 5a and b. Pesachim 111b, the overarching historical allegory of exile to Media and Elam and oppression by the House of Agag is unique to TgPsJ."
+      },
+      "grok": {
+        "ref": "Deuteronomy 32:24",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Pesachim 111b",
+        "confidence": "moderate",
+        "rationale": "Reading Qetev Meriri as the midday demon matches the Bavli; the Media/Elam and house-of-Agag frame is not separately anchored and does not push the verse earlier."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.439,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 41,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 2,
+        "ljla_per_100w": 4.878,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 4.878,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "heikhma_like": 1,
+            "mazikin": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.055,
+      "pre_best_ref": "PRE 49:4",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Deuteronomy 32:50",
+      "book": "Deuteronomy",
+      "residual_len": 137,
+      "antigravity": {
+        "ref": "Deuteronomy 32:50",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Moses' elaborate parable of a father who redeems his captive only son, teaches him a craft, prepares his entire wedding feast, and is executed just before the wedding has no verified parallel outside TgPsJ."
+      },
+      "grok": {
+        "ref": "Deuteronomy 32:50",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Midrash Petirat Moshe (also printed Devarim Rabbah)",
+        "confidence": "moderate",
+        "rationale": "The only-son wedding parable in Moses' plea matches the late Petirat Moshe cycle and is not in Sifrei Deuteronomy or b. Sotah."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 1.4599,
+        "pure_jpa_non_arum_count": 4,
+        "pure_jpa_non_arum_per_100w": 2.9197
+      },
+      "features": {
+        "n_tokens": 137,
+        "jpa_count": 9,
+        "jpa_per_100w": 6.5693,
+        "ljla_count": 2,
+        "ljla_per_100w": 1.4599,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -5.1094,
+        "ljla_share": 0.1818,
+        "hits": {
+          "jpa": {
+            "hama_see": 2,
+            "of_also": 1,
+            "bar_nash_human": 2,
+            "sagi_much": 1,
+            "qamei_before": 1,
+            "bavot_prayer": 2
+          },
+          "ljla": {
+            "heikhma_like": 1,
+            "antun_you_pl": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0381,
+      "pre_best_ref": "PRE 18:9",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Deuteronomy 34:3",
+      "book": "Deuteronomy",
+      "residual_len": 56,
+      "antigravity": {
+        "ref": "Deuteronomy 34:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Sefer Zerubbabel",
+        "confidence": "high",
+        "rationale": "Including the eschatological retribution of wicked Armilgos (Armilus) in Moses' prophetic vision explicitly reflects the 7th-century Byzantine-era apocalyptic tradition first attested in Sefer Zerubbabel."
+      },
+      "grok": {
+        "ref": "Deuteronomy 34:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Sefer Zerubbabel (Armilus); Daniel 11–12 and Ezekiel 38–39 supply only the earlier Gog/Michael frame",
+        "confidence": "high",
+        "rationale": "Armalgos is Armilus, the anti-messiah of Byzantine/early Islamic apocalyptic (Sefer Zerubbabel), absent from Second Temple and classical Amoraic corpora."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 56,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0761,
+      "pre_best_ref": "PRE 27:3",
+      "adversarial_audit": {
+        "ref": "Deuteronomy 34:3",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Armilus is absent from tannaitic corpora, the Yerushalmi, the Bavli, and Genesis/Leviticus Rabbah; Daniel 11 and Gog do not supply that name."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Deuteronomy 34:5",
+      "book": "Deuteronomy",
+      "residual_len": 91,
+      "antigravity": {
+        "ref": "Deuteronomy 34:5",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "t. Sotah 11:2; m. Avot 4:13; Sifrei Devarim 357",
+        "confidence": "moderate",
+        "rationale": "Moses' birth and death on 7 Adar (t. Sotah 11:2; Seder Olam 10), the four crowns of Torah, Priesthood, Kingship, and Good Name (m. Avot 4:13), and the Bat Kol eulogy at his death (Sifrei Devarim 357) are all Tannaitic, synthesized here with his death by a Divine kiss (b. Bava Batra 17a)."
+      },
+      "grok": {
+        "ref": "Deuteronomy 34:5",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Seder Olam Rabbah 10; m. Avot 4:13; baraita in b. Bava Batra 17a",
+        "confidence": "high",
+        "rationale": "Death on 7 Adar, the four crowns (Torah, priesthood, kingship, good name), and death by God's kiss are tannaitic; the angelic census is only an embellishment."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.0989
+      },
+      "features": {
+        "n_tokens": 91,
+        "jpa_count": 2,
+        "jpa_per_100w": 2.1978,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 1,
+        "hebraism_per_100w": 1.0989,
+        "ljla_minus_jpa_per_100w": -2.1978,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "hama_see": 1,
+            "bavot_prayer": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {
+            "shekhina": 1
+          }
+        }
+      },
+      "pre_max_sim": 0.052,
+      "pre_best_ref": "PRE 28:9",
+      "adversarial_audit": {
+        "ref": "Deuteronomy 34:5",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Seventh of Adar and the crowns are already in Seder Olam 10, b. Kiddushin 38a, and m. Avot 4:13, so the scene is not a Pirkei de-Rabbi Eliezer or Tanchuma invention."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Deuteronomy 34:6",
+      "book": "Deuteronomy",
+      "residual_len": 126,
+      "antigravity": {
+        "ref": "Deuteronomy 34:6",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Devarim Rabbah 11:10; 3 Enoch 48D",
+        "confidence": "moderate",
+        "rationale": "While the opening Imitatio Dei homily and Peor burial draw on b. Sotah 13b-14a, the angelic funeral featuring Michael and Gabriel's bejeweled golden bier alongside Metatron, Yofiel, Uriel, and Yefefiyah as masters of wisdom reflects post-Amoraic Hekhalot and Petirat Moshe traditions (Devarim Rabbah 11:10; 3 Enoch 48D)."
+      },
+      "grok": {
+        "ref": "Deuteronomy 34:6",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Sotah 14a",
+        "confidence": "moderate",
+        "rationale": "The repeated imitatio list—clothe the naked, visit the sick, comfort mourners, bury the dead—is R. Hama b. Hanina's derashah in b. Sotah 14a; the jeweled bier and named angels are not in that source."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 126,
+        "jpa_count": 1,
+        "jpa_per_100w": 0.7937,
+        "ljla_count": 1,
+        "ljla_per_100w": 0.7937,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "bar_nash_human": 1
+          },
+          "ljla": {
+            "gezeira_decree": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0723,
+      "pre_best_ref": "PRE 42:13",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Deuteronomy 5:17",
+      "book": "Deuteronomy",
+      "residual_len": 129,
+      "antigravity": {
+        "ref": "Deuteronomy 5:17",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "This Palestinian Targum Decalogue homily linking murder, adultery, theft, and false witness to sword, death, famine, and drought lacks a direct parallel in extant Tannaitic or rabbinic midrash."
+      },
+      "grok": {
+        "ref": "Deuteronomy 5:17",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The ban on companionship with murderers, adulterers, thieves, and false witnesses, with this sin-to-punishment series, has no secure parallel; m. Avot 5 and b. Shabbat 33a pair different sins and punishments."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 129,
+        "jpa_count": 4,
+        "jpa_per_100w": 3.1008,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.1008,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 4
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0655,
+      "pre_best_ref": "PRE 34:14",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Deuteronomy 5:18",
+      "book": "Deuteronomy",
+      "residual_len": 68,
+      "antigravity": {
+        "ref": "Deuteronomy 5:18",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "This Palestinian Targum Decalogue homily linking coveting to royal seizure of property and exile lacks an attested parallel in extra-Targumic Tannaitic or rabbinic sources."
+      },
+      "grok": {
+        "ref": "Deuteronomy 5:18",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The ban on partnership or assembly with the covetous lest children learn, and the claim that coveting provokes the kingdom to seize property and brings exile, has no secure named parallel."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 5,
+        "pure_jpa_non_arum_per_100w": 7.3529
+      },
+      "features": {
+        "n_tokens": 68,
+        "jpa_count": 7,
+        "jpa_per_100w": 10.2941,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -10.2941,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "hama_see": 5,
+            "bar_nash_human": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0553,
+      "pre_best_ref": "PRE 34:14",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Deuteronomy 9:19",
+      "book": "Deuteronomy",
+      "residual_len": 73,
+      "antigravity": {
+        "ref": "Deuteronomy 9:19",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Midrash Tanchuma Ki Tissa 22; Shemot Rabbah 44:8",
+        "confidence": "high",
+        "rationale": "Five destroying angels sent at the Golden Calf, three restrained through the three Patriarchs leaving Af and Hemah, directly parallels Midrash Tanchuma Ki Tissa 22 and Shemot Rabbah 44:8, here further expanded with magical burial in Moab by oath of the Great Name."
+      },
+      "grok": {
+        "ref": "Deuteronomy 9:19",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Invoking patriarchal merit is early, but the five named destroyers, their resurrection to pray, and the burial of Af and Hemah under oath in Moab are not securely attested in a named tannaitic or classical Amoraic source."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 1.3699,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.3699
+      },
+      "features": {
+        "n_tokens": 73,
+        "jpa_count": 4,
+        "jpa_per_100w": 5.4795,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 2,
+        "sla_per_100w": 2.7397,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 1,
+        "hebraism_per_100w": 1.3699,
+        "ljla_minus_jpa_per_100w": -5.4795,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "hama_see": 1,
+            "of_also": 2
+          },
+          "ljla": {},
+          "sla": {
+            "af_also": 2
+          },
+          "greek": {},
+          "hebraism": {
+            "shevuah": 1
+          }
+        }
+      },
+      "pre_max_sim": 0.1561,
+      "pre_best_ref": "PRE 45:12",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Exodus 12:31",
+      "book": "Exodus",
+      "residual_len": 47,
+      "antigravity": {
+        "ref": "Exodus 12:31",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "low",
+        "rationale": "Although Egypt's 400-parasang extent appears in b. Pesachim 94a, the specific spatial scheme placing Goshen at Egypt's center and Pharaoh's palace at its edge with his voice miraculously carrying to Goshen cannot be securely anchored to an earlier primary source."
+      },
+      "grok": {
+        "ref": "Exodus 12:31",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Ishmael, Bo 13",
+        "confidence": "high",
+        "rationale": "Egypt as a 400-parasang square, Goshen in the middle, Pharaoh's palace at the edge, and his Passover-night voice carrying to Goshen are the Mekhilta's reading of Exodus 12:31."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.1277,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 47,
+        "jpa_count": 2,
+        "jpa_per_100w": 4.2553,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.1277,
+        "sla_count": 1,
+        "sla_per_100w": 2.1277,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.1276,
+        "ljla_share": 0.3333,
+        "hits": {
+          "jpa": {
+            "of_also": 2
+          },
+          "ljla": {
+            "heikhma_like": 1
+          },
+          "sla": {
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0945,
+      "pre_best_ref": "PRE 42:10",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Exodus 12:37",
+      "book": "Exodus",
+      "residual_len": 59,
+      "antigravity": {
+        "ref": "Exodus 12:37",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "t. Sotah 4:2; Mekhilta de-Rabbi Yishmael, Bo 14; Sifrei Bemidbar 83",
+        "confidence": "high",
+        "rationale": "The seven clouds of glory (four around, one above, one below against snakes and scorpions, one leveling terrain ahead) and the ratio of five children per man are explicitly attested in t. Sotah 4:2, Mekhilta Bo 14, and Sifrei Bemidbar 83."
+      },
+      "grok": {
+        "ref": "Exodus 12:37",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Ishmael, Bo 14 and Beshallach (Vayassa) 1",
+        "confidence": "high",
+        "rationale": "The seven clouds (four sides, above, below, and one ahead that levels the route), the long Rameses–Sukkot march, and the children reckoned per man are the Mekhilta's wilderness-cloud and census expansions (PsJ's 130 mil against the Mekhilta's 120 is the same tradition)."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 59,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 1,
+        "sla_per_100w": 1.6949,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0484,
+      "pre_best_ref": "PRE 38:22",
+      "adversarial_audit": {
+        "ref": "Exodus 12:37",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "One hundred thirty mil and the seven clouds with their functions are Mekhilta Bo 14 and Vayassa 1, not a late retelling."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Exodus 13:17",
+      "book": "Exodus",
+      "residual_len": 65,
+      "antigravity": {
+        "ref": "Exodus 13:17",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Yishmael, Beshallach 1",
+        "confidence": "high",
+        "rationale": "The legend of 200,000 Ephraimites who left Egypt thirty years before the appointed time, were slain by the Philistines of Gath, and were later resurrected as Ezekiel's dry bones is explicitly attested in Mekhilta de-Rabbi Yishmael Beshallach 1."
+      },
+      "grok": {
+        "ref": "Exodus 13:17",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Ishmael, Beshallah 1; b. Sanhedrin 92b",
+        "confidence": "high",
+        "rationale": "The premature Ephraimite exodus thirty years early, their death at the hands of Gath, and the identification of their dry bones with Ezekiel’s revival are already in the Mekhilta and the Sanhedrin 92b baraita."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 3.0769
+      },
+      "features": {
+        "n_tokens": 65,
+        "jpa_count": 4,
+        "jpa_per_100w": 6.1538,
+        "ljla_count": 2,
+        "ljla_per_100w": 3.0769,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.0769,
+        "ljla_share": 0.3333,
+        "hits": {
+          "jpa": {
+            "arum_because": 2,
+            "hama_see": 1,
+            "begin_because": 1
+          },
+          "ljla": {
+            "dilma_lest": 1,
+            "gezeira_decree": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0655,
+      "pre_best_ref": "PRE 48:4",
+      "adversarial_audit": {
+        "ref": "Exodus 13:17",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The premature Ephraimite descent on Gath is Mekhilta Beshallah 1 read with Psalm 78:9 and 1 Chronicles 7:21; Pirkei de-Rabbi Eliezer 48 only retells it."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Exodus 14:2",
+      "book": "Exodus",
+      "residual_len": 43,
+      "antigravity": {
+        "ref": "Exodus 14:2",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Yishmael, Beshallach 1",
+        "confidence": "high",
+        "rationale": "Both the male-and-female human-like figures with open eyes at Pi-hahiroth and Baal-Zephon being spared alone among Egypt's idols to lure the Egyptians derive verbatim from Mekhilta de-Rabbi Yishmael Beshallach 1."
+      },
+      "grok": {
+        "ref": "Exodus 14:2",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Ishmael, Beshallach (Vayehi) 1",
+        "confidence": "high",
+        "rationale": "Baal-zephon left standing so Egypt would trust the surviving god and pursue Israel encamped opposite it is the Mekhilta; the Tanis gloss and the male-and-female open-eyed figures are extra and not what fixes the layer."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.3256
+      },
+      "features": {
+        "n_tokens": 43,
+        "jpa_count": 2,
+        "jpa_per_100w": 4.6512,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -4.6512,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "begin_because": 1,
+            "bar_nash_human": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0612,
+      "pre_best_ref": "PRE 7:6",
+      "adversarial_audit": {
+        "ref": "Exodus 14:2",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Baal Zephon left so Egypt will call him supreme is already Mekhilta Beshallach 1, and the Tanis/four-figure details do not relocate that core to PRE or Tanchuma."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Exodus 14:21",
+      "book": "Exodus",
+      "residual_len": 40,
+      "antigravity": {
+        "ref": "Exodus 14:21",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 40, 42; Midrash Tanchuma Beshallach 10",
+        "confidence": "high",
+        "rationale": "Moses' primordial staff inscribed with the Divine Name, ten plagues, patriarchs, matriarchs, and tribes splitting the Sea into twelve divisions for the twelve tribes specifically parallels Pirkei DeRabbi Eliezer 40 and 42 and Midrash Tanchuma Beshallach 10."
+      },
+      "grok": {
+        "ref": "Exodus 14:21",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 40 and 42",
+        "confidence": "moderate",
+        "rationale": "The rod's engraved Name, plagues, three fathers, six matriarchs, and twelve tribes, and the sea split into twelve tribal paths, are the PRE rod and sea chapters; Avot 5:6 only lists a primordial rod and does not have this inscription or the twelve clefts."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 4,
+        "pure_ljla_per_100w": 10.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 40,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 3,
+        "ljla_per_100w": 7.5,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 7.5,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "treisar_twelve": 3
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0346,
+      "pre_best_ref": "PRE 54:5",
+      "adversarial_audit": {
+        "ref": "Exodus 14:21",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Avot 5:6 only lists the staff among twilight creations; the engraved Name, plagues, patriarchs, matriarchs, tribes, and twelve breaches remain the PRE 40/42 cluster, absent from Bavli, Yerushalmi, Bereshit Rabbah, and Vayikra Rabbah."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Exodus 16:21",
+      "book": "Exodus",
+      "residual_len": 40,
+      "antigravity": {
+        "ref": "Exodus 16:21",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Yishmael, Vayassa 4",
+        "confidence": "high",
+        "rationale": "Manna melting after the fourth hour into streams from which clean animals drank before being hunted and eaten (adapted here to Israel) directly parallels Mekhilta de-Rabbi Yishmael Vayassa 4."
+      },
+      "grok": {
+        "ref": "Exodus 16:21",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Ishmael, Vayassa 3–4",
+        "confidence": "moderate",
+        "rationale": "Gathering manna only until the fourth hour, then its melting into streams that run to the Great Sea and are drunk by animals that are hunted, is the Mekhilta’s expansion of Exodus 16:21."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.5,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 40,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.5,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 2.5,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "ilavoi_upon": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0454,
+      "pre_best_ref": "PRE 48:3",
+      "adversarial_audit": {
+        "ref": "Exodus 16:21",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Mekhilta Vayassa already has collection until the fourth hour, solar melt into streams, animals drinking, and a hunt; PsJ’s shift from the nations to Israel is a variant, not a PRE origin or a bare inference from Exodus 16:21."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Exodus 1:15",
+      "book": "Exodus",
+      "residual_len": 75,
+      "antigravity": {
+        "ref": "Exodus 1:15",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "low",
+        "rationale": "Although Jannes and Jambres (CD 5:18; 2 Tim 3:8; b. Menachot 85a), the Egyptian prediction of a savior (Josephus Ant. 2.205; b. Sotah 12b), and Shiphrah/Puah as Jochebed/Miriam (b. Sotah 11b) have earlier parallels, the central narrative of Pharaoh's balance-scale dream with a lamb is unattested before TgPsJ."
+      },
+      "grok": {
+        "ref": "Exodus 1:15",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The midwife identifications are in b. Sotah 11b and a birth-oracle is in Josephus Ant. 2.205–209, but Pharaoh’s scale-and-lamb dream as interpreted by Jannes and Jambres has no secure earlier primary parallel."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 2.6667,
+        "pure_jpa_non_arum_count": 4,
+        "pure_jpa_non_arum_per_100w": 5.3333
+      },
+      "features": {
+        "n_tokens": 75,
+        "jpa_count": 4,
+        "jpa_per_100w": 5.3333,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -5.3333,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "hama_see": 1,
+            "begin_because": 1,
+            "talia_youth": 2
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0924,
+      "pre_best_ref": "PRE 26:6",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Exodus 20:13",
+      "book": "Exodus",
+      "residual_len": 159,
+      "antigravity": {
+        "ref": "Exodus 20:13",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "This liturgical Decalogue homily linking murder, adultery, theft, and false witness to sword, death, famine, and rainless clouds with an anti-association refrain is unique to the Palestinian Targum tradition and differs from the calamity lists in m. Avot 5:8-9 and b. Shabbat 32b-33a."
+      },
+      "grok": {
+        "ref": "Exodus 20:13",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The ban on joining murderers, adulterers, and thieves, with sword, death, and famine as their consequences, cannot be anchored to a named primary source in the listed corpora."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 159,
+        "jpa_count": 4,
+        "jpa_per_100w": 2.5157,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.5157,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 4
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0836,
+      "pre_best_ref": "PRE 34:14",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Exodus 20:14",
+      "book": "Exodus",
+      "residual_len": 64,
+      "antigravity": {
+        "ref": "Exodus 20:14",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "This Palestinian Targum Decalogue homily linking coveting to royal confiscation of property, impoverishment, and exile has no direct parallel in extant Tannaitic or rabbinic midrash."
+      },
+      "grok": {
+        "ref": "Exodus 20:14",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The ban on companionship with coveters and the claim that coveting brings royal confiscation, impoverishment, and exile cannot be securely tied to a Second Temple, Tannaitic, or classical Amoraic source."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 6,
+        "pure_jpa_non_arum_per_100w": 9.375
+      },
+      "features": {
+        "n_tokens": 64,
+        "jpa_count": 8,
+        "jpa_per_100w": 12.5,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -12.5,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "hama_see": 6,
+            "bar_nash_human": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0573,
+      "pre_best_ref": "PRE 34:14",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Exodus 20:2",
+      "book": "Exodus",
+      "residual_len": 66,
+      "antigravity": {
+        "ref": "Exodus 20:2",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Yishmael, BaChodesh 9; Sifrei Devarim 343",
+        "confidence": "high",
+        "rationale": "The Sinai Word issuing from God's mouth as fire and lightning, traversing over Israel's camps, and returning to engrave itself upon the tablets directly parallels Mekhilta de-Rabbi Yishmael BaChodesh 9 and Sifrei Devarim 343."
+      },
+      "grok": {
+        "ref": "Exodus 20:2",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 41",
+        "confidence": "moderate",
+        "rationale": "The first utterance as twin torches that flies over the camp, engraves the tablets in Moses’ hands, and cries out to Israel is verbally parallel to PRE 41, beyond shorter tannaitic voice-itinerary motifs."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 66,
+        "jpa_count": 2,
+        "jpa_per_100w": 3.0303,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.0303,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "pum_mouth": 1,
+            "tsavah_cry": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0478,
+      "pre_best_ref": "PRE 43:9",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Exodus 20:3",
+      "book": "Exodus",
+      "residual_len": 56,
+      "antigravity": {
+        "ref": "Exodus 20:3",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mekhilta de-Rabbi Yishmael, BaChodesh 9; Sifrei Devarim 343",
+        "confidence": "high",
+        "rationale": "The fiery Second Word flying over the camps of Israel and returning to engrave itself on the tablets matches the Tannaitic revelation motif in Mekhilta BaChodesh 9 and Sifrei Devarim 343."
+      },
+      "grok": {
+        "ref": "Exodus 20:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 41",
+        "confidence": "moderate",
+        "rationale": "The commandment leaving God's mouth as visible fire, circling the camp, returning, and engraving itself on the tablets (readable from side to side) matches PRE's Sinai utterance-cycle; Philo's fiery voice and Bavli Shabbat 88b (fragrance and retreat) lack this circuit."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 56,
+        "jpa_count": 2,
+        "jpa_per_100w": 3.5714,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.5714,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "pum_mouth": 1,
+            "tsavah_cry": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0427,
+      "pre_best_ref": "PRE 18:9",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Exodus 24:10",
+      "book": "Exodus",
+      "residual_len": 67,
+      "antigravity": {
+        "ref": "Exodus 24:10",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 48",
+        "confidence": "high",
+        "rationale": "The legend of a pregnant Israelite woman's miscarried fetus trodden into Egyptian brick-clay, carried up by Gabriel, and set as a sapphire footstool beneath God's throne specifically parallels Pirkei DeRabbi Eliezer 48."
+      },
+      "grok": {
+        "ref": "Exodus 24:10",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 48",
+        "confidence": "high",
+        "rationale": "Gabriel making a brick from the fetus miscarried into the clay and placing it as the sapphire footstool under the throne is the PRE bondage narrative."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.4925
+      },
+      "features": {
+        "n_tokens": 67,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.4925,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 1,
+        "sla_per_100w": 1.4925,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -1.4925,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {},
+          "sla": {
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0529,
+      "pre_best_ref": "PRE 38:9",
+      "adversarial_audit": {
+        "ref": "Exodus 24:10",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The miscarried fetus pressed into the brick and set beneath the throne is PRE 48 / later Tanchuma-type lore; Sotah 11b’s childbirth legends lack this sapphire-brick scene."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Exodus 26:28",
+      "book": "Exodus",
+      "residual_len": 77,
+      "antigravity": {
+        "ref": "Exodus 26:28",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "While b. Shabbat 98b states that the middle bar stood miraculously, the narrative of angels cutting down Abraham's Beersheba tree, casting it into the Red Sea, and its curling like a serpent is unique to TgPsJ."
+      },
+      "grok": {
+        "ref": "Exodus 26:28",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "A miraculously bending middle bar appears in b. Shabbat 98b, but Abraham’s Beer-sheba tree, the angels at the Sea, and the proclamation are not securely anchored to a named earlier source."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 77,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 3,
+        "sla_per_100w": 3.8961,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {
+            "haza_see": 2,
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0556,
+      "pre_best_ref": "PRE 45:12",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Exodus 28:30",
+      "book": "Exodus",
+      "residual_len": 57,
+      "antigravity": {
+        "ref": "Exodus 28:30",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "low",
+        "rationale": "Although the Urim/Thummim etymologies derive from b. Yoma 73b, the 310 worlds from m. Uktzin 3:12, and sealing the abyss with the Name from 1 Enoch 69/b. Sukkah 53a-b, this magical synthesis of the Name on the Urim and Foundation Stone saving anyone who invokes it in distress is unique to TgPsJ."
+      },
+      "grok": {
+        "ref": "Exodus 28:30",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Mishnah Yoma 5:2 and Uktzin 3:12 only give the foundation stone and a future gift of 310 worlds, and Bavli Yoma 73b only the Urim's letter-oracle; the Name engraved in the Urim by which 310 worlds were created, cut into the Shetiyyah to seal the deep, and invoked in distress is not securely attested as that claim earlier."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 57,
+        "jpa_count": 2,
+        "jpa_per_100w": 3.5088,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.5088,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "pum_mouth": 1,
+            "bavot_prayer": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0381,
+      "pre_best_ref": "PRE 7:4",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Exodus 2:21",
+      "book": "Exodus",
+      "residual_len": 83,
+      "antigravity": {
+        "ref": "Exodus 2:21",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 40",
+        "confidence": "high",
+        "rationale": "Reuel imprisoning Moses in a pit sustained by Zipporah and Moses uprooting the twilight-created, Name-inscribed staff planted in Reuel's garden specifically parallels Pirkei DeRabbi Eliezer 40 and late Moses-chronicle lore."
+      },
+      "grok": {
+        "ref": "Exodus 2:21",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 40",
+        "confidence": "high",
+        "rationale": "Reuel’s pit, Zipporah’s ten-year secret care, and the twilight rod inscribed with the Name and destined to split the sea match PRE 40; m. Avot 5:6 has only the twilight staff."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 1.2048,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.2048
+      },
+      "features": {
+        "n_tokens": 83,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.2048,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -1.2048,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "lego_inside": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0593,
+      "pre_best_ref": "PRE 8:5",
+      "adversarial_audit": {
+        "ref": "Exodus 2:21",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The ten-year pit, Zipporah’s secret provisioning, and the twilight staff in Reuel’s garden are the late Moses romance of PRE 40 and the Chronicles of Moses, with no classical Amoraic or Tannaitic witness."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Exodus 32:19",
+      "book": "Exodus",
+      "residual_len": 63,
+      "antigravity": {
+        "ref": "Exodus 32:19",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 45",
+        "confidence": "moderate",
+        "rationale": "While the letters flying off the tablets appear in y. Taanit 4:8 and b. Pesachim 87b, Satan entering inside the golden calf to leap and animate it before Israel specifically parallels Pirkei DeRabbi Eliezer 45."
+      },
+      "grok": {
+        "ref": "Exodus 32:19",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 45",
+        "confidence": "moderate",
+        "rationale": "Satan entering the calf and the writing flying off the tablets so they can be broken is the PRE 45 scene; the letters' spoken lament is PsJ's elaboration of that scene and is not a Tannaitic or classical Amoraic set-piece."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 1.5873,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.5873
+      },
+      "features": {
+        "n_tokens": 63,
+        "jpa_count": 3,
+        "jpa_per_100w": 4.7619,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 1,
+        "sla_per_100w": 1.5873,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -4.7619,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "hama_see": 1,
+            "pum_mouth": 1,
+            "tsavah_cry": 1
+          },
+          "ljla": {},
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0531,
+      "pre_best_ref": "PRE 16:13",
+      "adversarial_audit": {
+        "ref": "Exodus 32:19",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Satan leaping inside the calf and the holy writing flying off before the break are PRE 45; Shabbat 89a’s Satan only confuses the day-count, and Shabbat 87a only ratifies the breaking itself."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Exodus 34:10",
+      "book": "Exodus",
+      "residual_len": 40,
+      "antigravity": {
+        "ref": "Exodus 34:10",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pesikta Rabbati 31; Midrash Tehillim 137",
+        "confidence": "high",
+        "rationale": "The legend that Moses' own descendants would be miraculously carried from captivity by the rivers of Babylon and settled beyond the River Sambatyon belongs to the post-Amoraic Sons-of-Moses tradition in Pesikta Rabbati 31 and Midrash Tehillim 137."
+      },
+      "grok": {
+        "ref": "Exodus 34:10",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Classical texts know a Sabbath river and place the ten tribes beyond the Sambatyon, but not this promise to settle Moses’ righteous offspring inside the Sambatyon after removing them from the Babylonian rivers."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.5
+      },
+      "features": {
+        "n_tokens": 40,
+        "jpa_count": 2,
+        "jpa_per_100w": 5.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 2,
+        "sla_per_100w": 5.0,
+        "greek_count": 1,
+        "greek_per_100w": 2.5,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -5.0,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "hama_see": 1
+          },
+          "ljla": {},
+          "sla": {
+            "taman_there": 1,
+            "beram_however": 1
+          },
+          "greek": {
+            "ochlos_crowd": 1
+          },
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0565,
+      "pre_best_ref": "PRE 42:14",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Exodus 40:4",
+      "book": "Exodus",
+      "residual_len": 56,
+      "antigravity": {
+        "ref": "Exodus 40:4",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Bava Batra 25b",
+        "confidence": "moderate",
+        "rationale": "The structural symbolism linking the north Table to wealth and the south Menorah to wisdom directly parallels b. Bava Batra 25b, fused with the Second Temple motif of the seven lamps representing the seven planets (Philo, Moses 2.102-103; Josephus, Ant. 3.145, 182)."
+      },
+      "grok": {
+        "ref": "Exodus 40:4",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Josephus, Antiquities 3.146 and 3.182; Philo, Life of Moses 2.102–103",
+        "confidence": "moderate",
+        "rationale": "Seven lamps as the seven luminaries and the twelve loaves as a twelvefold cosmic/tribal count are Second Temple; the north=wealth and south=wisdom reasons are also Bavli Bava Batra 25b, but the earliest parallel for the astral plus is Josephus and Philo."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 3.5714,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 56,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 3,
+        "ljla_per_100w": 5.3571,
+        "sla_count": 1,
+        "sla_per_100w": 1.7857,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 5.3571,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 2,
+            "zekhuta_merit": 1
+          },
+          "sla": {
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0447,
+      "pre_best_ref": "PRE 51:4",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Genesis 11:28",
+      "book": "Genesis",
+      "residual_len": 79,
+      "antigravity": {
+        "ref": "Genesis 11:28",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 38:13",
+        "confidence": "high",
+        "rationale": "Nimrod casting Abram into the fiery furnace while Haran wavers between siding with Nimrod or Abram before perishing in fire directly parallels Bereshit Rabbah 38:13."
+      },
+      "grok": {
+        "ref": "Genesis 11:28",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 38:13",
+        "confidence": "moderate",
+        "rationale": "Nimrod’s furnace, Abram’s refusal, Haran’s calculated switch of allegiance, and Haran’s death before Terah match Bereshit Rabbah 38:13; Jubilees 12 is a different idol-house fire, and the sorcery charge plus fire falling from heaven is not part of that Amoraic account."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 2.5316,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.2658
+      },
+      "features": {
+        "n_tokens": 79,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.2658,
+        "ljla_count": 1,
+        "ljla_per_100w": 1.2658,
+        "sla_count": 1,
+        "sla_per_100w": 1.2658,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 1,
+        "hebraism_per_100w": 1.2658,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {
+            "heikhma_like": 1
+          },
+          "sla": {
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {
+            "reshut": 1
+          }
+        }
+      },
+      "pre_max_sim": 0.0902,
+      "pre_best_ref": "PRE 16:13",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 11:8",
+      "book": "Genesis",
+      "residual_len": 35,
+      "antigravity": {
+        "ref": "Genesis 11:8",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 24; Midrash Tanchuma Noach 18",
+        "confidence": "moderate",
+        "rationale": "God descending at Babel with seventy angels corresponding to the seventy nations and languages while the builders slay one another specifically parallels Pirkei DeRabbi Eliezer 24 and Midrash Tanchuma Noach 18, building on mutual violence in Bereshit Rabbah 38:10."
+      },
+      "grok": {
+        "ref": "Genesis 11:8",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 38 (on Gen 11:7–9)",
+        "confidence": "moderate",
+        "rationale": "Killing one another because speech no longer matched is the Amoraic Babel motif; seventy angels each carrying a national language or script is a later elaboration closest to Pirkei de-Rabbi Eliezer 24."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 35,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0773,
+      "pre_best_ref": "PRE 24:8",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Genesis 14:13",
+      "book": "Genesis",
+      "residual_len": 82,
+      "antigravity": {
+        "ref": "Genesis 14:13",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 42:8; b. Niddah 61a",
+        "confidence": "moderate",
+        "rationale": "Identifying the fugitive as Og the Flood-survivor who maliciously reports Lot's capture while finding Abraham baking unleavened cakes at Passover appears in Bereshit Rabbah 42:8 and b. Niddah 61a, while riding atop the ark fed by Noah parallels Pirkei DeRabbi Eliezer 23."
+      },
+      "grok": {
+        "ref": "Genesis 14:13",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 42:8; b. Niddah 61a",
+        "confidence": "moderate",
+        "rationale": "Identifying the fugitive as Og, a flood survivor who finds Abram baking unleavened cakes and reports Lot’s capture in hopes Abram will be killed, is in Bereshit Rabbah 42:8 and b. Niddah 61a; riding on the ark is fuller in PRE 23."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 1.2195,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.2195
+      },
+      "features": {
+        "n_tokens": 82,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.2195,
+        "ljla_count": 2,
+        "ljla_per_100w": 2.439,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 1.2195,
+        "ljla_share": 0.6667,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {
+            "ilavoi_upon": 1,
+            "zekhuta_merit": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0438,
+      "pre_best_ref": "PRE 16:14",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 21:15",
+      "book": "Genesis",
+      "residual_len": 38,
+      "antigravity": {
+        "ref": "Genesis 21:15",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 53:13",
+        "confidence": "high",
+        "rationale": "Both Hagar straying back to the idolatry of her father's house and Ishmael contracting a burning fever that caused him to drink all the water appear in Bereshit Rabbah 53:13."
+      },
+      "grok": {
+        "ref": "Genesis 21:15",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 53:13",
+        "confidence": "high",
+        "rationale": "Hagar’s turn to foreign worship at the wilderness edge, so her cry to her father’s God goes unanswered and only the child is heard, is the Genesis Rabbah reading of this scene."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.6316,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 38,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.1147,
+      "pre_best_ref": "PRE 32:3",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 21:21",
+      "book": "Genesis",
+      "residual_len": 8,
+      "antigravity": {
+        "ref": "Genesis 21:21",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 30",
+        "confidence": "high",
+        "rationale": "Naming Ishmael's wives Adisha (Aisha) and Fatima reflects a post-Islamic tradition explicitly attested in Pirkei DeRabbi Eliezer 30."
+      },
+      "grok": {
+        "ref": "Genesis 21:21",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 30",
+        "confidence": "high",
+        "rationale": "The divorce of a first wife named Adisha (Aisha) and Hagar’s taking of Fatima from Egypt are post-Islamic names and match PRE 30, with no Second Temple, Tannaitic, or classical Amoraic parallel."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 16,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0,
+      "pre_best_ref": "",
+      "adversarial_audit": {
+        "ref": "Genesis 21:21",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Adisha and Fatima have no Tannaitic or classical Amoraic attestation and are Islamic-era names known from PRE 30."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Genesis 22:1",
+      "book": "Genesis",
+      "residual_len": 103,
+      "antigravity": {
+        "ref": "Genesis 22:1",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 55:4; b. Sanhedrin 89b",
+        "confidence": "high",
+        "rationale": "The dispute between Ishmael (circumcised at thirteen) and Isaac (willing to offer all his limbs) prompting the Akedah is first attested in Bereshit Rabbah 55:4 and b. Sanhedrin 89b."
+      },
+      "grok": {
+        "ref": "Genesis 22:1",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 55:4",
+        "confidence": "high",
+        "rationale": "The Ishmael–Isaac inheritance and circumcision contest that precipitates the Akedah, including Isaac’s age near 37, is the Bereshit Rabbah 55:4 tradition and is absent from Second Temple and Tannaitic sources."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 1.9417,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 1.9417
+      },
+      "features": {
+        "n_tokens": 103,
+        "jpa_count": 2,
+        "jpa_per_100w": 1.9417,
+        "ljla_count": 1,
+        "ljla_per_100w": 0.9709,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -0.9708,
+        "ljla_share": 0.3333,
+        "hits": {
+          "jpa": {
+            "hama_see": 2
+          },
+          "ljla": {
+            "dilma_lest": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.1244,
+      "pre_best_ref": "PRE 32:3",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 22:20",
+      "book": "Genesis",
+      "residual_len": 33,
+      "antigravity": {
+        "ref": "Genesis 22:20",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 32; Midrash Tanchuma Vayera 23",
+        "confidence": "moderate",
+        "rationale": "Satan informing Sarah that Abraham slaughtered Isaac and thereby causing her death from anguish specifically parallels Pirkei DeRabbi Eliezer 32 and Midrash Tanchuma Vayera 23, whereas classical Amoraic parallels lack Satan's deception (though Milcah's childbearing alongside Sarah appears in Bereshit Rabbah 57:3)."
+      },
+      "grok": {
+        "ref": "Genesis 22:20",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 32",
+        "confidence": "high",
+        "rationale": "Satan’s false report that Isaac had been slaughtered, Sarah’s outcry, and her death from that shock are the PRE 32 narrative, not a Second Temple or classical Amoraic telling."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 33,
+        "jpa_count": 1,
+        "jpa_per_100w": 3.0303,
+        "ljla_count": 1,
+        "ljla_per_100w": 3.0303,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "of_also": 1
+          },
+          "ljla": {
+            "zekhuta_merit": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.1497,
+      "pre_best_ref": "PRE 32:2",
+      "adversarial_audit": {
+        "ref": "Genesis 22:20",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Satan's false report and Sarah's death by choking are PRE 32 and Tanchuma Vayera, not Bereshit Rabbah, Yerushalmi, or Bavli."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Genesis 25:11",
+      "book": "Genesis",
+      "residual_len": 38,
+      "antigravity": {
+        "ref": "Genesis 25:11",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 61:6",
+        "confidence": "high",
+        "rationale": "The explanation that Abraham refrained from blessing Isaac so as not to provoke Ishmael's resentment, leaving God to bless Isaac after Abraham's death, directly parallels Bereshit Rabbah 61:6."
+      },
+      "grok": {
+        "ref": "Genesis 25:11",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 61 (on Gen 25:11)",
+        "confidence": "high",
+        "rationale": "Abraham withholding Isaac’s blessing lest Ishmael claim one, so that God blesses Isaac only after Abraham’s death, is the Bereshit Rabbah reading of this verse; Beer-lahai-roi itself is already biblical."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 5.2632
+      },
+      "features": {
+        "n_tokens": 38,
+        "jpa_count": 2,
+        "jpa_per_100w": 5.2632,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.6316,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.6316,
+        "ljla_share": 0.3333,
+        "hits": {
+          "jpa": {
+            "hama_see": 1,
+            "begin_because": 1
+          },
+          "ljla": {
+            "min_biglal": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.1561,
+      "pre_best_ref": "PRE 32:3",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 25:21",
+      "book": "Genesis",
+      "residual_len": 38,
+      "antigravity": {
+        "ref": "Genesis 25:21",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Yevamot 64a; Bereshit Rabbah 63:5",
+        "confidence": "moderate",
+        "rationale": "Reading the verb of entreaty as overturning God's decree and stating that Isaac himself was also barren come from b. Yevamot 64a and Bereshit Rabbah 63:5, while locating the prayer at Mount Moriah parallels Pirkei DeRabbi Eliezer 32."
+      },
+      "grok": {
+        "ref": "Genesis 25:21",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 63:5; Bavli Yevamot 64a",
+        "confidence": "moderate",
+        "rationale": "Overturning the decree by prayer and the mutual barrenness of Isaac and Rebecca are classical Amoraic; prayer at the Akedah site is fuller in Pirkei de-Rabbi Eliezer 32 and the figure of twenty-two years is not the usual twenty."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 38,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.6316,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.6316,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0489,
+      "pre_best_ref": "PRE 2:3",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 25:29",
+      "book": "Genesis",
+      "residual_len": 34,
+      "antigravity": {
+        "ref": "Genesis 25:29",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Bava Batra 16b",
+        "confidence": "high",
+        "rationale": "Jacob cooking lentils for Isaac on the day Abraham died while Esau committed five specific sins (idolatry, murder, violating a betrothed maiden, denying the afterlife, and despising the birthright) reproduces b. Bava Batra 16b verbatim."
+      },
+      "grok": {
+        "ref": "Genesis 25:29",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bavli Bava Batra 16b; Bereshit Rabbah 63",
+        "confidence": "high",
+        "rationale": "Lentils cooked on the day Abraham died and Esau’s five crimes that day (idolatry, bloodshed, the betrothed girl, denial of the afterlife, contempt for the birthright) are the Bava Batra 16b / Bereshit Rabbah cluster, with a slightly compressed heresy list."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 34,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.9412,
+        "ljla_count": 2,
+        "ljla_per_100w": 5.8824,
+        "sla_count": 1,
+        "sla_per_100w": 2.9412,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 2.9412,
+        "ljla_share": 0.6667,
+        "hits": {
+          "jpa": {
+            "arum_because": 1
+          },
+          "ljla": {
+            "alma_deati": 1,
+            "kappara_atone": 1
+          },
+          "sla": {
+            "uleima_youth": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0553,
+      "pre_best_ref": "PRE 8:4",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 27:41",
+      "book": "Genesis",
+      "residual_len": 39,
+      "antigravity": {
+        "ref": "Genesis 27:41",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 67:8",
+        "confidence": "high",
+        "rationale": "Esau resolving not to act like Cain—who killed Abel during Adam's lifetime allowing Adam to beget Seth—so that he will be both slayer and sole heir matches Bereshit Rabbah 67:8 verbatim."
+      },
+      "grok": {
+        "ref": "Genesis 27:41",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 67:8",
+        "confidence": "high",
+        "rationale": "Esau’s refusal to repeat Cain’s mistake, waiting until Isaac’s mourning so he can kill Jacob and still inherit, is the Genesis Rabbah expansion; Josephus has only the delayed murder."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.5641,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 39,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.5641,
+        "sla_count": 1,
+        "sla_per_100w": 2.5641,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 2.5641,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "heikhma_like": 1
+          },
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.073,
+      "pre_best_ref": "PRE 52:5",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 29:12",
+      "book": "Genesis",
+      "residual_len": 43,
+      "antigravity": {
+        "ref": "Genesis 29:12",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 70:13; b. Megillah 13b; b. Bava Batra 123a",
+        "confidence": "high",
+        "rationale": "Rachel warning Jacob that Laban is a trickster and Jacob replying that he can match and surpass Laban's trickery directly parallels Bereshit Rabbah 70:13, b. Megillah 13b, and b. Bava Batra 123a."
+      },
+      "grok": {
+        "ref": "Genesis 29:12",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 70:13 (cf. b. Megillah 13b)",
+        "confidence": "high",
+        "rationale": "Rachel’s warning that Laban is a deceiver and Jacob’s reply that he is the greater deceiver, with God on his side, is the Amoraic dialogue; Jubilees retells the meeting without it."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 43,
+        "jpa_count": 4,
+        "jpa_per_100w": 9.3023,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -9.3023,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 4
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0442,
+      "pre_best_ref": "PRE 37:5",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 30:21",
+      "book": "Genesis",
+      "residual_len": 45,
+      "antigravity": {
+        "ref": "Genesis 30:21",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Berakhot 60a; Bereshit Rabbah 72:6",
+        "confidence": "moderate",
+        "rationale": "Leah's legal reasoning that half the tribes are hers and Rachel should not have fewer than a handmaid, prompting her prayer regarding Dinah, originates in b. Berakhot 60a and Bereshit Rabbah 72:6, with TgPsJ resolving the miracle via a womb-swap rather than sex transformation."
+      },
+      "grok": {
+        "ref": "Genesis 30:21",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Berakhot 60a",
+        "confidence": "high",
+        "rationale": "Leah’s plea that Rachel bear two tribes like each handmaid, and the exchange of Joseph and Dinah in the womb, is the aggadah in b. Berakhot 60a."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.2222,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 45,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.2222,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.2222,
+        "sla_count": 1,
+        "sla_per_100w": 2.2222,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "arum_because": 1
+          },
+          "ljla": {
+            "heikhma_like": 1
+          },
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0434,
+      "pre_best_ref": "PRE 38:13",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 32:25",
+      "book": "Genesis",
+      "residual_len": 56,
+      "antigravity": {
+        "ref": "Genesis 32:25",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 37",
+        "confidence": "high",
+        "rationale": "The angel Michael confronting Jacob at the Jabbok over tithing his sons, excluding the four firstborns, and selecting Levi as the tenth portion for God specifically parallels Pirkei DeRabbi Eliezer 37."
+      },
+      "grok": {
+        "ref": "Genesis 32:25",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 37",
+        "confidence": "high",
+        "rationale": "The Jabbok dialogue exempting four maternal firstborns, counting from Simeon, and fixing Levi as the tithe is the PRE 37 scene; Jubilees 32 tithes Levi at Bethel by a different count."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 3.5714,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 56,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 1,
+        "ljla_per_100w": 1.7857,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 1.7857,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "treisar_twelve": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.1142,
+      "pre_best_ref": "PRE 37:5",
+      "adversarial_audit": {
+        "ref": "Genesis 32:25",
+        "verdict": "DOWNGRADE_TO_AMORAIC",
+        "counter_citation": "Bereshit Rabbah 70:7",
+        "note": "Excluding the four firstborns and counting Levi as the tenth is already R. Levi's exegesis of the vow, however PRE-like the Jabbok framing is."
+      },
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 35:22",
+      "book": "Genesis",
+      "residual_len": 54,
+      "antigravity": {
+        "ref": "Genesis 35:22",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Shabbat 55b",
+        "confidence": "high",
+        "rationale": "Reinterpreting Reuben's act as merely disturbing Bilhah's bed out of zeal for Leah and reading the twelve sons' count as proof that Jacob had no unworthy offspring directly parallels b. Shabbat 55b."
+      },
+      "grok": {
+        "ref": "Genesis 35:22",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Shabbat 55b",
+        "confidence": "moderate",
+        "rationale": "Reuben only disarranging the bed, reckoned as if he had lain with Bilhah, is stated by R. Yonatan in b. Shabbat 55b; the Ishmael/Esau lament is not secured in that sugya."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 3,
+        "pure_ljla_per_100w": 5.5556,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 54,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 4,
+        "ljla_per_100w": 7.4074,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 7.4074,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "heikhma_like": 1,
+            "ilavoi_upon": 1,
+            "dilma_lest": 1,
+            "treisar_twelve": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0868,
+      "pre_best_ref": "PRE 30:7",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 43:33",
+      "book": "Genesis",
+      "residual_len": 34,
+      "antigravity": {
+        "ref": "Genesis 43:33",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 92:5",
+        "confidence": "high",
+        "rationale": "Joseph tapping his silver cup as if divining in order to seat the brothers grouped by their respective mothers and placing Benjamin beside himself directly parallels Bereshit Rabbah 92:5."
+      },
+      "grok": {
+        "ref": "Genesis 43:33",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah on Genesis 43:33",
+        "confidence": "moderate",
+        "rationale": "Striking the silver cup like a diviner and seating the brothers by mothers (Leah, Zilpah, Bilhah, and Benjamin) is the Genesis Rabbah expansion of the biblical birth-order seating; no secure Second Temple or Tannaitic source."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.9412
+      },
+      "features": {
+        "n_tokens": 34,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.9412,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 2,
+        "hebraism_per_100w": 5.8824,
+        "ljla_minus_jpa_per_100w": -2.9412,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "zeir_small": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {
+            "halakha": 2
+          }
+        }
+      },
+      "pre_max_sim": 0.0531,
+      "pre_best_ref": "PRE 45:3",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 43:34",
+      "book": "Genesis",
+      "residual_len": 45,
+      "antigravity": {
+        "ref": "Genesis 43:34",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 92:5; b. Shabbat 139a",
+        "confidence": "high",
+        "rationale": "Both the breakdown of Benjamin's five portions (his own plus gifts from Joseph, Asenath, and Joseph's two sons) and the statement that neither Joseph nor his brothers drank wine since their separation appear verbatim in Bereshit Rabbah 92:5 and b. Shabbat 139a."
+      },
+      "grok": {
+        "ref": "Genesis 43:34",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 92:5",
+        "confidence": "high",
+        "rationale": "Benjamin’s five portions—his own, Joseph’s, Asenath’s, and those of the two sons—and the vow of no wine until reunion are in Bereshit Rabbah 92:5."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 45,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.046,
+      "pre_best_ref": "PRE 38:18",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 45:28",
+      "book": "Genesis",
+      "residual_len": 33,
+      "antigravity": {
+        "ref": "Genesis 45:28",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Jacob's thanksgiving speech listing deliverance from Esau, Laban, and pursuing Canaanites is characteristic of the Palestinian Targum tradition without a secure extra-Targumic parallel anchored to Gen 45:28."
+      },
+      "grok": {
+        "ref": "Genesis 45:28",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Jacob’s catalogue of rescues from Esau, Laban, and pursuing Canaanites, plus consolations he did not expect, has no secure parallel in Jubilees, Josephus, the Tannaitic corpora, classical Amoraic midrash, PRE, or Tanchuma."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 6,
+        "pure_jpa_non_arum_per_100w": 18.1818
+      },
+      "features": {
+        "n_tokens": 33,
+        "jpa_count": 7,
+        "jpa_per_100w": 21.2121,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -21.2121,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "hama_see": 2,
+            "kedon_now": 2,
+            "sagi_much": 2,
+            "sheizav_save": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0432,
+      "pre_best_ref": "PRE 24:3",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Genesis 46:21",
+      "book": "Genesis",
+      "residual_len": 44,
+      "antigravity": {
+        "ref": "Genesis 46:21",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Sotah 36b; Bereshit Rabbah 94:8",
+        "confidence": "high",
+        "rationale": "Explaining the names of all ten sons of Benjamin as memorials to the loss and captivity of his brother Joseph is first attested in b. Sotah 36b and Bereshit Rabbah 94:8."
+      },
+      "grok": {
+        "ref": "Genesis 46:21",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The ten etymologies tying every son of Benjamin to the separation from Joseph are not securely attested in Second Temple, Tannaitic, or classical Amoraic texts."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 44,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 1,
+        "sla_per_100w": 2.2727,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {
+            "haza_see": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0503,
+      "pre_best_ref": "PRE 48:2",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Genesis 50:13",
+      "book": "Genesis",
+      "residual_len": 83,
+      "antigravity": {
+        "ref": "Genesis 50:13",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Sotah 13a",
+        "confidence": "moderate",
+        "rationale": "The core narrative of Esau contesting Jacob's burial at Machpelah, Naphtali running to Egypt for the deed, and Hushim son of Dan slaying Esau is attested in b. Sotah 13a, though the sword and Esau's head rolling into Isaac's lap align with Pirkei DeRabbi Eliezer 39."
+      },
+      "grok": {
+        "ref": "Genesis 50:13",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Sotah 13a",
+        "confidence": "moderate",
+        "rationale": "Esau blocking burial in Machpelah until Naphtali brings the deed from Egypt, and Hushim son of Dan killing him, is told in b. Sotah 13a; PsJ’s sword and the head resting in Isaac’s lap are fuller than the Bavli’s club-and-eyes version."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 2.4096,
+        "pure_jpa_non_arum_count": 3,
+        "pure_jpa_non_arum_per_100w": 3.6145
+      },
+      "features": {
+        "n_tokens": 83,
+        "jpa_count": 3,
+        "jpa_per_100w": 3.6145,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 1,
+        "greek_per_100w": 1.2048,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.6145,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "sagi_much": 1,
+            "lego_inside": 2
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {
+            "legion": 1
+          },
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.121,
+      "pre_best_ref": "PRE 39:14",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Genesis 50:20",
+      "book": "Genesis",
+      "residual_len": 39,
+      "antigravity": {
+        "ref": "Genesis 50:20",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 100:8",
+        "confidence": "high",
+        "rationale": "Explaining that Joseph ceased dining with his brothers after Jacob's death not from a grudge but because he no longer wished to sit at the head above them once Jacob was gone parallels Bereshit Rabbah 100:8."
+      },
+      "grok": {
+        "ref": "Genesis 50:20",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The biblical ‘you meant evil, God meant good’ is widely glossed, but the meal-watch clause and Jacob seating Joseph at the head so he now forgoes that honor are not pinned to a named midrash."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 5.1282
+      },
+      "features": {
+        "n_tokens": 39,
+        "jpa_count": 3,
+        "jpa_per_100w": 7.6923,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.5641,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -5.1282,
+        "ljla_share": 0.25,
+        "hits": {
+          "jpa": {
+            "kedon_now": 1,
+            "begin_because": 1,
+            "sheizav_save": 1
+          },
+          "ljla": {
+            "min_biglal": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0494,
+      "pre_best_ref": "PRE 20:9",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Genesis 50:3",
+      "book": "Genesis",
+      "residual_len": 43,
+      "antigravity": {
+        "ref": "Genesis 50:3",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "t. Sotah 10:8-9; Sifrei Devarim 38",
+        "confidence": "moderate",
+        "rationale": "The motif that the famine in Egypt ended after only two years through Jacob's merit is already attested in t. Sotah 10:8-9 and Sifrei Devarim 38, though the specific forty-two-year total reduced by forty years is unattested in those Tannaitic parallels."
+      },
+      "grok": {
+        "ref": "Genesis 50:3",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Amoraic texts know that Joseph’s famine was cut to two years when Jacob reached Egypt, but the decree of forty-two years with forty withheld, plus this Egyptian eulogy, is not securely anchored to a named source."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 4.6512
+      },
+      "features": {
+        "n_tokens": 43,
+        "jpa_count": 3,
+        "jpa_per_100w": 6.9767,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.3256,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -4.6511,
+        "ljla_share": 0.25,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "ilin_these": 2
+          },
+          "ljla": {
+            "gezeira_decree": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0868,
+      "pre_best_ref": "PRE 48:3",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Genesis 5:3",
+      "book": "Genesis",
+      "residual_len": 34,
+      "antigravity": {
+        "ref": "Genesis 5:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 22",
+        "confidence": "high",
+        "rationale": "Explaining Gen 5:3 to mean that Cain did not resemble Adam and was excluded from Adam's genealogy until Seth was born in his likeness specifically parallels Pirkei DeRabbi Eliezer 22."
+      },
+      "grok": {
+        "ref": "Genesis 5:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 22",
+        "confidence": "moderate",
+        "rationale": "Cain not in Adam’s likeness and Cain’s line excluded from the book of Adam’s generations is the PRE 22 formulation; Bavli Eruvin 18b and Bereshit Rabbah only say the prior 130 years produced demons, not this Cain genealogy."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 34,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.9412,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.9412,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0698,
+      "pre_best_ref": "PRE 21:2",
+      "adversarial_audit": {
+        "ref": "Genesis 5:3",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Cain's lack of Adam's likeness and omission from the genealogy is PRE 22; b. Eruvin 18b concerns demons during the 130 years, a different motif."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Genesis 8:20",
+      "book": "Genesis",
+      "residual_len": 33,
+      "antigravity": {
+        "ref": "Genesis 8:20",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei DeRabbi Eliezer 31",
+        "confidence": "high",
+        "rationale": "Identifying Noah's altar as the very altar built by Adam upon expulsion from Eden, used by Cain and Abel, destroyed by the Flood, and rebuilt by Noah directly parallels Pirkei DeRabbi Eliezer 31."
+      },
+      "grok": {
+        "ref": "Genesis 8:20",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 23",
+        "confidence": "high",
+        "rationale": "Adam's altar, used by Cain and Abel, wrecked by the Flood, rebuilt by Noah, who offers four clean animals, is the PRE 23 narrative."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 33,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 1,
+        "ljla_per_100w": 3.0303,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 3.0303,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "began_eden": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.1118,
+      "pre_best_ref": "PRE 31:8",
+      "adversarial_audit": {
+        "ref": "Genesis 8:20",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "One altar from Adam through Cain and Abel, destroyed by the flood and rebuilt by Noah, is PRE's altar-chain and is not in Bereshit Rabbah or the Bavli."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Leviticus 10:16",
+      "book": "Leviticus",
+      "residual_len": 36,
+      "antigravity": {
+        "ref": "Leviticus 10:16",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Shemini 2:1",
+        "confidence": "high",
+        "rationale": "Identifying the three sin-offering goats brought on that day—the New Moon goat, the people's goat, and Nahshon's dedication goat—directly parallels Sifra Shemini 2:1."
+      },
+      "grok": {
+        "ref": "Leviticus 10:16",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "baraita, b. Zevachim 101b",
+        "confidence": "moderate",
+        "rationale": "A baraita names the same three goats (Rosh Chodesh, the people's chatat, and Nachshon's), though it holds that only one was burned."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 36,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0604,
+      "pre_best_ref": "PRE 45:3",
+      "adversarial_audit": {
+        "ref": "Leviticus 10:16",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The three goats of that day, including Nahshon's and the new-moon goat, are already in Sifra Shemini and the baraita at b. Zevachim 101b."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Leviticus 10:3",
+      "book": "Leviticus",
+      "residual_len": 30,
+      "antigravity": {
+        "ref": "Leviticus 10:3",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Shemini (Mekhilta de-Miluim) 1:37-38",
+        "confidence": "high",
+        "rationale": "Both locating God's earlier warning at Sinai and stating that Aaron received a reward for his silence are directly attested in Sifra Shemini (Mekhilta de-Miluim) 1:37-38."
+      },
+      "grok": {
+        "ref": "Leviticus 10:3",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Shemini, Mekhilta deMiluim II 36",
+        "confidence": "high",
+        "rationale": "Sifra says the word was told to Moses at Sinai and that Aaron was silent and was rewarded for his silence."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 3.3333,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 30,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 1,
+        "ljla_per_100w": 3.3333,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 3.3333,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0648,
+      "pre_best_ref": "PRE 48:11",
+      "adversarial_audit": {
+        "ref": "Leviticus 10:3",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Aaron’s reward for silence and the Sinai proof-text (Exod 29:43) are in Sifra, Mekhilta de-Miluim and the baraita at b. Zevahim 115b, not a late invention."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Leviticus 14:7",
+      "book": "Leviticus",
+      "residual_len": 33,
+      "antigravity": {
+        "ref": "Leviticus 14:7",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Although burying the slaughtered bird in front of the leper derives from m. Negaim 14:1, the central omen that the released bird returns to the man's house that day if he is destined to relapse is unique to TgPsJ."
+      },
+      "grok": {
+        "ref": "Leviticus 14:7",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Negaim 14:1",
+        "confidence": "moderate",
+        "rationale": "Mishnah Negaim 14:1 has seven sprinklings on the forehead in one view and burial of the slaughtered bird before the leper; the live bird's return is not attested there."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 33,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0407,
+      "pre_best_ref": "PRE 18:4",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Leviticus 15:19",
+      "book": "Leviticus",
+      "residual_len": 30,
+      "antigravity": {
+        "ref": "Leviticus 15:19",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Niddah 2:6-7",
+        "confidence": "high",
+        "rationale": "The exact halakhic enumeration of the five impure colors of menstrual blood—red, black, saffron, earthy clay water, and red wine diluted with two parts water—reproduces m. Niddah 2:6-7 verbatim."
+      },
+      "grok": {
+        "ref": "Leviticus 15:19",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mishnah Niddah 2:6–7",
+        "confidence": "high",
+        "rationale": "The five impure blood colors, including saffron, earth-colored, and wine diluted with two parts water, match the Mishnah’s list and its definition of mezeg."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 30,
+        "jpa_count": 1,
+        "jpa_per_100w": 3.3333,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.3333,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "arum_because": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0478,
+      "pre_best_ref": "PRE 13:4",
+      "adversarial_audit": {
+        "ref": "Leviticus 15:19",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The five blood colors and the two-parts-water test copy m. Niddah 2:6–7 and are not inferable from the bare biblical word dam."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Leviticus 16:4",
+      "book": "Leviticus",
+      "residual_len": 35,
+      "antigravity": {
+        "ref": "Leviticus 16:4",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "y. Yoma 7:3 (44b); b. Rosh Hashanah 26a; Vayikra Rabbah 21:10",
+        "confidence": "moderate",
+        "rationale": "The core aggadic gloss forbidding the High Priest from entering in golden garments so as not to recall the Golden Calf is first attested in y. Yoma 7:3, b. Rosh Hashanah 26a, and Vayikra Rabbah 21:10, paired with the Tannaitic 40-se'ah immersion measure (m. Mikvaot 1:7)."
+      },
+      "grok": {
+        "ref": "Leviticus 16:4",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Leviticus Rabbah 21:10",
+        "confidence": "high",
+        "rationale": "Leviticus Rabbah 21:10 bars the inner service in gold garments lest the gold recall the golden calf."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.8571,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 35,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.8571,
+        "sla_count": 1,
+        "sla_per_100w": 2.8571,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 2.8571,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 1
+          },
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0768,
+      "pre_best_ref": "PRE 36:1",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Leviticus 20:17",
+      "book": "Leviticus",
+      "residual_len": 42,
+      "antigravity": {
+        "ref": "Leviticus 20:17",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Kedoshim 11:11",
+        "confidence": "high",
+        "rationale": "Explaining the Hebrew word chesed as God's special kindness allowing the first human generation to marry their sisters to populate the world before the law was given matches Sifra Kedoshim 11:11 verbatim."
+      },
+      "grok": {
+        "ref": "Leviticus 20:17",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Reading hesed as a pre-covenant kindness that populated the world, then as post-covenant death by plague, is not securely found in Second Temple, Tannaitic, or classical Amoraic sources."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.381,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.381
+      },
+      "features": {
+        "n_tokens": 42,
+        "jpa_count": 2,
+        "jpa_per_100w": 4.7619,
+        "ljla_count": 2,
+        "ljla_per_100w": 4.7619,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "hama_see": 1
+          },
+          "ljla": {
+            "metul_because": 1,
+            "min_biglal": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0295,
+      "pre_best_ref": "PRE 12:8",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Leviticus 23:42",
+      "book": "Leviticus",
+      "residual_len": 42,
+      "antigravity": {
+        "ref": "Leviticus 23:42",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "m. Sukkah 1:1, 1:4, 2:8; t. Sukkah 1:13",
+        "confidence": "high",
+        "rationale": "Every halakhic detail—two full walls plus a handbreadth third, more shade than sun, detached vegetation for festival shade, seven-by-ten handbreadth dimensions, and obligating minors independent of their mothers—derives from m. Sukkah 1:1, 1:4, 2:8 and t. Sukkah 1:13."
+      },
+      "grok": {
+        "ref": "Leviticus 23:42",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Mishnah Sukkah 1:1; 1:4; 2:8",
+        "confidence": "high",
+        "rationale": "Shade exceeding sun, ten-handbreadth height, skhakh grown from the ground, and the minor who no longer needs his mother are Mishnaic sukkah rules."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.381,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 4.7619
+      },
+      "features": {
+        "n_tokens": 42,
+        "jpa_count": 2,
+        "jpa_per_100w": 4.7619,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.381,
+        "sla_count": 1,
+        "sla_per_100w": 2.381,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 1,
+        "hebraism_per_100w": 2.381,
+        "ljla_minus_jpa_per_100w": -2.3809,
+        "ljla_share": 0.3333,
+        "hits": {
+          "jpa": {
+            "sagi_much": 1,
+            "zeir_small": 1
+          },
+          "ljla": {
+            "afilu_even": 1
+          },
+          "sla": {
+            "taman_there": 1
+          },
+          "greek": {},
+          "hebraism": {
+            "halakha": 1
+          }
+        }
+      },
+      "pre_max_sim": 0.0486,
+      "pre_best_ref": "PRE 22:2",
+      "adversarial_audit": {
+        "ref": "Leviticus 23:42",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Ten handbreadths, shade over sun, detached produce of the ground, and the child who no longer needs his mother are Mishnah Sukkah, not PRE or Tanchuma."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Leviticus 24:10",
+      "book": "Leviticus",
+      "residual_len": 51,
+      "antigravity": {
+        "ref": "Leviticus 24:10",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Emor 14:1",
+        "confidence": "high",
+        "rationale": "The blasphemer's dispute arising from his attempt to pitch his tent in the tribe of Dan and being refused because tribal encampments follow paternal lineage directly parallels Sifra Emor 14:1."
+      },
+      "grok": {
+        "ref": "Leviticus 24:10",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra Emor parashah 14",
+        "confidence": "moderate",
+        "rationale": "The blasphemer as child of the Egyptian Moses killed, rejected from Dan's camp because Israel encamps by the father's house, and coming from Moses' court, is the Sifra Emor 14 account."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.9608
+      },
+      "features": {
+        "n_tokens": 51,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.9608,
+        "ljla_count": 1,
+        "ljla_per_100w": 1.9608,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "lego_inside": 1
+          },
+          "ljla": {
+            "min_biglal": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0743,
+      "pre_best_ref": "PRE 48:21",
+      "adversarial_audit": {
+        "ref": "Leviticus 24:10",
+        "verdict": "DOWNGRADE_TO_AMORAIC",
+        "counter_citation": "Vayikra Rabbah 32:3–4",
+        "note": "The taskmaster’s murder and impregnation of Shelomith and the lost Dan-encampment suit are Vayikra Rabbah 32; Sifra Emor 14 is the stoning law and does not tell this biography."
+      },
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Leviticus 8:15",
+      "book": "Leviticus",
+      "residual_len": 53,
+      "antigravity": {
+        "ref": "Leviticus 8:15",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Explaining the purification of the altar as removing doubt lest officers extorted Tabernacle donations or donors gave reluctantly out of fear of the herald is an idiosyncratic moral-ritual gloss unique to TgPsJ."
+      },
+      "grok": {
+        "ref": "Leviticus 8:15",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Moses’ use of the bull’s blood to clear the altar of suspected forced or stolen Tabernacle contributions is not securely found in Sifra, the Talmuds, or other classical midrash."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 3.7736,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 53,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 4,
+        "ljla_per_100w": 7.5472,
+        "sla_count": 2,
+        "sla_per_100w": 3.7736,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 7.5472,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 2,
+            "dilma_lest": 2
+          },
+          "sla": {
+            "haza_see": 2
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0558,
+      "pre_best_ref": "PRE 29:15",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Leviticus 9:2",
+      "book": "Leviticus",
+      "residual_len": 31,
+      "antigravity": {
+        "ref": "Leviticus 9:2",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Shemini (Mekhilta de-Miluim) 1:3",
+        "confidence": "moderate",
+        "rationale": "The primary exegetical motif that Aaron's calf atones for the Golden Calf he made at Horeb is explicitly attested in Sifra Shemini 1:3, combined here with the Akedah ram motif and Satanic-accusation framing."
+      },
+      "grok": {
+        "ref": "Leviticus 9:2",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Shemini, Mekhilta deMiluim II 3",
+        "confidence": "moderate",
+        "rationale": "Sifra has Moses tell Aaron to placate the Accuser with a calf that atones for the calf; the olah-ram as Isaac's merit is not in that passage."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 3.2258,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 31,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 3,
+        "ljla_per_100w": 9.6774,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 9.6774,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 1,
+            "min_biglal": 1,
+            "zekhuta_merit": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0437,
+      "pre_best_ref": "PRE 41:5",
+      "adversarial_audit": {
+        "ref": "Leviticus 9:2",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Calf for the Horeb calf and ram for the Akedah are the Mekhilta de-Miluim reading of Lev 9:2; the Satan clause is the same atonement motive, not a PRE plot."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Leviticus 9:23",
+      "book": "Leviticus",
+      "residual_len": 42,
+      "antigravity": {
+        "ref": "Leviticus 9:23",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra, Shemini (Mekhilta de-Miluim) 1:35",
+        "confidence": "high",
+        "rationale": "Aaron's distress and shame when the Shekhinah failed to appear after his offerings, prompting Moses and Aaron to enter the Tent of Meeting and pray together before blessing Israel, directly parallels Sifra Shemini (Mekhilta de-Miluim) 1:35."
+      },
+      "grok": {
+        "ref": "Leviticus 9:23",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifra Shemini, Mekhilta de-Milluim on Lev 9:23",
+        "confidence": "high",
+        "rationale": "Sifra already explains the delayed Shekhinah by Aaron’s shame, their entry to seek mercy, and the revelation that follows."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 2.381,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 42,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.381,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.381,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 2,
+        "hebraism_per_100w": 4.7619,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "bavot_prayer": 1
+          },
+          "ljla": {
+            "dilma_lest": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {
+            "shekhina": 2
+          }
+        }
+      },
+      "pre_max_sim": 0.0677,
+      "pre_best_ref": "PRE 17:2",
+      "adversarial_audit": {
+        "ref": "Leviticus 9:23",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Aaron’s shame that the Shekhinah did not descend, the joint entry, and the prayer are the Torat Kohanim passage Rashi quotes on Lev 9:23."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Leviticus 9:3",
+      "book": "Leviticus",
+      "residual_len": 44,
+      "antigravity": {
+        "ref": "Leviticus 9:3",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bereshit Rabbah 84:19; Vayikra Rabbah 2:11",
+        "confidence": "moderate",
+        "rationale": "Linking the sin-offering goat to Joseph's brothers' goat (Bereshit Rabbah 84:19) and the lamb to Isaac's binding (Vayikra Rabbah 2:11), alongside the Golden Calf link from Sifra Shemini 1:3, reflects Classical Amoraic typology with a distinctive TgPsJ Satanic framing."
+      },
+      "grok": {
+        "ref": "Leviticus 9:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Tanchuma Shemini",
+        "confidence": "moderate",
+        "rationale": "The goat for the brothers' goat and the accusing satan, the calf for the golden calf, and the lamb for Isaac's binding match the Tanchuma Shemini etiology."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 4,
+        "pure_ljla_per_100w": 9.0909,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 44,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 5,
+        "ljla_per_100w": 11.3636,
+        "sla_count": 1,
+        "sla_per_100w": 2.2727,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 11.3636,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 4,
+            "zekhuta_merit": 1
+          },
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0442,
+      "pre_best_ref": "PRE 28:9",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Numbers 15:32",
+      "book": "Numbers",
+      "residual_len": 46,
+      "antigravity": {
+        "ref": "Numbers 15:32",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifrei Bemidbar 113; b. Shabbat 96b",
+        "confidence": "moderate",
+        "rationale": "Identifying the wood-gatherer as from the house of Joseph (Zelophehad), noting the Sabbath penalty was unknown, and specifying his act as uprooting/plucking are attested in Sifrei Bemidbar 113 and a baraita in b. Shabbat 96b, though his altruistic speech is unique to TgPsJ and later lore."
+      },
+      "grok": {
+        "ref": "Numbers 15:32",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifrei Bamidbar 113–114; b. Shabbat 96b; b. Bava Batra 119b",
+        "confidence": "high",
+        "rationale": "Tannaitic tradition already has a Josephite, identified by R. Akiva as Zelophehad, who gathered wood for Heaven’s sake because Israel knew a Sabbath death penalty existed but not its form."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.1739
+      },
+      "features": {
+        "n_tokens": 46,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.1739,
+        "ljla_count": 1,
+        "ljla_per_100w": 2.1739,
+        "sla_count": 1,
+        "sla_per_100w": 2.1739,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {
+            "gezeira_decree": 1
+          },
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0617,
+      "pre_best_ref": "PRE 39:8",
+      "adversarial_audit": {
+        "ref": "Numbers 15:32",
+        "verdict": "DOWNGRADE_TO_UNCERTAIN",
+        "counter_citation": "none",
+        "note": "Sifrei Bamidbar 113–114 and b. Shabbat 96b / b. Bava Batra 119b only identify Zelophehad and say the mode of execution was unknown; the staged monologue is in none of them and is not demonstrably Tanchuma or PRE."
+      },
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Numbers 16:2",
+      "book": "Numbers",
+      "residual_len": 46,
+      "antigravity": {
+        "ref": "Numbers 16:2",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "y. Sanhedrin 10:1 (27d)",
+        "confidence": "high",
+        "rationale": "Korah and his followers challenging Moses' halakhah by wearing garments entirely of blue tekhelet in defiance of the single-thread tzitzit rule is first attested in y. Sanhedrin 10:1 (27d)."
+      },
+      "grok": {
+        "ref": "Numbers 16:2",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "y. Sanhedrin 10:1, 27d–28a",
+        "confidence": "high",
+        "rationale": "Korah’s confrontation with Moses over an all-tekhelet garment versus one blue thread is Palestinian-Amoraic and is not attested in Second Temple or Tannaitic corpora."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 46,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.1739,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -2.1739,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "pum_mouth": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0446,
+      "pre_best_ref": "PRE 16:13",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Numbers 16:26",
+      "book": "Numbers",
+      "residual_len": 42,
+      "antigravity": {
+        "ref": "Numbers 16:26",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Nedarim 64b",
+        "confidence": "moderate",
+        "rationale": "Tracing Dathan and Abiram's continuous wickedness across the Egypt-informer, manna/Sabbath-violation, and Korah episodes is first linked in b. Nedarim 64b (building on Mekhilta Vayassa 4 for the manna and echoed as a four-part dossier in Midrash Tanchuma Korach 7)."
+      },
+      "grok": {
+        "ref": "Numbers 16:26",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Shemot Rabbah 1:29; Tanhuma Shemot 10",
+        "confidence": "moderate",
+        "rationale": "The dossier that these men denounced Moses in Egypt and again sinned at the sea and over the manna and Sabbath is carried by Shemot Rabbah and Tanhuma, not by the named classical Amoraic collections."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 3,
+        "pure_jpa_non_arum_per_100w": 7.1429
+      },
+      "features": {
+        "n_tokens": 42,
+        "jpa_count": 3,
+        "jpa_per_100w": 7.1429,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 1,
+        "sla_per_100w": 2.381,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -7.1429,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "kedon_now": 1,
+            "begin_because": 1,
+            "talia_youth": 1
+          },
+          "ljla": {},
+          "sla": {
+            "haza_see": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0407,
+      "pre_best_ref": "PRE 48:12",
+      "final_label": "DISAGREE"
+    },
+    {
+      "ref": "Numbers 21:35",
+      "book": "Numbers",
+      "residual_len": 89,
+      "antigravity": {
+        "ref": "Numbers 21:35",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Berakhot 54b",
+        "confidence": "high",
+        "rationale": "Og uprooting a mountain matching Israel's camp, an insect boring it onto his neck locked by his lengthening teeth, and Moses jumping ten cubits with a ten-cubit axe to strike his ankle reproduce b. Berakhot 54b verbatim."
+      },
+      "grok": {
+        "ref": "Numbers 21:35",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "Bavli Berakhot 54b",
+        "confidence": "high",
+        "rationale": "Og uprooting a mountain, the boring creature, projecting teeth, and Moses striking the ankle with an axe are the Berakhot 54b legend; Mishnah Berakhot 9:1 mentions only the stone."
+      },
+      "consensus_pre_challenge": "CLASSICAL_AMORAIC",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 2.2472,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.1236
+      },
+      "features": {
+        "n_tokens": 89,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.1236,
+        "ljla_count": 3,
+        "ljla_per_100w": 3.3708,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 2.2472,
+        "ljla_share": 0.75,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {
+            "heikhma_like": 1,
+            "min_biglal": 1,
+            "dilma_lest": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0434,
+      "pre_best_ref": "PRE 48:21",
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Numbers 23:19",
+      "book": "Numbers",
+      "residual_len": 48,
+      "antigravity": {
+        "ref": "Numbers 23:19",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "high",
+        "rationale": "This expansion is a standard Palestinian Targumic theological paraphrase filling in God's patriarchal promises to multiply Israel and grant Canaan without a specific extra-Targumic midrashic parallel."
+      },
+      "grok": {
+        "ref": "Numbers 23:19",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "Specifying Balaam’s ‘He has said’ as the star-promise plus Canaan is a narrow gloss with no securely citable Second Temple, Tannaitic, or classical Amoraic parallel."
+      },
+      "consensus_pre_challenge": "UNIQUE_OR_UNCERTAIN",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 48,
+        "jpa_count": 3,
+        "jpa_per_100w": 6.25,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 1,
+        "sla_per_100w": 2.0833,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -6.25,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "of_also": 1,
+            "bar_nash_human": 2
+          },
+          "ljla": {},
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0781,
+      "pre_best_ref": "PRE 31:12",
+      "final_label": "UNIQUE_OR_UNCERTAIN"
+    },
+    {
+      "ref": "Numbers 25:8",
+      "book": "Numbers",
+      "residual_len": 165,
+      "antigravity": {
+        "ref": "Numbers 25:8",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Midrash Tanchuma Balak 21; Bamidbar Rabbah 20:25",
+        "confidence": "moderate",
+        "rationale": "The numbered twelve-miracle catalog for Phinehas (expanding the six-miracle core in Sifrei Bemidbar 131 and b. Sanhedrin 82b with details such as the angel flipping them, kept alive against corpse-impurity, and congealed blood) specifically parallels Midrash Tanchuma Balak 21 and Bamidbar Rabbah 20:25."
+      },
+      "grok": {
+        "ref": "Numbers 25:8",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Pirkei de-Rabbi Eliezer 47",
+        "confidence": "moderate",
+        "rationale": "The twelve-miracle catalogue, including the six-parasang carry and the inverted bodies, parallels PRE and Tanchuma; Bavli Sanhedrin 82b has only a six-miracle form."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 3,
+        "pure_ljla_per_100w": 1.8182,
+        "pure_jpa_non_arum_count": 2,
+        "pure_jpa_non_arum_per_100w": 1.2121
+      },
+      "features": {
+        "n_tokens": 165,
+        "jpa_count": 4,
+        "jpa_per_100w": 2.4242,
+        "ljla_count": 3,
+        "ljla_per_100w": 1.8182,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -0.606,
+        "ljla_share": 0.4286,
+        "hits": {
+          "jpa": {
+            "hama_see": 2,
+            "tsavah_cry": 2
+          },
+          "ljla": {
+            "metul_because": 1,
+            "min_biglal": 1,
+            "ilavoi_upon": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0538,
+      "pre_best_ref": "PRE 47:10",
+      "adversarial_audit": {
+        "ref": "Numbers 25:8",
+        "verdict": "DOWNGRADE_TO_AMORAIC",
+        "counter_citation": "b. Sanhedrin 82b",
+        "note": "R. Yohanan’s six miracles already include failure to separate, sealed mouths, and one spear through both sexual organs; twelve is a later widening of that Amoraic list, not its origin."
+      },
+      "final_label": "CLASSICAL_AMORAIC"
+    },
+    {
+      "ref": "Numbers 27:5",
+      "book": "Numbers",
+      "residual_len": 74,
+      "antigravity": {
+        "ref": "Numbers 27:5",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifrei Bemidbar 68, 133",
+        "confidence": "high",
+        "rationale": "Grouping Zelophehad's daughters among the four legal cases referred by Moses to God and noting Moses said 'I have not heard' to teach future judges deliberation and humility directly parallels Sifrei Bemidbar 68 and 133 (with m. Sanhedrin 4:1 on monetary vs. capital speed)."
+      },
+      "grok": {
+        "ref": "Numbers 27:5",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifrei Bamidbar 133",
+        "confidence": "moderate",
+        "rationale": "The four cases Moses referred upward, and his saying he had not heard so later judges would be quick in civil law, deliberate in capital cases, and unashamed to ask, is the Sifrei unit on Zelophehad’s daughters."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.3514
+      },
+      "features": {
+        "n_tokens": 74,
+        "jpa_count": 2,
+        "jpa_per_100w": 2.7027,
+        "ljla_count": 1,
+        "ljla_per_100w": 1.3514,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 1,
+        "greek_per_100w": 1.3514,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -1.3513,
+        "ljla_share": 0.3333,
+        "hits": {
+          "jpa": {
+            "arum_because": 1,
+            "begin_because": 1
+          },
+          "ljla": {
+            "min_biglal": 1
+          },
+          "sla": {},
+          "greek": {
+            "sanhedrin": 1
+          },
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0758,
+      "pre_best_ref": "PRE 38:22",
+      "adversarial_audit": {
+        "ref": "Numbers 27:5",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Sifrei Bamidbar 133 already has the four cases Moses would not decide and the lesson that later judges may say they have not heard."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Numbers 2:10",
+      "book": "Numbers",
+      "residual_len": 64,
+      "antigravity": {
+        "ref": "Numbers 2:10",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bamidbar Rabbah 2:7",
+        "confidence": "moderate",
+        "rationale": "Describing tribal banners colored after the breastplate gems and bearing animal emblems (here a stag substituted by Moses for a bull to avoid recalling the Golden Calf, echoing b. Chagigah 13b) parallels the late heraldic midrash in Bamidbar Rabbah 2:7 and is absent from classical Amoraic texts."
+      },
+      "grok": {
+        "ref": "Numbers 2:10",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bemidbar Rabbah 2:7 (Tanhuma-Yelammedenu, Bamidbar)",
+        "confidence": "high",
+        "rationale": "The three stone-colors, tribal names, central Shema, and four-mil Reuben standard match the Tanhuma/Bemidbar Rabbah degalim complex; the Moses ox-to-ram substitution is a PsJ variant of that late flag tradition, with no Second Temple or Tannaitic source."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 1,
+        "pure_ljla_per_100w": 1.5625,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.5625
+      },
+      "features": {
+        "n_tokens": 64,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.5625,
+        "ljla_count": 1,
+        "ljla_per_100w": 1.5625,
+        "sla_count": 1,
+        "sla_per_100w": 1.5625,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": 0.5,
+        "hits": {
+          "jpa": {
+            "hama_see": 1
+          },
+          "ljla": {
+            "metul_because": 1
+          },
+          "sla": {
+            "beram_however": 1
+          },
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0833,
+      "pre_best_ref": "PRE 36:11",
+      "adversarial_audit": {
+        "ref": "Numbers 2:10",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Breastplate colors, Shema legend, and ram emblem have no Tannaitic or classical Amoraic text and first appear in Tanhuma–Yelammedenu / Bamidbar Rabbah 2:7."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Numbers 2:18",
+      "book": "Numbers",
+      "residual_len": 49,
+      "antigravity": {
+        "ref": "Numbers 2:18",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bamidbar Rabbah 2:7",
+        "confidence": "moderate",
+        "rationale": "Ephraim's gem-colored heraldic banner inscribed with tribal names, a verse, and a youth emblem belongs to the late banner-heraldry tradition paralleled in Bamidbar Rabbah 2:7 and unattested in classical Amoraic literature."
+      },
+      "grok": {
+        "ref": "Numbers 2:18",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bemidbar Rabbah 2:7 (Tanhuma-Yelammedenu, Bamidbar)",
+        "confidence": "high",
+        "rationale": "Ephraim’s three breastplate colors, tribal names, and cloud inscription match the Tanhuma/Bemidbar Rabbah standards; the youth figure is PsJ’s variant where that midrash has an ox, with no earlier attestation."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 49,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0862,
+      "pre_best_ref": "PRE 36:7",
+      "adversarial_audit": {
+        "ref": "Numbers 2:18",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The three western stones and the cloud-verse inscription are the same late Yelammedenu banner-midrash, not an Amoraic or purely biblical inference."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Numbers 2:25",
+      "book": "Numbers",
+      "residual_len": 56,
+      "antigravity": {
+        "ref": "Numbers 2:25",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bamidbar Rabbah 2:7",
+        "confidence": "moderate",
+        "rationale": "Dan's gem-colored heraldic banner inscribed with tribal names, a biblical verse, and a basilisk/serpent emblem parallels the late heraldic banner midrash in Bamidbar Rabbah 2:7 and is absent from classical Amoraic sources."
+      },
+      "grok": {
+        "ref": "Numbers 2:25",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bemidbar Rabbah 2:7 (Tanhuma-Yelammedenu, Bamidbar)",
+        "confidence": "high",
+        "rationale": "Dan’s tricolor standard, three tribal names, and central ‘Return, O Lord’ verse are part of the same late degalim midrash; the serpent emblem follows Genesis 49 inside that complex, not an earlier named source."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 1.7857
+      },
+      "features": {
+        "n_tokens": 56,
+        "jpa_count": 1,
+        "jpa_per_100w": 1.7857,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -1.7857,
+        "ljla_share": 0.0,
+        "hits": {
+          "jpa": {
+            "lego_inside": 1
+          },
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0591,
+      "pre_best_ref": "PRE 18:11",
+      "adversarial_audit": {
+        "ref": "Numbers 2:25",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Dan’s sea-color stones and ‘Return, O Lord’ legend likewise lack a Bavli, Yerushalmi, or Tannaitic witness and track Bamidbar Rabbah 2:7."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Numbers 2:3",
+      "book": "Numbers",
+      "residual_len": 57,
+      "antigravity": {
+        "ref": "Numbers 2:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bamidbar Rabbah 2:7",
+        "confidence": "moderate",
+        "rationale": "While the 12-by-12-mile camp dimension appears in b. Eruvin 55b and b. Yoma 75b, the dominant heraldic expansion describing Judah's gem-colored banner inscribed with tribal names, a verse, and a lion emblem parallels the late midrash in Bamidbar Rabbah 2:7."
+      },
+      "grok": {
+        "ref": "Numbers 2:3",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Bemidbar Rabbah 2:7–9 (Tanhuma-Yelammedenu, Bamidbar)",
+        "confidence": "high",
+        "rationale": "The 12-by-12 mil camp, Judah’s three stone-colors, lion emblem, and central ‘Arise, O Lord’ inscription are the standard late degalim homily, absent from classical Amoraic and earlier corpora."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 3,
+        "pure_ljla_per_100w": 5.2632,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 57,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 3,
+        "ljla_per_100w": 5.2632,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 5.2632,
+        "ljla_share": 1.0,
+        "hits": {
+          "jpa": {},
+          "ljla": {
+            "metul_because": 1,
+            "treisar_twelve": 2
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0399,
+      "pre_best_ref": "PRE 45:6",
+      "adversarial_audit": {
+        "ref": "Numbers 2:3",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "The 12×12 mil camp and the three hoshen-matched colors and names on Judah’s standard are attested in Bemidbar Rabbah 2:7–9 and Tanhuma-Yelammedenu, which are the same late stratum, not in Bereshit/Vayikra Rabbah, Yerushalmi, Bavli, or a Tannaitic text."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Numbers 31:8",
+      "book": "Numbers",
+      "residual_len": 136,
+      "antigravity": {
+        "ref": "Numbers 31:8",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Midrash Tanchuma Mattot 4; Bamidbar Rabbah 22:5",
+        "confidence": "high",
+        "rationale": "Balaam flying through the air by sorcery and Phinehas invoking the Divine Name to fly after him, seize him by the head, and bring him down specifically parallels Midrash Tanchuma Mattot 4 and Bamidbar Rabbah 22:5."
+      },
+      "grok": {
+        "ref": "Numbers 31:8",
+        "label": "LATE_PRE_GEONIC",
+        "earliest_parallel": "Tanchuma Matot 4",
+        "confidence": "moderate",
+        "rationale": "The aerial duel by sorcery and the divine name, with Balaam’s plea and Phinehas’s indictment, is a Tanchuma–Numbers Rabbah narrative; Bavli Sanhedrin 105a only identifies Beor with Laban."
+      },
+      "consensus_pre_challenge": "LATE_PRE_GEONIC",
+      "pure_grammar": {
+        "pure_ljla_count": 2,
+        "pure_ljla_per_100w": 1.4706,
+        "pure_jpa_non_arum_count": 6,
+        "pure_jpa_non_arum_per_100w": 4.4118
+      },
+      "features": {
+        "n_tokens": 136,
+        "jpa_count": 6,
+        "jpa_per_100w": 4.4118,
+        "ljla_count": 1,
+        "ljla_per_100w": 0.7353,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": -3.6765,
+        "ljla_share": 0.1429,
+        "hits": {
+          "jpa": {
+            "hama_see": 2,
+            "kedon_now": 1,
+            "begin_because": 3
+          },
+          "ljla": {
+            "antun_you_pl": 1
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0661,
+      "pre_best_ref": "PRE 47:7",
+      "adversarial_audit": {
+        "ref": "Numbers 31:8",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Balaam’s aerial escape and Phinehas’s pursuit by the Divine Name, plus Zur = Balak, are Tanchuma Matot 4 / Bemidbar Rabbah 22:5; Bavli Sanhedrin 106b only restates the biblical sword-death and the wage motif."
+      },
+      "final_label": "LATE_PRE_GEONIC"
+    },
+    {
+      "ref": "Numbers 34:11",
+      "book": "Numbers",
+      "residual_len": 57,
+      "antigravity": {
+        "ref": "Numbers 34:11",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "t. Sheviit 4:11; Sifrei Devarim 51; m. Sukkah 3:1",
+        "confidence": "high",
+        "rationale": "The Roman-era Palestinian halakhic border toponymy (Apamea, Daphne, Cave of Paneas, Mount of Snow, Iron Mountain cliffs, Sea of Gennesaret) directly parallels the Tannaitic Baraita of the Borders in t. Sheviit 4:11, Sifrei Devarim 51, and m. Sukkah 3:1."
+      },
+      "grok": {
+        "ref": "Numbers 34:11",
+        "label": "EARLY_2T_TANNAITIC",
+        "earliest_parallel": "Sifrei Deuteronomy 51; Tosefta Shevi'it 4:11",
+        "confidence": "moderate",
+        "rationale": "Cave of Paneas, Mount of Snow, and Einan belong to the tannaitic boundary baraita; Apamea/Daphne continue that border itinerary, while the Edomite-capital and Arnon clauses are less securely anchored."
+      },
+      "consensus_pre_challenge": "EARLY_2T_TANNAITIC",
+      "pure_grammar": {
+        "pure_ljla_count": 0,
+        "pure_ljla_per_100w": 0.0,
+        "pure_jpa_non_arum_count": 0,
+        "pure_jpa_non_arum_per_100w": 0.0
+      },
+      "features": {
+        "n_tokens": 57,
+        "jpa_count": 0,
+        "jpa_per_100w": 0.0,
+        "ljla_count": 0,
+        "ljla_per_100w": 0.0,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 1,
+        "hebraism_per_100w": 1.7544,
+        "ljla_minus_jpa_per_100w": 0.0,
+        "ljla_share": null,
+        "hits": {
+          "jpa": {},
+          "ljla": {},
+          "sla": {},
+          "greek": {},
+          "hebraism": {
+            "mitzva": 1
+          }
+        }
+      },
+      "pre_max_sim": 0.0469,
+      "pre_best_ref": "PRE 36:11",
+      "adversarial_audit": {
+        "ref": "Numbers 34:11",
+        "verdict": "SURVIVES",
+        "counter_citation": "none",
+        "note": "Apamea, Daphne, Me‘arat Senias, Tur Talga, Tur Parzela, Ablu, and Damokha are the extra-biblical toponyms of the tannaitic border baraita in Sifrei Devarim 51 and t. Shevi‘it 4:11, not a PRE/Tanchuma invention or a plain reading of Numbers 34."
+      },
+      "final_label": "EARLY_2T_TANNAITIC"
+    },
+    {
+      "ref": "Numbers 35:25",
+      "book": "Numbers",
+      "residual_len": 49,
+      "antigravity": {
+        "ref": "Numbers 35:25",
+        "label": "CLASSICAL_AMORAIC",
+        "earliest_parallel": "b. Makkot 11a; y. Makkot 2:6 (31d)",
+        "confidence": "high",
+        "rationale": "Explaining that the High Priest is penalized with death because it was in his power to pray for Israel against sin and bloodshed and he failed to do so directly parallels b. Makkot 11a and y. Makkot 2:6."
+      },
+      "grok": {
+        "ref": "Numbers 35:25",
+        "label": "UNIQUE_OR_UNCERTAIN",
+        "earliest_parallel": "none",
+        "confidence": "moderate",
+        "rationale": "The high priest’s death as punishment for failing on Yom Kippur to pray against idolatry, sexual immorality, and innocent bloodshed is not securely anchored in a named earlier source."
+      },
+      "consensus_pre_challenge": "DISAGREE",
+      "pure_grammar": {
+        "pure_ljla_count": 3,
+        "pure_ljla_per_100w": 6.1224,
+        "pure_jpa_non_arum_count": 1,
+        "pure_jpa_non_arum_per_100w": 2.0408
+      },
+      "features": {
+        "n_tokens": 49,
+        "jpa_count": 1,
+        "jpa_per_100w": 2.0408,
+        "ljla_count": 2,
+        "ljla_per_100w": 4.0816,
+        "sla_count": 0,
+        "sla_per_100w": 0.0,
+        "greek_count": 0,
+        "greek_per_100w": 0.0,
+        "hebraism_count": 0,
+        "hebraism_per_100w": 0.0,
+        "ljla_minus_jpa_per_100w": 2.0408,
+        "ljla_share": 0.6667,
+        "hits": {
+          "jpa": {
+            "sagi_much": 1
+          },
+          "ljla": {
+            "metul_because": 2
+          },
+          "sla": {},
+          "greek": {},
+          "hebraism": {}
+        }
+      },
+      "pre_max_sim": 0.0715,
+      "pre_best_ref": "PRE 46:8",
+      "final_label": "DISAGREE"
+    }
+  ]
+}

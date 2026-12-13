@@ -1,0 +1,562 @@
+[
+  {
+    "ref": "Genesis 21:21",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 30",
+    "confidence": "high",
+    "rationale": "Naming Ishmael's wives Adisha (Aisha) and Fatima reflects a post-Islamic tradition explicitly attested in Pirkei DeRabbi Eliezer 30."
+  },
+  {
+    "ref": "Genesis 22:1",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 55:4; b. Sanhedrin 89b",
+    "confidence": "high",
+    "rationale": "The dispute between Ishmael (circumcised at thirteen) and Isaac (willing to offer all his limbs) prompting the Akedah is first attested in Bereshit Rabbah 55:4 and b. Sanhedrin 89b."
+  },
+  {
+    "ref": "Genesis 50:13",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Sotah 13a",
+    "confidence": "moderate",
+    "rationale": "The core narrative of Esau contesting Jacob's burial at Machpelah, Naphtali running to Egypt for the deed, and Hushim son of Dan slaying Esau is attested in b. Sotah 13a, though the sword and Esau's head rolling into Isaac's lap align with Pirkei DeRabbi Eliezer 39."
+  },
+  {
+    "ref": "Genesis 14:13",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 42:8; b. Niddah 61a",
+    "confidence": "moderate",
+    "rationale": "Identifying the fugitive as Og the Flood-survivor who maliciously reports Lot's capture while finding Abraham baking unleavened cakes at Passover appears in Bereshit Rabbah 42:8 and b. Niddah 61a, while riding atop the ark fed by Noah parallels Pirkei DeRabbi Eliezer 23."
+  },
+  {
+    "ref": "Genesis 11:28",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 38:13",
+    "confidence": "high",
+    "rationale": "Nimrod casting Abram into the fiery furnace while Haran wavers between siding with Nimrod or Abram before perishing in fire directly parallels Bereshit Rabbah 38:13."
+  },
+  {
+    "ref": "Genesis 32:25",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 37",
+    "confidence": "high",
+    "rationale": "The angel Michael confronting Jacob at the Jabbok over tithing his sons, excluding the four firstborns, and selecting Levi as the tenth portion for God specifically parallels Pirkei DeRabbi Eliezer 37."
+  },
+  {
+    "ref": "Genesis 35:22",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Shabbat 55b",
+    "confidence": "high",
+    "rationale": "Reinterpreting Reuben's act as merely disturbing Bilhah's bed out of zeal for Leah and reading the twelve sons' count as proof that Jacob had no unworthy offspring directly parallels b. Shabbat 55b."
+  },
+  {
+    "ref": "Genesis 30:21",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Berakhot 60a; Bereshit Rabbah 72:6",
+    "confidence": "moderate",
+    "rationale": "Leah's legal reasoning that half the tribes are hers and Rachel should not have fewer than a handmaid, prompting her prayer regarding Dinah, originates in b. Berakhot 60a and Bereshit Rabbah 72:6, with TgPsJ resolving the miracle via a womb-swap rather than sex transformation."
+  },
+  {
+    "ref": "Genesis 43:34",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 92:5; b. Shabbat 139a",
+    "confidence": "high",
+    "rationale": "Both the breakdown of Benjamin's five portions (his own plus gifts from Joseph, Asenath, and Joseph's two sons) and the statement that neither Joseph nor his brothers drank wine since their separation appear verbatim in Bereshit Rabbah 92:5 and b. Shabbat 139a."
+  },
+  {
+    "ref": "Genesis 46:21",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Sotah 36b; Bereshit Rabbah 94:8",
+    "confidence": "high",
+    "rationale": "Explaining the names of all ten sons of Benjamin as memorials to the loss and captivity of his brother Joseph is first attested in b. Sotah 36b and Bereshit Rabbah 94:8."
+  },
+  {
+    "ref": "Genesis 29:12",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 70:13; b. Megillah 13b; b. Bava Batra 123a",
+    "confidence": "high",
+    "rationale": "Rachel warning Jacob that Laban is a trickster and Jacob replying that he can match and surpass Laban's trickery directly parallels Bereshit Rabbah 70:13, b. Megillah 13b, and b. Bava Batra 123a."
+  },
+  {
+    "ref": "Genesis 50:3",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "t. Sotah 10:8-9; Sifrei Devarim 38",
+    "confidence": "moderate",
+    "rationale": "The motif that the famine in Egypt ended after only two years through Jacob's merit is already attested in t. Sotah 10:8-9 and Sifrei Devarim 38, though the specific forty-two-year total reduced by forty years is unattested in those Tannaitic parallels."
+  },
+  {
+    "ref": "Genesis 27:41",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 67:8",
+    "confidence": "high",
+    "rationale": "Esau resolving not to act like Cain—who killed Abel during Adam's lifetime allowing Adam to beget Seth—so that he will be both slayer and sole heir matches Bereshit Rabbah 67:8 verbatim."
+  },
+  {
+    "ref": "Genesis 50:20",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 100:8",
+    "confidence": "high",
+    "rationale": "Explaining that Joseph ceased dining with his brothers after Jacob's death not from a grudge but because he no longer wished to sit at the head above them once Jacob was gone parallels Bereshit Rabbah 100:8."
+  },
+  {
+    "ref": "Genesis 21:15",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 53:13",
+    "confidence": "high",
+    "rationale": "Both Hagar straying back to the idolatry of her father's house and Ishmael contracting a burning fever that caused him to drink all the water appear in Bereshit Rabbah 53:13."
+  },
+  {
+    "ref": "Genesis 25:11",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 61:6",
+    "confidence": "high",
+    "rationale": "The explanation that Abraham refrained from blessing Isaac so as not to provoke Ishmael's resentment, leaving God to bless Isaac after Abraham's death, directly parallels Bereshit Rabbah 61:6."
+  },
+  {
+    "ref": "Genesis 25:21",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Yevamot 64a; Bereshit Rabbah 63:5",
+    "confidence": "moderate",
+    "rationale": "Reading the verb of entreaty as overturning God's decree and stating that Isaac himself was also barren come from b. Yevamot 64a and Bereshit Rabbah 63:5, while locating the prayer at Mount Moriah parallels Pirkei DeRabbi Eliezer 32."
+  },
+  {
+    "ref": "Genesis 11:8",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 24; Midrash Tanchuma Noach 18",
+    "confidence": "moderate",
+    "rationale": "God descending at Babel with seventy angels corresponding to the seventy nations and languages while the builders slay one another specifically parallels Pirkei DeRabbi Eliezer 24 and Midrash Tanchuma Noach 18, building on mutual violence in Bereshit Rabbah 38:10."
+  },
+  {
+    "ref": "Genesis 25:29",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Bava Batra 16b",
+    "confidence": "high",
+    "rationale": "Jacob cooking lentils for Isaac on the day Abraham died while Esau committed five specific sins (idolatry, murder, violating a betrothed maiden, denying the afterlife, and despising the birthright) reproduces b. Bava Batra 16b verbatim."
+  },
+  {
+    "ref": "Genesis 43:33",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 92:5",
+    "confidence": "high",
+    "rationale": "Joseph tapping his silver cup as if divining in order to seat the brothers grouped by their respective mothers and placing Benjamin beside himself directly parallels Bereshit Rabbah 92:5."
+  },
+  {
+    "ref": "Genesis 5:3",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 22",
+    "confidence": "high",
+    "rationale": "Explaining Gen 5:3 to mean that Cain did not resemble Adam and was excluded from Adam's genealogy until Seth was born in his likeness specifically parallels Pirkei DeRabbi Eliezer 22."
+  },
+  {
+    "ref": "Genesis 22:20",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 32; Midrash Tanchuma Vayera 23",
+    "confidence": "moderate",
+    "rationale": "Satan informing Sarah that Abraham slaughtered Isaac and thereby causing her death from anguish specifically parallels Pirkei DeRabbi Eliezer 32 and Midrash Tanchuma Vayera 23, whereas classical Amoraic parallels lack Satan's deception (though Milcah's childbearing alongside Sarah appears in Bereshit Rabbah 57:3)."
+  },
+  {
+    "ref": "Genesis 45:28",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "Jacob's thanksgiving speech listing deliverance from Esau, Laban, and pursuing Canaanites is characteristic of the Palestinian Targum tradition without a secure extra-Targumic parallel anchored to Gen 45:28."
+  },
+  {
+    "ref": "Genesis 8:20",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 31",
+    "confidence": "high",
+    "rationale": "Identifying Noah's altar as the very altar built by Adam upon expulsion from Eden, used by Cain and Abel, destroyed by the Flood, and rebuilt by Noah directly parallels Pirkei DeRabbi Eliezer 31."
+  },
+  {
+    "ref": "Exodus 20:13",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "This liturgical Decalogue homily linking murder, adultery, theft, and false witness to sword, death, famine, and rainless clouds with an anti-association refrain is unique to the Palestinian Targum tradition and differs from the calamity lists in m. Avot 5:8-9 and b. Shabbat 32b-33a."
+  },
+  {
+    "ref": "Exodus 2:21",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 40",
+    "confidence": "high",
+    "rationale": "Reuel imprisoning Moses in a pit sustained by Zipporah and Moses uprooting the twilight-created, Name-inscribed staff planted in Reuel's garden specifically parallels Pirkei DeRabbi Eliezer 40 and late Moses-chronicle lore."
+  },
+  {
+    "ref": "Exodus 26:28",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "While b. Shabbat 98b states that the middle bar stood miraculously, the narrative of angels cutting down Abraham's Beersheba tree, casting it into the Red Sea, and its curling like a serpent is unique to TgPsJ."
+  },
+  {
+    "ref": "Exodus 1:15",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "low",
+    "rationale": "Although Jannes and Jambres (CD 5:18; 2 Tim 3:8; b. Menachot 85a), the Egyptian prediction of a savior (Josephus Ant. 2.205; b. Sotah 12b), and Shiphrah/Puah as Jochebed/Miriam (b. Sotah 11b) have earlier parallels, the central narrative of Pharaoh's balance-scale dream with a lamb is unattested before TgPsJ."
+  },
+  {
+    "ref": "Exodus 24:10",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 48",
+    "confidence": "high",
+    "rationale": "The legend of a pregnant Israelite woman's miscarried fetus trodden into Egyptian brick-clay, carried up by Gabriel, and set as a sapphire footstool beneath God's throne specifically parallels Pirkei DeRabbi Eliezer 48."
+  },
+  {
+    "ref": "Exodus 20:2",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Mekhilta de-Rabbi Yishmael, BaChodesh 9; Sifrei Devarim 343",
+    "confidence": "high",
+    "rationale": "The Sinai Word issuing from God's mouth as fire and lightning, traversing over Israel's camps, and returning to engrave itself upon the tablets directly parallels Mekhilta de-Rabbi Yishmael BaChodesh 9 and Sifrei Devarim 343."
+  },
+  {
+    "ref": "Exodus 13:17",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Mekhilta de-Rabbi Yishmael, Beshallach 1",
+    "confidence": "high",
+    "rationale": "The legend of 200,000 Ephraimites who left Egypt thirty years before the appointed time, were slain by the Philistines of Gath, and were later resurrected as Ezekiel's dry bones is explicitly attested in Mekhilta de-Rabbi Yishmael Beshallach 1."
+  },
+  {
+    "ref": "Exodus 20:14",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "This Palestinian Targum Decalogue homily linking coveting to royal confiscation of property, impoverishment, and exile has no direct parallel in extant Tannaitic or rabbinic midrash."
+  },
+  {
+    "ref": "Exodus 32:19",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 45",
+    "confidence": "moderate",
+    "rationale": "While the letters flying off the tablets appear in y. Taanit 4:8 and b. Pesachim 87b, Satan entering inside the golden calf to leap and animate it before Israel specifically parallels Pirkei DeRabbi Eliezer 45."
+  },
+  {
+    "ref": "Exodus 12:37",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "t. Sotah 4:2; Mekhilta de-Rabbi Yishmael, Bo 14; Sifrei Bemidbar 83",
+    "confidence": "high",
+    "rationale": "The seven clouds of glory (four around, one above, one below against snakes and scorpions, one leveling terrain ahead) and the ratio of five children per man are explicitly attested in t. Sotah 4:2, Mekhilta Bo 14, and Sifrei Bemidbar 83."
+  },
+  {
+    "ref": "Exodus 28:30",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "low",
+    "rationale": "Although the Urim/Thummim etymologies derive from b. Yoma 73b, the 310 worlds from m. Uktzin 3:12, and sealing the abyss with the Name from 1 Enoch 69/b. Sukkah 53a-b, this magical synthesis of the Name on the Urim and Foundation Stone saving anyone who invokes it in distress is unique to TgPsJ."
+  },
+  {
+    "ref": "Exodus 20:3",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Mekhilta de-Rabbi Yishmael, BaChodesh 9; Sifrei Devarim 343",
+    "confidence": "high",
+    "rationale": "The fiery Second Word flying over the camps of Israel and returning to engrave itself on the tablets matches the Tannaitic revelation motif in Mekhilta BaChodesh 9 and Sifrei Devarim 343."
+  },
+  {
+    "ref": "Exodus 40:4",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Bava Batra 25b",
+    "confidence": "moderate",
+    "rationale": "The structural symbolism linking the north Table to wealth and the south Menorah to wisdom directly parallels b. Bava Batra 25b, fused with the Second Temple motif of the seven lamps representing the seven planets (Philo, Moses 2.102-103; Josephus, Ant. 3.145, 182)."
+  },
+  {
+    "ref": "Exodus 12:31",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "low",
+    "rationale": "Although Egypt's 400-parasang extent appears in b. Pesachim 94a, the specific spatial scheme placing Goshen at Egypt's center and Pharaoh's palace at its edge with his voice miraculously carrying to Goshen cannot be securely anchored to an earlier primary source."
+  },
+  {
+    "ref": "Exodus 14:2",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Mekhilta de-Rabbi Yishmael, Beshallach 1",
+    "confidence": "high",
+    "rationale": "Both the male-and-female human-like figures with open eyes at Pi-hahiroth and Baal-Zephon being spared alone among Egypt's idols to lure the Egyptians derive verbatim from Mekhilta de-Rabbi Yishmael Beshallach 1."
+  },
+  {
+    "ref": "Exodus 14:21",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pirkei DeRabbi Eliezer 40, 42; Midrash Tanchuma Beshallach 10",
+    "confidence": "high",
+    "rationale": "Moses' primordial staff inscribed with the Divine Name, ten plagues, patriarchs, matriarchs, and tribes splitting the Sea into twelve divisions for the twelve tribes specifically parallels Pirkei DeRabbi Eliezer 40 and 42 and Midrash Tanchuma Beshallach 10."
+  },
+  {
+    "ref": "Exodus 16:21",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Mekhilta de-Rabbi Yishmael, Vayassa 4",
+    "confidence": "high",
+    "rationale": "Manna melting after the fourth hour into streams from which clean animals drank before being hunted and eaten (adapted here to Israel) directly parallels Mekhilta de-Rabbi Yishmael Vayassa 4."
+  },
+  {
+    "ref": "Exodus 34:10",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Pesikta Rabbati 31; Midrash Tehillim 137",
+    "confidence": "high",
+    "rationale": "The legend that Moses' own descendants would be miraculously carried from captivity by the rivers of Babylon and settled beyond the River Sambatyon belongs to the post-Amoraic Sons-of-Moses tradition in Pesikta Rabbati 31 and Midrash Tehillim 137."
+  },
+  {
+    "ref": "Leviticus 8:15",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "Explaining the purification of the altar as removing doubt lest officers extorted Tabernacle donations or donors gave reluctantly out of fear of the herald is an idiosyncratic moral-ritual gloss unique to TgPsJ."
+  },
+  {
+    "ref": "Leviticus 24:10",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifra, Emor 14:1",
+    "confidence": "high",
+    "rationale": "The blasphemer's dispute arising from his attempt to pitch his tent in the tribe of Dan and being refused because tribal encampments follow paternal lineage directly parallels Sifra Emor 14:1."
+  },
+  {
+    "ref": "Leviticus 9:3",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "Bereshit Rabbah 84:19; Vayikra Rabbah 2:11",
+    "confidence": "moderate",
+    "rationale": "Linking the sin-offering goat to Joseph's brothers' goat (Bereshit Rabbah 84:19) and the lamb to Isaac's binding (Vayikra Rabbah 2:11), alongside the Golden Calf link from Sifra Shemini 1:3, reflects Classical Amoraic typology with a distinctive TgPsJ Satanic framing."
+  },
+  {
+    "ref": "Leviticus 20:17",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifra, Kedoshim 11:11",
+    "confidence": "high",
+    "rationale": "Explaining the Hebrew word chesed as God's special kindness allowing the first human generation to marry their sisters to populate the world before the law was given matches Sifra Kedoshim 11:11 verbatim."
+  },
+  {
+    "ref": "Leviticus 23:42",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "m. Sukkah 1:1, 1:4, 2:8; t. Sukkah 1:13",
+    "confidence": "high",
+    "rationale": "Every halakhic detail—two full walls plus a handbreadth third, more shade than sun, detached vegetation for festival shade, seven-by-ten handbreadth dimensions, and obligating minors independent of their mothers—derives from m. Sukkah 1:1, 1:4, 2:8 and t. Sukkah 1:13."
+  },
+  {
+    "ref": "Leviticus 9:23",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifra, Shemini (Mekhilta de-Miluim) 1:35",
+    "confidence": "high",
+    "rationale": "Aaron's distress and shame when the Shekhinah failed to appear after his offerings, prompting Moses and Aaron to enter the Tent of Meeting and pray together before blessing Israel, directly parallels Sifra Shemini (Mekhilta de-Miluim) 1:35."
+  },
+  {
+    "ref": "Leviticus 10:16",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifra, Shemini 2:1",
+    "confidence": "high",
+    "rationale": "Identifying the three sin-offering goats brought on that day—the New Moon goat, the people's goat, and Nahshon's dedication goat—directly parallels Sifra Shemini 2:1."
+  },
+  {
+    "ref": "Leviticus 16:4",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "y. Yoma 7:3 (44b); b. Rosh Hashanah 26a; Vayikra Rabbah 21:10",
+    "confidence": "moderate",
+    "rationale": "The core aggadic gloss forbidding the High Priest from entering in golden garments so as not to recall the Golden Calf is first attested in y. Yoma 7:3, b. Rosh Hashanah 26a, and Vayikra Rabbah 21:10, paired with the Tannaitic 40-se'ah immersion measure (m. Mikvaot 1:7)."
+  },
+  {
+    "ref": "Leviticus 14:7",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "Although burying the slaughtered bird in front of the leper derives from m. Negaim 14:1, the central omen that the released bird returns to the man's house that day if he is destined to relapse is unique to TgPsJ."
+  },
+  {
+    "ref": "Leviticus 9:2",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifra, Shemini (Mekhilta de-Miluim) 1:3",
+    "confidence": "moderate",
+    "rationale": "The primary exegetical motif that Aaron's calf atones for the Golden Calf he made at Horeb is explicitly attested in Sifra Shemini 1:3, combined here with the Akedah ram motif and Satanic-accusation framing."
+  },
+  {
+    "ref": "Leviticus 10:3",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifra, Shemini (Mekhilta de-Miluim) 1:37-38",
+    "confidence": "high",
+    "rationale": "Both locating God's earlier warning at Sinai and stating that Aaron received a reward for his silence are directly attested in Sifra Shemini (Mekhilta de-Miluim) 1:37-38."
+  },
+  {
+    "ref": "Leviticus 15:19",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "m. Niddah 2:6-7",
+    "confidence": "high",
+    "rationale": "The exact halakhic enumeration of the five impure colors of menstrual blood—red, black, saffron, earthy clay water, and red wine diluted with two parts water—reproduces m. Niddah 2:6-7 verbatim."
+  },
+  {
+    "ref": "Numbers 25:8",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Midrash Tanchuma Balak 21; Bamidbar Rabbah 20:25",
+    "confidence": "moderate",
+    "rationale": "The numbered twelve-miracle catalog for Phinehas (expanding the six-miracle core in Sifrei Bemidbar 131 and b. Sanhedrin 82b with details such as the angel flipping them, kept alive against corpse-impurity, and congealed blood) specifically parallels Midrash Tanchuma Balak 21 and Bamidbar Rabbah 20:25."
+  },
+  {
+    "ref": "Numbers 31:8",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Midrash Tanchuma Mattot 4; Bamidbar Rabbah 22:5",
+    "confidence": "high",
+    "rationale": "Balaam flying through the air by sorcery and Phinehas invoking the Divine Name to fly after him, seize him by the head, and bring him down specifically parallels Midrash Tanchuma Mattot 4 and Bamidbar Rabbah 22:5."
+  },
+  {
+    "ref": "Numbers 21:35",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Berakhot 54b",
+    "confidence": "high",
+    "rationale": "Og uprooting a mountain matching Israel's camp, an insect boring it onto his neck locked by his lengthening teeth, and Moses jumping ten cubits with a ten-cubit axe to strike his ankle reproduce b. Berakhot 54b verbatim."
+  },
+  {
+    "ref": "Numbers 27:5",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifrei Bemidbar 68, 133",
+    "confidence": "high",
+    "rationale": "Grouping Zelophehad's daughters among the four legal cases referred by Moses to God and noting Moses said 'I have not heard' to teach future judges deliberation and humility directly parallels Sifrei Bemidbar 68 and 133 (with m. Sanhedrin 4:1 on monetary vs. capital speed)."
+  },
+  {
+    "ref": "Numbers 2:10",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Bamidbar Rabbah 2:7",
+    "confidence": "moderate",
+    "rationale": "Describing tribal banners colored after the breastplate gems and bearing animal emblems (here a stag substituted by Moses for a bull to avoid recalling the Golden Calf, echoing b. Chagigah 13b) parallels the late heraldic midrash in Bamidbar Rabbah 2:7 and is absent from classical Amoraic texts."
+  },
+  {
+    "ref": "Numbers 2:3",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Bamidbar Rabbah 2:7",
+    "confidence": "moderate",
+    "rationale": "While the 12-by-12-mile camp dimension appears in b. Eruvin 55b and b. Yoma 75b, the dominant heraldic expansion describing Judah's gem-colored banner inscribed with tribal names, a verse, and a lion emblem parallels the late midrash in Bamidbar Rabbah 2:7."
+  },
+  {
+    "ref": "Numbers 34:11",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "t. Sheviit 4:11; Sifrei Devarim 51; m. Sukkah 3:1",
+    "confidence": "high",
+    "rationale": "The Roman-era Palestinian halakhic border toponymy (Apamea, Daphne, Cave of Paneas, Mount of Snow, Iron Mountain cliffs, Sea of Gennesaret) directly parallels the Tannaitic Baraita of the Borders in t. Sheviit 4:11, Sifrei Devarim 51, and m. Sukkah 3:1."
+  },
+  {
+    "ref": "Numbers 2:25",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Bamidbar Rabbah 2:7",
+    "confidence": "moderate",
+    "rationale": "Dan's gem-colored heraldic banner inscribed with tribal names, a biblical verse, and a basilisk/serpent emblem parallels the late heraldic banner midrash in Bamidbar Rabbah 2:7 and is absent from classical Amoraic sources."
+  },
+  {
+    "ref": "Numbers 2:18",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Bamidbar Rabbah 2:7",
+    "confidence": "moderate",
+    "rationale": "Ephraim's gem-colored heraldic banner inscribed with tribal names, a verse, and a youth emblem belongs to the late banner-heraldry tradition paralleled in Bamidbar Rabbah 2:7 and unattested in classical Amoraic literature."
+  },
+  {
+    "ref": "Numbers 35:25",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Makkot 11a; y. Makkot 2:6 (31d)",
+    "confidence": "high",
+    "rationale": "Explaining that the High Priest is penalized with death because it was in his power to pray for Israel against sin and bloodshed and he failed to do so directly parallels b. Makkot 11a and y. Makkot 2:6."
+  },
+  {
+    "ref": "Numbers 23:19",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "high",
+    "rationale": "This expansion is a standard Palestinian Targumic theological paraphrase filling in God's patriarchal promises to multiply Israel and grant Canaan without a specific extra-Targumic midrashic parallel."
+  },
+  {
+    "ref": "Numbers 15:32",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "Sifrei Bemidbar 113; b. Shabbat 96b",
+    "confidence": "moderate",
+    "rationale": "Identifying the wood-gatherer as from the house of Joseph (Zelophehad), noting the Sabbath penalty was unknown, and specifying his act as uprooting/plucking are attested in Sifrei Bemidbar 113 and a baraita in b. Shabbat 96b, though his altruistic speech is unique to TgPsJ and later lore."
+  },
+  {
+    "ref": "Numbers 16:2",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "y. Sanhedrin 10:1 (27d)",
+    "confidence": "high",
+    "rationale": "Korah and his followers challenging Moses' halakhah by wearing garments entirely of blue tekhelet in defiance of the single-thread tzitzit rule is first attested in y. Sanhedrin 10:1 (27d)."
+  },
+  {
+    "ref": "Numbers 16:26",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "b. Nedarim 64b",
+    "confidence": "moderate",
+    "rationale": "Tracing Dathan and Abiram's continuous wickedness across the Egypt-informer, manna/Sabbath-violation, and Korah episodes is first linked in b. Nedarim 64b (building on Mekhilta Vayassa 4 for the manna and echoed as a four-part dossier in Midrash Tanchuma Korach 7)."
+  },
+  {
+    "ref": "Deuteronomy 32:50",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "Moses' elaborate parable of a father who redeems his captive only son, teaches him a craft, prepares his entire wedding feast, and is executed just before the wedding has no verified parallel outside TgPsJ."
+  },
+  {
+    "ref": "Deuteronomy 5:17",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "This Palestinian Targum Decalogue homily linking murder, adultery, theft, and false witness to sword, death, famine, and drought lacks a direct parallel in extant Tannaitic or rabbinic midrash."
+  },
+  {
+    "ref": "Deuteronomy 34:6",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Devarim Rabbah 11:10; 3 Enoch 48D",
+    "confidence": "moderate",
+    "rationale": "While the opening Imitatio Dei homily and Peor burial draw on b. Sotah 13b-14a, the angelic funeral featuring Michael and Gabriel's bejeweled golden bier alongside Metatron, Yofiel, Uriel, and Yefefiyah as masters of wisdom reflects post-Amoraic Hekhalot and Petirat Moshe traditions (Devarim Rabbah 11:10; 3 Enoch 48D)."
+  },
+  {
+    "ref": "Deuteronomy 28:15",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "Although the permanence of ancestral merit/covenant echoes Vayikra Rabbah 36:6 and b. Shabbat 55a, the dramatic prologue of cosmic darkness and the Patriarchs crying from their graves at Deut 28:15 answered by a Bat Kol is unique to the Palestinian Targum tradition."
+  },
+  {
+    "ref": "Deuteronomy 34:5",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "t. Sotah 11:2; m. Avot 4:13; Sifrei Devarim 357",
+    "confidence": "moderate",
+    "rationale": "Moses' birth and death on 7 Adar (t. Sotah 11:2; Seder Olam 10), the four crowns of Torah, Priesthood, Kingship, and Good Name (m. Avot 4:13), and the Bat Kol eulogy at his death (Sifrei Devarim 357) are all Tannaitic, synthesized here with his death by a Divine kiss (b. Bava Batra 17a)."
+  },
+  {
+    "ref": "Deuteronomy 27:26",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "m. Sotah 7:5; t. Sotah 8:10-11",
+    "confidence": "high",
+    "rationale": "Turning faces toward Mount Gerizim for blessings and Mount Ebal for curses with communal Amen, plus the threefold covenant at Sinai, the Tent of Meeting, and the Plains of Moab, directly parallels m. Sotah 7:5 and t. Sotah 8:10-11."
+  },
+  {
+    "ref": "Deuteronomy 9:19",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Midrash Tanchuma Ki Tissa 22; Shemot Rabbah 44:8",
+    "confidence": "high",
+    "rationale": "Five destroying angels sent at the Golden Calf, three restrained through the three Patriarchs leaving Af and Hemah, directly parallels Midrash Tanchuma Ki Tissa 22 and Shemot Rabbah 44:8, here further expanded with magical burial in Moab by oath of the Great Name."
+  },
+  {
+    "ref": "Deuteronomy 10:6",
+    "label": "CLASSICAL_AMORAIC",
+    "earliest_parallel": "y. Yoma 1:1 (38b); y. Sotah 1:10 (17c)",
+    "confidence": "high",
+    "rationale": "Amalek's attack after Aaron's death, Israel's retreat, the Levites' punitive battle killing eight families while losing four, and Israel's belated mourning for Aaron at Moserah match y. Yoma 1:1 (38b) and y. Sotah 1:10 (17c) verbatim."
+  },
+  {
+    "ref": "Deuteronomy 5:18",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "moderate",
+    "rationale": "This Palestinian Targum Decalogue homily linking coveting to royal seizure of property and exile lacks an attested parallel in extra-Targumic Tannaitic or rabbinic sources."
+  },
+  {
+    "ref": "Deuteronomy 34:3",
+    "label": "LATE_PRE_GEONIC",
+    "earliest_parallel": "Sefer Zerubbabel",
+    "confidence": "high",
+    "rationale": "Including the eschatological retribution of wicked Armilgos (Armilus) in Moses' prophetic vision explicitly reflects the 7th-century Byzantine-era apocalyptic tradition first attested in Sefer Zerubbabel."
+  },
+  {
+    "ref": "Deuteronomy 25:9",
+    "label": "EARLY_2T_TANNAITIC",
+    "earliest_parallel": "m. Yevamot 12:1, 12:6",
+    "confidence": "high",
+    "rationale": "The halakhic chalitzah details—a sandal with a heel and leather laces, untying and removing it, and spitting spittle visible to the judges—reproduce m. Yevamot 12:1 and 12:6 verbatim (with foot-planting in b. Yevamot 106b)."
+  },
+  {
+    "ref": "Deuteronomy 32:24",
+    "label": "UNIQUE_OR_UNCERTAIN",
+    "earliest_parallel": "none",
+    "confidence": "low",
+    "rationale": "While identifying Reshef and Ketev Meriri with harmful spirits and noon-demons parallels b. Berakhot 5a and b. Pesachim 111b, the overarching historical allegory of exile to Media and Elam and oppression by the House of Agag is unique to TgPsJ."
+  }
+]

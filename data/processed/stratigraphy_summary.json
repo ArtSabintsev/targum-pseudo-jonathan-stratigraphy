@@ -1,0 +1,804 @@
+{
+  "total_aligned_verses": 5844,
+  "stratum_counts": {
+    "S0_literal_or_minor": 4953,
+    "S1_shared_palestinian": 216,
+    "S2_unique_tgpsj": 675
+  },
+  "s1_total_residual_words": 7207,
+  "s2_total_residual_words": 16705,
+  "test_1a_all_major_expansions_s2_minus_s1": {
+    "jpa_per_100w": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 3.4733,
+      "mean_b": 2.8132,
+      "median_a": 0.0,
+      "median_b": 1.3077,
+      "diff_means_a_minus_b": 0.6601,
+      "ci95_diff": [
+        0.0695,
+        1.259
+      ],
+      "cohens_d": 0.1449,
+      "perm_p_two_sided": 0.061794,
+      "mannwhitney_u": 74774.5,
+      "mannwhitney_p": 0.5403
+    },
+    "ljla_per_100w": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 1.5887,
+      "mean_b": 0.9564,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": 0.6323,
+      "ci95_diff": [
+        0.2637,
+        1.007
+      ],
+      "cohens_d": 0.2062,
+      "perm_p_two_sided": 0.006399,
+      "mannwhitney_u": 76487.0,
+      "mannwhitney_p": 0.1599
+    },
+    "ljla_minus_jpa_per_100w": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": -1.8846,
+      "mean_b": -1.8568,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": -0.0278,
+      "ci95_diff": [
+        -0.7421,
+        0.6764
+      ],
+      "cohens_d": -0.005,
+      "perm_p_two_sided": 0.949305,
+      "mannwhitney_u": 73957.5,
+      "mannwhitney_p": 0.7351
+    },
+    "sla_per_100w": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 0.6973,
+      "mean_b": 0.4669,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": 0.2304,
+      "ci95_diff": [
+        -0.0393,
+        0.5024
+      ],
+      "cohens_d": 0.1208,
+      "perm_p_two_sided": 0.127087,
+      "mannwhitney_u": 74641.0,
+      "mannwhitney_p": 0.3729
+    },
+    "greek_per_100w": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 0.1201,
+      "mean_b": 0.1745,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": -0.0544,
+      "ci95_diff": [
+        -0.1931,
+        0.0734
+      ],
+      "cohens_d": -0.0623,
+      "perm_p_two_sided": 0.441756,
+      "mannwhitney_u": 69743.5,
+      "mannwhitney_p": 0.002941
+    },
+    "hebraism_per_100w": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 0.3101,
+      "mean_b": 0.3288,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": -0.0187,
+      "ci95_diff": [
+        -0.2092,
+        0.162
+      ],
+      "cohens_d": -0.0146,
+      "perm_p_two_sided": 0.857014,
+      "mannwhitney_u": 70572.5,
+      "mannwhitney_p": 0.1117
+    },
+    "ljla_share_conditional": {
+      "n_a": 409,
+      "n_b": 129,
+      "mean_a": 0.3184,
+      "mean_b": 0.2665,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": 0.0519,
+      "ci95_diff": [
+        -0.02,
+        0.1248
+      ],
+      "cohens_d": 0.1308,
+      "perm_p_two_sided": 0.19528,
+      "mannwhitney_u": 27885.5,
+      "mannwhitney_p": 0.2782
+    },
+    "pre_max_sim": {
+      "n_a": 675,
+      "n_b": 216,
+      "mean_a": 0.0609,
+      "mean_b": 0.0634,
+      "median_a": 0.0553,
+      "median_b": 0.0589,
+      "diff_means_a_minus_b": -0.0025,
+      "ci95_diff": [
+        -0.0065,
+        0.0014
+      ],
+      "cohens_d": -0.0911,
+      "perm_p_two_sided": 0.243876,
+      "mannwhitney_u": 67278.0,
+      "mannwhitney_p": 0.08771
+    }
+  },
+  "test_1a_long_expansions_ge20w_s2_minus_s1": {
+    "jpa_per_100w": {
+      "n_a": 353,
+      "n_b": 156,
+      "mean_a": 3.4984,
+      "mean_b": 2.9985,
+      "median_a": 2.7027,
+      "median_b": 2.5979,
+      "diff_means_a_minus_b": 0.5,
+      "ci95_diff": [
+        -0.1831,
+        1.1767
+      ],
+      "cohens_d": 0.1238,
+      "perm_p_two_sided": 0.19718,
+      "mannwhitney_u": 27878.5,
+      "mannwhitney_p": 0.8153
+    },
+    "ljla_per_100w": {
+      "n_a": 353,
+      "n_b": 156,
+      "mean_a": 1.8357,
+      "mean_b": 1.0677,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": 0.768,
+      "ci95_diff": [
+        0.2941,
+        1.266
+      ],
+      "cohens_d": 0.2455,
+      "perm_p_two_sided": 0.011499,
+      "mannwhitney_u": 29820.0,
+      "mannwhitney_p": 0.07618
+    },
+    "ljla_minus_jpa_per_100w": {
+      "n_a": 353,
+      "n_b": 156,
+      "mean_a": -1.6627,
+      "mean_b": -1.9308,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": 0.268,
+      "ci95_diff": [
+        -0.5492,
+        1.1356
+      ],
+      "cohens_d": 0.0526,
+      "perm_p_two_sided": 0.591141,
+      "mannwhitney_u": 28255.5,
+      "mannwhitney_p": 0.6283
+    },
+    "hebraism_per_100w": {
+      "n_a": 353,
+      "n_b": 156,
+      "mean_a": 0.2603,
+      "mean_b": 0.3451,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": -0.0847,
+      "ci95_diff": [
+        -0.2859,
+        0.1138
+      ],
+      "cohens_d": -0.0787,
+      "perm_p_two_sided": 0.428957,
+      "mannwhitney_u": 26055.5,
+      "mannwhitney_p": 0.04289
+    },
+    "greek_per_100w": {
+      "n_a": 353,
+      "n_b": 156,
+      "mean_a": 0.1149,
+      "mean_b": 0.1833,
+      "median_a": 0.0,
+      "median_b": 0.0,
+      "diff_means_a_minus_b": -0.0684,
+      "ci95_diff": [
+        -0.1992,
+        0.0501
+      ],
+      "cohens_d": -0.1035,
+      "perm_p_two_sided": 0.282772,
+      "mannwhitney_u": 26041.5,
+      "mannwhitney_p": 0.01058
+    }
+  },
+  "lexical_cv_auroc_s2_vs_s1": 0.7557,
+  "top_s2_unique_tokens": [
+    [
+      "ארום",
+      1.143
+    ],
+    [
+      "מטול",
+      1.127
+    ],
+    [
+      "ואין",
+      0.911
+    ],
+    [
+      "ביומא",
+      0.859
+    ],
+    [
+      "אלהכון",
+      0.8
+    ],
+    [
+      "הי",
+      0.794
+    ],
+    [
+      "ית",
+      0.766
+    ],
+    [
+      "יומא",
+      0.745
+    ],
+    [
+      "דבני",
+      0.74
+    ],
+    [
+      "שובעא",
+      0.71
+    ],
+    [
+      "ומן יד",
+      0.667
+    ],
+    [
+      "בזמן",
+      0.663
+    ],
+    [
+      "עיסק",
+      0.662
+    ],
+    [
+      "עתיד",
+      0.658
+    ],
+    [
+      "ההוא",
+      0.651
+    ],
+    [
+      "או",
+      0.638
+    ],
+    [
+      "בי",
+      0.633
+    ],
+    [
+      "יד",
+      0.632
+    ],
+    [
+      "גובריא",
+      0.613
+    ],
+    [
+      "מוי",
+      0.612
+    ],
+    [
+      "דהוא",
+      0.607
+    ],
+    [
+      "היכמא",
+      0.6
+    ],
+    [
+      "אלהן",
+      0.59
+    ],
+    [
+      "אחוי",
+      0.564
+    ],
+    [
+      "על עיסק",
+      0.559
+    ]
+  ],
+  "top_s1_shared_palestinian_tokens": [
+    [
+      "הינון",
+      -1.626
+    ],
+    [
+      "קדמוי",
+      -1.284
+    ],
+    [
+      "הוא",
+      -1.271
+    ],
+    [
+      "הא",
+      -1.254
+    ],
+    [
+      "בית",
+      -1.251
+    ],
+    [
+      "ברא",
+      -1.228
+    ],
+    [
+      "יהוי",
+      -1.159
+    ],
+    [
+      "למהוי",
+      -1.112
+    ],
+    [
+      "יתהון",
+      -1.026
+    ],
+    [
+      "קדמי",
+      -1.008
+    ],
+    [
+      "נביא",
+      -0.971
+    ],
+    [
+      "קרבא",
+      -0.94
+    ],
+    [
+      "קדם",
+      -0.929
+    ],
+    [
+      "הדין",
+      -0.926
+    ],
+    [
+      "דעמך",
+      -0.919
+    ],
+    [
+      "בית ישראל",
+      -0.908
+    ],
+    [
+      "אומיא",
+      -0.896
+    ],
+    [
+      "דמן",
+      -0.895
+    ],
+    [
+      "עמא בית",
+      -0.876
+    ],
+    [
+      "טבין",
+      -0.873
+    ],
+    [
+      "רחמין",
+      -0.857
+    ],
+    [
+      "די",
+      -0.845
+    ],
+    [
+      "לעלמא דאתי",
+      -0.836
+    ],
+    [
+      "סדרי קרבא",
+      -0.836
+    ],
+    [
+      "בעלמא הדין",
+      -0.832
+    ]
+  ],
+  "by_book": {
+    "Genesis": {
+      "total_verses": 1531,
+      "s1_shared_palestinian": 71,
+      "s2_unique_tgpsj": 184,
+      "s1_mean_ljla_minus_jpa": -2.2203,
+      "s2_mean_ljla_minus_jpa": -3.9395,
+      "s1_mean_jpa": 3.0504,
+      "s2_mean_jpa": 5.0534,
+      "s1_mean_ljla": 0.8301,
+      "s2_mean_ljla": 1.1139
+    },
+    "Exodus": {
+      "total_verses": 1210,
+      "s1_shared_palestinian": 36,
+      "s2_unique_tgpsj": 162,
+      "s1_mean_ljla_minus_jpa": -1.773,
+      "s2_mean_ljla_minus_jpa": -1.9642,
+      "s1_mean_jpa": 2.8622,
+      "s2_mean_jpa": 3.7572,
+      "s1_mean_ljla": 1.0892,
+      "s2_mean_ljla": 1.793
+    },
+    "Leviticus": {
+      "total_verses": 859,
+      "s1_shared_palestinian": 12,
+      "s2_unique_tgpsj": 72,
+      "s1_mean_ljla_minus_jpa": -1.7256,
+      "s2_mean_ljla_minus_jpa": -1.0491,
+      "s1_mean_jpa": 2.5499,
+      "s2_mean_jpa": 2.7787,
+      "s1_mean_ljla": 0.8243,
+      "s2_mean_ljla": 1.7296
+    },
+    "Numbers": {
+      "total_verses": 1288,
+      "s1_shared_palestinian": 48,
+      "s2_unique_tgpsj": 142,
+      "s1_mean_ljla_minus_jpa": -1.5499,
+      "s2_mean_ljla_minus_jpa": -0.56,
+      "s1_mean_jpa": 2.3498,
+      "s2_mean_jpa": 2.4599,
+      "s1_mean_ljla": 0.7999,
+      "s2_mean_ljla": 1.8999
+    },
+    "Deuteronomy": {
+      "total_verses": 956,
+      "s1_shared_palestinian": 49,
+      "s2_unique_tgpsj": 115,
+      "s1_mean_ljla_minus_jpa": -1.7242,
+      "s2_mean_ljla_minus_jpa": -0.6429,
+      "s1_mean_jpa": 2.9518,
+      "s2_mean_jpa": 2.231,
+      "s1_mean_ljla": 1.2276,
+      "s2_mean_ljla": 1.5881
+    }
+  },
+  "marker_rates_per_1kw": {
+    "jpa": {
+      "arum_because": {
+        "s1_count": 44,
+        "s2_count": 167,
+        "s1_per_1kw": 6.105,
+        "s2_per_1kw": 9.997,
+        "ratio_s2_over_s1": 1.64
+      },
+      "hama_see": {
+        "s1_count": 46,
+        "s2_count": 111,
+        "s1_per_1kw": 6.383,
+        "s2_per_1kw": 6.645,
+        "ratio_s2_over_s1": 1.04
+      },
+      "kedon_now": {
+        "s1_count": 24,
+        "s2_count": 46,
+        "s1_per_1kw": 3.33,
+        "s2_per_1kw": 2.754,
+        "ratio_s2_over_s1": 0.83
+      },
+      "of_also": {
+        "s1_count": 7,
+        "s2_count": 23,
+        "s1_per_1kw": 0.971,
+        "s2_per_1kw": 1.377,
+        "ratio_s2_over_s1": 1.41
+      },
+      "begin_because": {
+        "s1_count": 23,
+        "s2_count": 53,
+        "s1_per_1kw": 3.191,
+        "s2_per_1kw": 3.173,
+        "ratio_s2_over_s1": 0.99
+      },
+      "bar_nash_human": {
+        "s1_count": 6,
+        "s2_count": 33,
+        "s1_per_1kw": 0.833,
+        "s2_per_1kw": 1.975,
+        "ratio_s2_over_s1": 2.36
+      },
+      "sagi_much": {
+        "s1_count": 9,
+        "s2_count": 20,
+        "s1_per_1kw": 1.249,
+        "s2_per_1kw": 1.197,
+        "ratio_s2_over_s1": 0.96
+      },
+      "zeir_small": {
+        "s1_count": 4,
+        "s2_count": 8,
+        "s1_per_1kw": 0.555,
+        "s2_per_1kw": 0.479,
+        "ratio_s2_over_s1": 0.87
+      },
+      "ilin_these": {
+        "s1_count": 11,
+        "s2_count": 11,
+        "s1_per_1kw": 1.526,
+        "s2_per_1kw": 0.658,
+        "ratio_s2_over_s1": 0.44
+      },
+      "talia_youth": {
+        "s1_count": 3,
+        "s2_count": 23,
+        "s1_per_1kw": 0.416,
+        "s2_per_1kw": 1.377,
+        "ratio_s2_over_s1": 3.25
+      },
+      "lego_inside": {
+        "s1_count": 2,
+        "s2_count": 14,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.838,
+        "ratio_s2_over_s1": 2.95
+      },
+      "qamei_before": {
+        "s1_count": 2,
+        "s2_count": 3,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.18,
+        "ratio_s2_over_s1": 0.66
+      },
+      "sheizav_save": {
+        "s1_count": 2,
+        "s2_count": 7,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.419,
+        "ratio_s2_over_s1": 1.49
+      },
+      "haka_here": {
+        "s1_count": 1,
+        "s2_count": 4,
+        "s1_per_1kw": 0.139,
+        "s2_per_1kw": 0.239,
+        "ratio_s2_over_s1": 1.68
+      },
+      "pum_mouth": {
+        "s1_count": 6,
+        "s2_count": 11,
+        "s1_per_1kw": 0.833,
+        "s2_per_1kw": 0.658,
+        "ratio_s2_over_s1": 0.79
+      },
+      "tsavah_cry": {
+        "s1_count": 0,
+        "s2_count": 10,
+        "s1_per_1kw": 0.0,
+        "s2_per_1kw": 0.599,
+        "ratio_s2_over_s1": 60.86
+      },
+      "bavot_prayer": {
+        "s1_count": 13,
+        "s2_count": 18,
+        "s1_per_1kw": 1.804,
+        "s2_per_1kw": 1.078,
+        "ratio_s2_over_s1": 0.6
+      },
+      "kema_as": {
+        "s1_count": 1,
+        "s2_count": 6,
+        "s1_per_1kw": 0.139,
+        "s2_per_1kw": 0.359,
+        "ratio_s2_over_s1": 2.48
+      }
+    },
+    "ljla": {
+      "metul_because": {
+        "s1_count": 8,
+        "s2_count": 61,
+        "s1_per_1kw": 1.11,
+        "s2_per_1kw": 3.652,
+        "ratio_s2_over_s1": 3.27
+      },
+      "heikhma_like": {
+        "s1_count": 9,
+        "s2_count": 51,
+        "s1_per_1kw": 1.249,
+        "s2_per_1kw": 3.053,
+        "ratio_s2_over_s1": 2.43
+      },
+      "min_biglal": {
+        "s1_count": 14,
+        "s2_count": 35,
+        "s1_per_1kw": 1.943,
+        "s2_per_1kw": 2.095,
+        "ratio_s2_over_s1": 1.08
+      },
+      "ilavoi_upon": {
+        "s1_count": 1,
+        "s2_count": 14,
+        "s1_per_1kw": 0.139,
+        "s2_per_1kw": 0.838,
+        "ratio_s2_over_s1": 5.7
+      },
+      "dilma_lest": {
+        "s1_count": 8,
+        "s2_count": 14,
+        "s1_per_1kw": 1.11,
+        "s2_per_1kw": 0.838,
+        "ratio_s2_over_s1": 0.76
+      },
+      "antun_you_pl": {
+        "s1_count": 6,
+        "s2_count": 19,
+        "s1_per_1kw": 0.833,
+        "s2_per_1kw": 1.137,
+        "ratio_s2_over_s1": 1.36
+      },
+      "treisar_twelve": {
+        "s1_count": 2,
+        "s2_count": 27,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 1.616,
+        "ratio_s2_over_s1": 5.66
+      },
+      "alma_deati": {
+        "s1_count": 11,
+        "s2_count": 3,
+        "s1_per_1kw": 1.526,
+        "s2_per_1kw": 0.18,
+        "ratio_s2_over_s1": 0.12
+      },
+      "afilu_even": {
+        "s1_count": 0,
+        "s2_count": 9,
+        "s1_per_1kw": 0.0,
+        "s2_per_1kw": 0.539,
+        "ratio_s2_over_s1": 54.88
+      },
+      "zekhuta_merit": {
+        "s1_count": 10,
+        "s2_count": 19,
+        "s1_per_1kw": 1.388,
+        "s2_per_1kw": 1.137,
+        "ratio_s2_over_s1": 0.82
+      },
+      "gezeira_decree": {
+        "s1_count": 4,
+        "s2_count": 13,
+        "s1_per_1kw": 0.555,
+        "s2_per_1kw": 0.778,
+        "ratio_s2_over_s1": 1.4
+      },
+      "kappara_atone": {
+        "s1_count": 3,
+        "s2_count": 4,
+        "s1_per_1kw": 0.416,
+        "s2_per_1kw": 0.239,
+        "ratio_s2_over_s1": 0.59
+      }
+    },
+    "sla": {
+      "haza_see": {
+        "s1_count": 6,
+        "s2_count": 19,
+        "s1_per_1kw": 0.833,
+        "s2_per_1kw": 1.137,
+        "ratio_s2_over_s1": 1.36
+      },
+      "taman_there": {
+        "s1_count": 9,
+        "s2_count": 41,
+        "s1_per_1kw": 1.249,
+        "s2_per_1kw": 2.454,
+        "ratio_s2_over_s1": 1.96
+      },
+      "beram_however": {
+        "s1_count": 15,
+        "s2_count": 41,
+        "s1_per_1kw": 2.081,
+        "s2_per_1kw": 2.454,
+        "ratio_s2_over_s1": 1.18
+      },
+      "uleima_youth": {
+        "s1_count": 2,
+        "s2_count": 5,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.299,
+        "ratio_s2_over_s1": 1.08
+      },
+      "af_also": {
+        "s1_count": 1,
+        "s2_count": 4,
+        "s1_per_1kw": 0.139,
+        "s2_per_1kw": 0.239,
+        "ratio_s2_over_s1": 1.68
+      }
+    },
+    "greek": {
+      "legion": {
+        "s1_count": 4,
+        "s2_count": 2,
+        "s1_per_1kw": 0.555,
+        "s2_per_1kw": 0.12,
+        "ratio_s2_over_s1": 0.23
+      },
+      "sanhedrin": {
+        "s1_count": 3,
+        "s2_count": 9,
+        "s1_per_1kw": 0.416,
+        "s2_per_1kw": 0.539,
+        "ratio_s2_over_s1": 1.29
+      }
+    },
+    "hebraism": {
+      "shekhina": {
+        "s1_count": 15,
+        "s2_count": 23,
+        "s1_per_1kw": 2.081,
+        "s2_per_1kw": 1.377,
+        "ratio_s2_over_s1": 0.66
+      },
+      "nevua": {
+        "s1_count": 2,
+        "s2_count": 3,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.18,
+        "ratio_s2_over_s1": 0.66
+      },
+      "mitzva": {
+        "s1_count": 2,
+        "s2_count": 4,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.239,
+        "ratio_s2_over_s1": 0.87
+      },
+      "reshut": {
+        "s1_count": 2,
+        "s2_count": 5,
+        "s1_per_1kw": 0.278,
+        "s2_per_1kw": 0.299,
+        "ratio_s2_over_s1": 1.08
+      },
+      "halakha": {
+        "s1_count": 0,
+        "s2_count": 5,
+        "s1_per_1kw": 0.0,
+        "s2_per_1kw": 0.299,
+        "ratio_s2_over_s1": 30.93
+      }
+    }
+  },
+  "test_1b_audit_sample_size": 121
+}

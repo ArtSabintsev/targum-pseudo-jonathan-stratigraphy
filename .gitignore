@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/processed/grok_batches/
+data/processed/grok_adv_cache/
+data/processed/all_verses_stratified.json
