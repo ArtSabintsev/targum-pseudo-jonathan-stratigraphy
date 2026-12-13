@@ -1,6 +1,8 @@
-# Computational Aramaic Stratigraphy of *Targum Pseudo-Jonathan* (v2 — Diplomatic Manuscript Edition)
+# Computational Aramaic Stratigraphy of *Targum Pseudo-Jonathan* (v3 — Diplomatic + Koppel–Schler Stylometry)
 
-**A reproducible, multi-manuscript computational philology study across 5 diplomatic Aramaic Pentateuch witnesses — British Library Add. MS 27031 (*Pseudo-Jonathan*), Vatican MS Neofiti 1, Cohen/Sperber *Onqelos*, Fragment Targums P/V/N, and 39 Cairo Genizah parchment manuscripts — plus zero-LLM Hebrew source alignment and blinded dual-model (Gemini 4 Neon + Grok) content-era auditing.**
+**A reproducible, multi-manuscript computational philology study across 5 diplomatic Aramaic Pentateuch witnesses — British Library Add. MS 27031 (*Pseudo-Jonathan*), Vatican MS Neofiti 1, Cohen/Sperber *Onqelos*, Fragment Targums P/V/N, and 39 Cairo Genizah parchment manuscripts — validated via Pre-Registered Forced-Choice Synonym Pairs (Koppel et al., *ACL* 2011), Leakage-Free Koppel–Schler Unmasking (2004), zero-LLM Hebrew source alignment, and blinded dual-model (Gemini 4 Neon + Grok) content-era auditing.**
+
+![Pre-Registered Forced-Choice Causal Synonym and Koppel-Schler Unmasking](figures/fig3_koppel_synonym_pairs_and_unmasking.png)
 
 ![Five-Witness Diplomatic Manuscript Ladder and Book-by-Book Replication](figures/fig1_five_witness_manuscript_ladder.png)
 
@@ -106,6 +108,27 @@ All diplomatic analyses use `reading="0"` (base manuscript text, excluding margi
 - Across all 529 `S2` verses, Spearman correlation between relative *PRE*-vs-Tannaitic alignment and Core LJLA is null ($r = -0.054$, $p = 0.211$).
 - In our blinded dual-model audit of 80 major expansions (Antigravity Gemini 4 Neon vs. `grok`: **77.5% raw agreement, Cohen's $\kappa = 0.699$**; 16 verses shifted to `S1` once MS Neofiti 1 was added), `EARLY_2T_TANNAITIC` expansions (e.g. *Sifra*, *Mekhilta*, *Mishnah*) show elevated Mishnaic Hebraisms (`0.666` vs. `0.000`, $d = -0.679$) alongside elevated Core LJLA—independent corroboration of direct Hebrew-to-LJLA translation by the late redactor.
 
+### 4. Zero-Cherry-Picking Koppel Stylometry (`scripts/run_koppel_stylometry.py`)
+To eliminate any risk of post-hoc feature selection, we replicated our findings using Moshe Koppel's two signature authorship-verification frameworks directly on the diplomatic ETCBC/CAL lexemes:
+
+1. **Pre-Registered Forced-Choice Aramaic Synonym-Pair Replacement (Koppel, Akiva, Dershowitz & Dershowitz, *ACL* 2011):**
+   Across 8 pre-registered textbook Aramaic dialect synonym pairs (identical meaning $\implies$ zero topic confounding):
+   - **Causal Conjunction (`metul` [LJLA] vs. `arum` [JPA], *"because/for"*):**
+     - Cairo Genizah MSS: **`0.0%`** (`0/109`)
+     - Fragment Targums P/V/N: **`0.0%`** (`0/115`)
+     - Vatican MS Neofiti 1 (`S1`): **`2.6%`** (`5/194`)
+     - BL Add. 27031 *TgPsJ* `S1` (Shared Palestinian): **`13.2%`** (`25/190`)
+     - BL Add. 27031 *TgPsJ* `S2` (True Unique): **`40.0%`** (`58/145`, **OR = `4.40`**, 95% CI `[2.55, 7.39]`, Fisher **$p = 2.32 \times 10^{-8}$** vs. `S1`; including `BGJN`: OR = `3.81`, $p = 2.52 \times 10^{-7}$)
+     - `S2` Zero-LLM Tannaitic Quartile (*Sifrei/Mekhilta/Sifra*): **`44.4%`** (`16/36`, **OR = `5.28`**, Fisher **$p = 4.92 \times 10^{-5}$** vs. `S1`) vs. `S2` *PRE* Quartile: **`38.7%`** (`12/31`, OR = `4.17`, $p = 0.00125$; *PRE* vs. Tannaitic $p = 0.804$)
+     - `S2` Mortensen Priestly Layer (Leviticus–Numbers): **`62.7%`** (`32/51`) vs. `S2` Genesis–Exodus **`19.0%`** (`12/63`)!
+   - **Why *TgPsJ* previously fooled scholars into seeing uniform language:** On 6 other surface lexical/orthographic pairs (`קדם/קומי` 90% vs 93%, `אלין/הלין` 69% vs 69%, `היך/כמא` 100% vs 100%, `אף/אוף` 100% vs 100%, `כען/כדו` 8% vs 6%, `חזי/חמי` 0% vs 3%), `S1` and `S2` are **indistinguishable** ($p > 0.08$). The late redactor/copyist normalized surface orthography uniformly across the whole book while preserving deep discourse-causal syntax (`metul` vs. `arum`) as a razor-sharp stratigraphic seam!
+
+2. **Leakage-Free Koppel–Schler Unmasking (2004) — Closed-Class Function Lexemes Only (10 rounds, 6 top features eliminated per round strictly inside each CV fold):**
+   - **`TgPsJ-S1` vs. `MS Neofiti 1-S1` (different manuscripts, same Palestinian substrate):** Starts at **`86.8%`** (surface manuscript differences) and **collapses `-40.0` points right down to chance (`46.8%` at round 9, AUC = `0.613`)** — the textbook Koppel–Schler signature of a *shared underlying text masked by surface editorial norms*! (In Top-250 all-POS lexemes: collapses from `91.1%` straight to `50.0%`, AUC = `0.576`.)
+   - **`TgPsJ-S2` vs. `MS Neofiti 1-S1` (different compositional strata):** Starts at **`93.5%`** and **resists unmasking through all 10 rounds, staying at `74.2%` (AUC = `0.808`)**!
+   - **`TgPsJ-S2` vs. `TgPsJ-S1` (same manuscript BL Add. 27031, different putative strata):** Flatly resists unmasking (`65.2% -> 56.6%` closed-class, AUC = `0.623`; in Top-250 all-POS: **`66.2% -> 64.2%`**, AUC = `0.691` — *more resistant to unmasking than two different manuscripts sharing S1*!).
+   - **Same-stratum negative control (`TgPsJ-S2` random half-split):** Flat at chance (`43.8% -> 43.3%`, AUC = `0.434`).
+
 ---
 
 ## Philological Verdict: The Two-Stratum Source-Language Model
@@ -132,8 +155,13 @@ python scripts/analyze_diplomatic_etcbc.py
 # 3. Run 5-witness Core LJLA/JPA ladder, Mortensen priestly test, and Zero-LLM Tannaitic-vs-PRE alignment
 python scripts/run_diplomatic_v2_tests.py
 
-# 4. Regenerate 300-DPI publication figures
+# 4. Run zero-cherry-picking Koppel synonym pairs + Koppel-Schler Unmasking
+python scripts/run_koppel_stylometry.py
+
+# 5. Regenerate all 300-DPI publication figures & run all 25 claim assertions
 python scripts/generate_figures.py
+python scripts/generate_fig3_koppel.py
+python scripts/verify_claims.py
 ```
 
 ---

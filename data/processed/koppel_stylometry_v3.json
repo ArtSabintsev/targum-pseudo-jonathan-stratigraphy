@@ -1,0 +1,1400 @@
+{
+  "synonym_pairs_by_witness": {
+    "1_cairo_genizah": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 0,
+        "count_b": 109,
+        "total": 109,
+        "share_a": 0.0
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 0,
+        "count_b": 121,
+        "total": 121,
+        "share_a": 0.0
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 8,
+        "count_b": 54,
+        "total": 62,
+        "share_a": 0.129
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 19,
+        "count_b": 23,
+        "total": 42,
+        "share_a": 0.4524
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 6,
+        "count_b": 3,
+        "total": 9,
+        "share_a": 0.6667
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 73,
+        "count_b": 1,
+        "total": 74,
+        "share_a": 0.9865
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 64,
+        "count_b": 0,
+        "total": 64,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 12,
+        "count_b": 0,
+        "total": 12,
+        "share_a": 1.0
+      }
+    },
+    "2_fragment_targums": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 0,
+        "count_b": 115,
+        "total": 115,
+        "share_a": 0.0
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 0,
+        "count_b": 141,
+        "total": 141,
+        "share_a": 0.0
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 5,
+        "count_b": 77,
+        "total": 82,
+        "share_a": 0.061
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 14,
+        "count_b": 22,
+        "total": 36,
+        "share_a": 0.3889
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 35,
+        "count_b": 22,
+        "total": 57,
+        "share_a": 0.614
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 121,
+        "count_b": 13,
+        "total": 134,
+        "share_a": 0.903
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 72,
+        "count_b": 0,
+        "total": 72,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 9,
+        "count_b": 0,
+        "total": 9,
+        "share_a": 1.0
+      }
+    },
+    "3_neofiti1_s1": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 5,
+        "count_b": 189,
+        "total": 194,
+        "share_a": 0.0258
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 5,
+        "count_b": 229,
+        "total": 234,
+        "share_a": 0.0214
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 14,
+        "count_b": 116,
+        "total": 130,
+        "share_a": 0.1077
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 22,
+        "count_b": 38,
+        "total": 60,
+        "share_a": 0.3667
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 58,
+        "count_b": 24,
+        "total": 82,
+        "share_a": 0.7073
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 150,
+        "count_b": 1,
+        "total": 151,
+        "share_a": 0.9934
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 86,
+        "count_b": 0,
+        "total": 86,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 25,
+        "count_b": 0,
+        "total": 25,
+        "share_a": 1.0
+      }
+    },
+    "4_tgpsj_s1": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 25,
+        "count_b": 165,
+        "total": 190,
+        "share_a": 0.1316
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 25,
+        "count_b": 207,
+        "total": 232,
+        "share_a": 0.1078
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 0,
+        "count_b": 116,
+        "total": 116,
+        "share_a": 0.0
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 4,
+        "count_b": 47,
+        "total": 51,
+        "share_a": 0.0784
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 24,
+        "count_b": 11,
+        "total": 35,
+        "share_a": 0.6857
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 103,
+        "count_b": 12,
+        "total": 115,
+        "share_a": 0.8957
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 76,
+        "count_b": 0,
+        "total": 76,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 10,
+        "count_b": 0,
+        "total": 10,
+        "share_a": 1.0
+      }
+    },
+    "5_tgpsj_s2": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 58,
+        "count_b": 87,
+        "total": 145,
+        "share_a": 0.4
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 58,
+        "count_b": 126,
+        "total": 184,
+        "share_a": 0.3152
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 3,
+        "count_b": 86,
+        "total": 89,
+        "share_a": 0.0337
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 2,
+        "count_b": 30,
+        "total": 32,
+        "share_a": 0.0625
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 11,
+        "count_b": 5,
+        "total": 16,
+        "share_a": 0.6875
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 52,
+        "count_b": 4,
+        "total": 56,
+        "share_a": 0.9286
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 78,
+        "count_b": 0,
+        "total": 78,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 8,
+        "count_b": 0,
+        "total": 8,
+        "share_a": 1.0
+      }
+    },
+    "5a_tgpsj_s2_gen_exod": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 12,
+        "count_b": 51,
+        "total": 63,
+        "share_a": 0.1905
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 12,
+        "count_b": 82,
+        "total": 94,
+        "share_a": 0.1277
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 2,
+        "count_b": 48,
+        "total": 50,
+        "share_a": 0.04
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 0,
+        "count_b": 20,
+        "total": 20,
+        "share_a": 0.0
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 5,
+        "count_b": 3,
+        "total": 8,
+        "share_a": 0.625
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 37,
+        "count_b": 2,
+        "total": 39,
+        "share_a": 0.9487
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 29,
+        "count_b": 0,
+        "total": 29,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 3,
+        "count_b": 0,
+        "total": 3,
+        "share_a": 1.0
+      }
+    },
+    "5b_tgpsj_s2_lev_num": {
+      "because_metul_vs_arum": {
+        "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+        "count_a": 32,
+        "count_b": 19,
+        "total": 51,
+        "share_a": 0.6275
+      },
+      "because_metul_vs_all_jpa": {
+        "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+        "count_a": 32,
+        "count_b": 25,
+        "total": 57,
+        "share_a": 0.5614
+      },
+      "see_haza_vs_hama": {
+        "gloss": "to see (haza [SLA] vs hama [JPA])",
+        "count_a": 1,
+        "count_b": 21,
+        "total": 22,
+        "share_a": 0.0455
+      },
+      "now_kean_vs_kedu": {
+        "gloss": "now (kean [SLA] vs kedu [JPA])",
+        "count_a": 1,
+        "count_b": 9,
+        "total": 10,
+        "share_a": 0.1
+      },
+      "these_elein_vs_halein": {
+        "gloss": "these (elein [SLA] vs halein [JPA])",
+        "count_a": 4,
+        "count_b": 1,
+        "total": 5,
+        "share_a": 0.8
+      },
+      "before_qodam_vs_qamei": {
+        "gloss": "before (qodam [SLA] vs qamei [JPA])",
+        "count_a": 11,
+        "count_b": 1,
+        "total": 12,
+        "share_a": 0.9167
+      },
+      "like_heikh_vs_kema": {
+        "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+        "count_a": 26,
+        "count_b": 0,
+        "total": 26,
+        "share_a": 1.0
+      },
+      "also_af_vs_of": {
+        "gloss": "also (af [SLA] vs of [JPA])",
+        "count_a": 1,
+        "count_b": 0,
+        "total": 1,
+        "share_a": 1.0
+      }
+    }
+  },
+  "synonym_tests_s2_vs_s1": {
+    "because_metul_vs_arum": {
+      "gloss": "because/for (metul [LJLA] vs arum [JPA])",
+      "s1_share_a": 0.1316,
+      "s1_n": "25/190",
+      "s2_share_a": 0.4,
+      "s2_n": "58/145",
+      "odds_ratio": 4.4,
+      "ci95": [
+        2.548,
+        7.39
+      ],
+      "fisher_p": 2.315e-08
+    },
+    "because_metul_vs_all_jpa": {
+      "gloss": "because/for (metul [LJLA] vs arum+begin [JPA])",
+      "s1_share_a": 0.1078,
+      "s1_n": "25/232",
+      "s2_share_a": 0.3152,
+      "s2_n": "58/184",
+      "odds_ratio": 3.811,
+      "ci95": [
+        2.248,
+        6.298
+      ],
+      "fisher_p": 2.519e-07
+    },
+    "see_haza_vs_hama": {
+      "gloss": "to see (haza [SLA] vs hama [JPA])",
+      "s1_share_a": 0.0,
+      "s1_n": "0/116",
+      "s2_share_a": 0.0337,
+      "s2_n": "3/89",
+      "odds_ratio": "inf",
+      "ci95": [
+        0.481,
+        184.921
+      ],
+      "fisher_p": 0.08026
+    },
+    "now_kean_vs_kedu": {
+      "gloss": "now (kean [SLA] vs kedu [JPA])",
+      "s1_share_a": 0.0784,
+      "s1_n": "4/51",
+      "s2_share_a": 0.0625,
+      "s2_n": "2/32",
+      "odds_ratio": 0.783,
+      "ci95": [
+        0.173,
+        4.335
+      ],
+      "fisher_p": 1.0
+    },
+    "these_elein_vs_halein": {
+      "gloss": "these (elein [SLA] vs halein [JPA])",
+      "s1_share_a": 0.6857,
+      "s1_n": "24/35",
+      "s2_share_a": 0.6875,
+      "s2_n": "11/16",
+      "odds_ratio": 1.008,
+      "ci95": [
+        0.286,
+        3.372
+      ],
+      "fisher_p": 1.0
+    },
+    "before_qodam_vs_qamei": {
+      "gloss": "before (qodam [SLA] vs qamei [JPA])",
+      "s1_share_a": 0.8957,
+      "s1_n": "103/115",
+      "s2_share_a": 0.9286,
+      "s2_n": "52/56",
+      "odds_ratio": 1.515,
+      "ci95": [
+        0.456,
+        4.351
+      ],
+      "fisher_p": 0.5851
+    },
+    "like_heikh_vs_kema": {
+      "gloss": "like/as (heikh/heikhma [LJLA] vs kema [JPA])",
+      "s1_share_a": 1.0,
+      "s1_n": "76/76",
+      "s2_share_a": 1.0,
+      "s2_n": "78/78",
+      "odds_ratio": "inf",
+      "ci95": [
+        0.02,
+        52.375
+      ],
+      "fisher_p": 1.0
+    },
+    "also_af_vs_of": {
+      "gloss": "also (af [SLA] vs of [JPA])",
+      "s1_share_a": 1.0,
+      "s1_n": "10/10",
+      "s2_share_a": 1.0,
+      "s2_n": "8/8",
+      "odds_ratio": "inf",
+      "ci95": [
+        0.014,
+        45.225
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "synonym_tests_s2_vs_neofiti1": {
+    "because_metul_vs_arum": {
+      "neo_share_a": 0.0258,
+      "s2_share_a": 0.4,
+      "odds_ratio": 25.2,
+      "ci95": [
+        9.271,
+        57.234
+      ],
+      "fisher_p": 1.353e-19
+    },
+    "because_metul_vs_all_jpa": {
+      "neo_share_a": 0.0214,
+      "s2_share_a": 0.3152,
+      "odds_ratio": 21.083,
+      "ci95": [
+        7.84,
+        47.495
+      ],
+      "fisher_p": 6.545e-18
+    },
+    "see_haza_vs_hama": {
+      "neo_share_a": 0.1077,
+      "s2_share_a": 0.0337,
+      "odds_ratio": 0.289,
+      "ci95": [
+        0.098,
+        1.079
+      ],
+      "fisher_p": 0.06922
+    },
+    "now_kean_vs_kedu": {
+      "neo_share_a": 0.3667,
+      "s2_share_a": 0.0625,
+      "odds_ratio": 0.115,
+      "ci95": [
+        0.035,
+        0.563
+      ],
+      "fisher_p": 0.001186
+    },
+    "these_elein_vs_halein": {
+      "neo_share_a": 0.7073,
+      "s2_share_a": 0.6875,
+      "odds_ratio": 0.91,
+      "ci95": [
+        0.286,
+        2.685
+      ],
+      "fisher_p": 1.0
+    },
+    "before_qodam_vs_qamei": {
+      "neo_share_a": 0.9934,
+      "s2_share_a": 0.9286,
+      "odds_ratio": 0.087,
+      "ci95": [
+        0.018,
+        0.758
+      ],
+      "fisher_p": 0.01965
+    },
+    "like_heikh_vs_kema": {
+      "neo_share_a": 1.0,
+      "s2_share_a": 1.0,
+      "odds_ratio": "inf",
+      "ci95": [
+        0.018,
+        46.286
+      ],
+      "fisher_p": 1.0
+    },
+    "also_af_vs_of": {
+      "neo_share_a": 1.0,
+      "s2_share_a": 1.0,
+      "odds_ratio": "inf",
+      "ci95": [
+        0.006,
+        18.129
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "synonym_tests_s1_vs_neofiti1": {
+    "because_metul_vs_arum": {
+      "neo_share_a": 0.0258,
+      "s1_share_a": 0.1316,
+      "odds_ratio": 5.727,
+      "ci95": [
+        2.064,
+        13.655
+      ],
+      "fisher_p": 9.43e-05
+    },
+    "because_metul_vs_all_jpa": {
+      "neo_share_a": 0.0214,
+      "s1_share_a": 0.1078,
+      "odds_ratio": 5.531,
+      "ci95": [
+        2.002,
+        13.133
+      ],
+      "fisher_p": 0.0001141
+    },
+    "see_haza_vs_hama": {
+      "neo_share_a": 0.1077,
+      "s1_share_a": 0.0,
+      "odds_ratio": 0.0,
+      "ci95": [
+        0.002,
+        0.585
+      ],
+      "fisher_p": 0.0001108
+    },
+    "now_kean_vs_kedu": {
+      "neo_share_a": 0.3667,
+      "s1_share_a": 0.0784,
+      "odds_ratio": 0.147,
+      "ci95": [
+        0.054,
+        0.486
+      ],
+      "fisher_p": 0.0003081
+    },
+    "these_elein_vs_halein": {
+      "neo_share_a": 0.7073,
+      "s1_share_a": 0.6857,
+      "odds_ratio": 0.903,
+      "ci95": [
+        0.383,
+        2.076
+      ],
+      "fisher_p": 0.8282
+    },
+    "before_qodam_vs_qamei": {
+      "neo_share_a": 0.9934,
+      "s1_share_a": 0.8957,
+      "odds_ratio": 0.057,
+      "ci95": [
+        0.015,
+        0.457
+      ],
+      "fisher_p": 0.0002463
+    },
+    "like_heikh_vs_kema": {
+      "neo_share_a": 1.0,
+      "s1_share_a": 1.0,
+      "odds_ratio": "inf",
+      "ci95": [
+        0.017,
+        45.114
+      ],
+      "fisher_p": 1.0
+    },
+    "also_af_vs_of": {
+      "neo_share_a": 1.0,
+      "s1_share_a": 1.0,
+      "odds_ratio": "inf",
+      "ci95": [
+        0.008,
+        22.154
+      ],
+      "fisher_p": 1.0
+    }
+  },
+  "unmasking_closed_class": {
+    "tgpsj_s2_vs_tgpsj_s1": {
+      "n_chunks_per_class": 46,
+      "n_initial_features": 193,
+      "eliminate_per_round_total": 6,
+      "accuracy_curve": [
+        0.6515,
+        0.6404,
+        0.6076,
+        0.6304,
+        0.6298,
+        0.6187,
+        0.6199,
+        0.5877,
+        0.6743,
+        0.5655
+      ],
+      "start_acc": 0.6515,
+      "end_acc": 0.5655,
+      "auc_under_curve": 0.6226,
+      "slope_total_drop": 0.086,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "hjk_advb",
+            ">pjlw_conj",
+            "k>jlw_conj"
+          ],
+          "dropped_neg": [
+            "hdn_pron",
+            ">rwm_conj",
+            "qdm_prep"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "k_prep",
+            "xzwr_advb",
+            "<jlwj_prep"
+          ],
+          "dropped_neg": [
+            "h>_intj",
+            "hnwn_pron",
+            ">nh_pron"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            ">w_conj",
+            "txwt_prep",
+            "xbl_intj"
+          ],
+          "dropped_neg": [
+            "lxwd_advb",
+            "<dl>_conj",
+            "qwmj_prep"
+          ]
+        }
+      ]
+    },
+    "tgpsj_s1_vs_neofiti1_s1": {
+      "n_chunks_per_class": 49,
+      "n_initial_features": 191,
+      "eliminate_per_round_total": 6,
+      "accuracy_curve": [
+        0.8684,
+        0.7353,
+        0.7047,
+        0.6126,
+        0.5811,
+        0.5821,
+        0.5011,
+        0.5716,
+        0.5,
+        0.4684
+      ],
+      "start_acc": 0.8684,
+      "end_acc": 0.4684,
+      "auc_under_curve": 0.6125,
+      "slope_total_drop": 0.4,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "hnwn_pron",
+            "qwbl_prep",
+            "hhw>_pron"
+          ],
+          "dropped_neg": [
+            ">nwn_pron",
+            "jt_prep",
+            "klwqbl_prep"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "kd_conj",
+            "hkdjn_advb",
+            "qwmj_prep"
+          ],
+          "dropped_neg": [
+            "<l_conj",
+            "b>pj_prep",
+            "bgw_prep"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "mvwl_conj",
+            "bkn_advb",
+            "kn_advb"
+          ],
+          "dropped_neg": [
+            "k<n_advb",
+            "d_conj",
+            "mn_pron"
+          ]
+        }
+      ]
+    },
+    "tgpsj_s2_vs_neofiti1_s1": {
+      "n_chunks_per_class": 46,
+      "n_initial_features": 200,
+      "eliminate_per_round_total": 6,
+      "accuracy_curve": [
+        0.9351,
+        0.9023,
+        0.8807,
+        0.848,
+        0.7819,
+        0.7503,
+        0.7626,
+        0.7509,
+        0.7304,
+        0.7415
+      ],
+      "start_acc": 0.9351,
+      "end_acc": 0.7415,
+      "auc_under_curve": 0.8084,
+      "slope_total_drop": 0.1936,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "hnwn_pron",
+            "mvwl_conj",
+            ">lhn_conj"
+          ],
+          "dropped_neg": [
+            ">nwn_pron",
+            ">nh_pron",
+            "klwqbl_prep"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "qwbl_prep",
+            "hhw>_pron",
+            "hjk_advb"
+          ],
+          "dropped_neg": [
+            "hdn_pron",
+            "qdm_prep",
+            "h>_intj"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "bgjn_conj",
+            "<d_conj",
+            "hkdjn_advb"
+          ],
+          "dropped_neg": [
+            "<dl>_conj",
+            "mh_pron",
+            "b>pj_prep"
+          ]
+        }
+      ]
+    },
+    "negative_control_s2_split": {
+      "n_chunks_per_class": 23,
+      "n_initial_features": 165,
+      "eliminate_per_round_total": 6,
+      "accuracy_curve": [
+        0.4378,
+        0.4156,
+        0.3889,
+        0.3867,
+        0.4111,
+        0.4778,
+        0.48,
+        0.48,
+        0.4311,
+        0.4333
+      ],
+      "start_acc": 0.4378,
+      "end_acc": 0.4333,
+      "auc_under_curve": 0.4342,
+      "slope_total_drop": 0.0045,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            ">nt_pron",
+            "djl_pron",
+            ">lw_conj"
+          ],
+          "dropped_neg": [
+            "gw_prep",
+            "hkdjn_advb",
+            "mvwl_prep"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "hdn_pron",
+            "bgjn_conj",
+            "hnwn_pron"
+          ],
+          "dropped_neg": [
+            "djd_pron",
+            "<m_prep",
+            "mvwl_conj"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "dnh_pron",
+            "kljwm_advb",
+            "blxwdj_prep"
+          ],
+          "dropped_neg": [
+            "hjk_prep",
+            "xbl_intj",
+            "bjn_prep"
+          ]
+        }
+      ]
+    },
+    "mortensen_s2_levnum_vs_genex": {
+      "n_chunks_per_class": 21,
+      "n_initial_features": 142,
+      "eliminate_per_round_total": 6,
+      "accuracy_curve": [
+        0.5528,
+        0.6917,
+        0.525,
+        0.5556,
+        0.575,
+        0.5222,
+        0.5,
+        0.5028,
+        0.4972,
+        0.45
+      ],
+      "start_acc": 0.5528,
+      "end_acc": 0.45,
+      "auc_under_curve": 0.5372,
+      "slope_total_drop": 0.1028,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "mvwl_conj",
+            "hjk_advb",
+            "mvwl_prep"
+          ],
+          "dropped_neg": [
+            "bgjn_prep",
+            "qdm_prep",
+            "<m_prep"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            ">w_conj",
+            "lxwd_advb",
+            "brm_conj"
+          ],
+          "dropped_neg": [
+            "h>_intj",
+            "bb<w_intj",
+            "kdw_advb"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "xzwr_advb",
+            ">jlwlj_conj",
+            "hjkmh_conj"
+          ],
+          "dropped_neg": [
+            ">rwm_conj",
+            "bgjn_conj",
+            "hw>_pron"
+          ]
+        }
+      ]
+    }
+  },
+  "unmasking_top250_allpos": {
+    "tgpsj_s2_vs_tgpsj_s1": {
+      "n_chunks_per_class": 43,
+      "n_initial_features": 250,
+      "eliminate_per_round_total": 10,
+      "accuracy_curve": [
+        0.6621,
+        0.732,
+        0.7444,
+        0.7314,
+        0.719,
+        0.6634,
+        0.6392,
+        0.6641,
+        0.7105,
+        0.6418
+      ],
+      "start_acc": 0.6621,
+      "end_acc": 0.6418,
+      "auc_under_curve": 0.6908,
+      "slope_total_drop": 0.0203,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "hjk_advb",
+            "<sr_unknown",
+            "hhw>_pron",
+            ">wrx_subs",
+            "trjn_unknown"
+          ],
+          "dropped_neg": [
+            "qdm_prep",
+            "<jn_subs",
+            "ntn_verb",
+            "kxdh_advb",
+            "prj_subs"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "pwlxn_subs",
+            "mvwl_conj",
+            "v<w_subs",
+            "ylj_verb",
+            "myrjm_nmpr"
+          ],
+          "dropped_neg": [
+            "cbv_subs",
+            "qdwc_subs",
+            "<lm_subs",
+            "xbr_subs",
+            "lxwd_advb"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "jtb_verb",
+            "hdr_verb",
+            "cmc_subs",
+            "bzmn_prep",
+            "cbq_verb"
+          ],
+          "dropped_neg": [
+            "djn_subs",
+            "<nj_verb",
+            ">n_conj",
+            "qwrbn_subs",
+            "nbj_subs"
+          ]
+        }
+      ]
+    },
+    "tgpsj_s1_vs_neofiti1_s1": {
+      "n_chunks_per_class": 45,
+      "n_initial_features": 250,
+      "eliminate_per_round_total": 10,
+      "accuracy_curve": [
+        0.9111,
+        0.6444,
+        0.6,
+        0.5333,
+        0.5333,
+        0.5556,
+        0.4889,
+        0.4556,
+        0.5333,
+        0.5
+      ],
+      "start_acc": 0.9111,
+      "end_acc": 0.5,
+      "auc_under_curve": 0.5755,
+      "slope_total_drop": 0.4111,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "jjj_nmpr",
+            "jcr>l_nmpr",
+            "hnwn_pron",
+            "qwbl_prep",
+            "khn_subs"
+          ],
+          "dropped_neg": [
+            "jfr>l_nmpr",
+            ">nwn_pron",
+            "jwj_subs",
+            "xzr_verb",
+            "b>pj_prep"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            ">n_conj",
+            "mvwl_conj",
+            "hjk_prep",
+            "rcj<_adjv",
+            "hkdjn_advb"
+          ],
+          "dropped_neg": [
+            "k<n_advb",
+            "klwqbl_prep",
+            "pqwd_subs",
+            "brk_verb",
+            "c<h_subs"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "tmh_advb",
+            "cbv_subs",
+            "<d_conj",
+            "kwn_verb",
+            "kn_advb"
+          ],
+          "dropped_neg": [
+            "jt_prep",
+            "xkjm_adjv",
+            "hdn_pron",
+            "bgw_prep",
+            "cm<_verb"
+          ]
+        }
+      ]
+    },
+    "tgpsj_s2_vs_neofiti1_s1": {
+      "n_chunks_per_class": 43,
+      "n_initial_features": 250,
+      "eliminate_per_round_total": 10,
+      "accuracy_curve": [
+        0.9889,
+        0.8366,
+        0.734,
+        0.698,
+        0.6863,
+        0.7098,
+        0.7209,
+        0.6863,
+        0.581,
+        0.5817
+      ],
+      "start_acc": 0.9889,
+      "end_acc": 0.5817,
+      "auc_under_curve": 0.7223,
+      "slope_total_drop": 0.4072,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "jjj_nmpr",
+            "jcr>l_nmpr",
+            "hnwn_pron",
+            "mvwl_conj",
+            "hhw>_pron"
+          ],
+          "dropped_neg": [
+            "jfr>l_nmpr",
+            ">nwn_pron",
+            "jwj_subs",
+            "xzr_verb",
+            "vb_adjv"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "qwbl_prep",
+            "hjk_advb",
+            "khn_subs",
+            "kd_conj",
+            "k_prep"
+          ],
+          "dropped_neg": [
+            "hdn_pron",
+            "npc_subs",
+            "klwqbl_prep",
+            "qdm_prep",
+            "kdjn_advb"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            ">lhn_conj",
+            "mwt_verb",
+            "jwm_subs",
+            "glj_verb",
+            "tmh_advb"
+          ],
+          "dropped_neg": [
+            "lgw_prep",
+            "b>pj_prep",
+            "pqwd_subs",
+            ">nh_pron",
+            ">ljn_pron"
+          ]
+        }
+      ]
+    },
+    "negative_control_s2_split": {
+      "n_chunks_per_class": 21,
+      "n_initial_features": 250,
+      "eliminate_per_round_total": 10,
+      "accuracy_curve": [
+        0.4722,
+        0.4972,
+        0.475,
+        0.4028,
+        0.4778,
+        0.4306,
+        0.4528,
+        0.475,
+        0.425,
+        0.4722
+      ],
+      "start_acc": 0.4722,
+      "end_acc": 0.4722,
+      "auc_under_curve": 0.4581,
+      "slope_total_drop": 0.0,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            ">wxrn_pron",
+            "jrx_subs",
+            "ylj_verb",
+            "xwlq_subs",
+            "npq_verb"
+          ],
+          "dropped_neg": [
+            "qwbl_prep",
+            ">pjn_subs",
+            "mjjn_subs",
+            ">wrx_subs",
+            "<sq_subs"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "qdm_prep",
+            "rb_subs",
+            "cmc_subs",
+            "svr_subs",
+            "qwrbn_subs"
+          ],
+          "dropped_neg": [
+            "mn_conj",
+            ">nt_pron",
+            "twb_verb",
+            "swbr_verb",
+            "mcrj_subs"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "jd_subs",
+            ">r<_subs",
+            "plx_verb",
+            "ckjnh_subs",
+            "xd_subs"
+          ],
+          "dropped_neg": [
+            "gzr_verb",
+            "ydjq_adjv",
+            ">lh_subs",
+            "hj>_pron",
+            "npl_verb"
+          ]
+        }
+      ]
+    },
+    "mortensen_s2_levnum_vs_genex": {
+      "n_chunks_per_class": 22,
+      "n_initial_features": 250,
+      "eliminate_per_round_total": 10,
+      "accuracy_curve": [
+        0.8639,
+        0.7944,
+        0.7972,
+        0.7556,
+        0.7333,
+        0.7333,
+        0.7333,
+        0.6889,
+        0.6194,
+        0.6639
+      ],
+      "start_acc": 0.8639,
+      "end_acc": 0.6639,
+      "auc_under_curve": 0.7383,
+      "slope_total_drop": 0.2,
+      "eliminated_first_3_rounds_fold0": [
+        {
+          "round": 0,
+          "dropped_pos": [
+            "jcr>l_nmpr",
+            "mch_nmpr",
+            "khn_subs",
+            "b<l_subs",
+            ">w_conj"
+          ],
+          "dropped_neg": [
+            "cnh_subs",
+            "hdr_verb",
+            ">brhm_nmpr",
+            "bjr>dcb<_nmpr",
+            "<cw_nmpr"
+          ]
+        },
+        {
+          "round": 1,
+          "dropped_pos": [
+            "rb_adjv",
+            "mdjnj_adjv",
+            "mvwl_prep",
+            "mvwl_conj",
+            ">kl_verb"
+          ],
+          "dropped_neg": [
+            "zmn_subs",
+            "tmh_advb",
+            "tnj_verb",
+            "myrjm_nmpr",
+            "nxt_verb"
+          ]
+        },
+        {
+          "round": 2,
+          "dropped_pos": [
+            "qrb_verb",
+            "brm_conj",
+            "m>kl_subs",
+            "mcrj_subs",
+            "ms>b_adjv"
+          ],
+          "dropped_neg": [
+            "jtb_verb",
+            "jhb_verb",
+            "mdrc_subs",
+            ">jpwpdjn_subs",
+            "rb_subs"
+          ]
+        }
+      ]
+    }
+  },
+  "zero_llm_sifra_tannaitic_vs_pre_causal_synonym": {
+    "n_tannaitic_with_sifra": 3078,
+    "n_sifra_added": 17,
+    "n_pre": 654,
+    "quartile_n": 132,
+    "s1_metul_share": 0.1316,
+    "s1_counts": "25/190",
+    "tannaitic_q1_metul_share": 0.4444,
+    "tannaitic_q1_counts": "16/36",
+    "tannaitic_q1_vs_s1": {
+      "odds_ratio": 5.28,
+      "ci95": [
+        2.417,
+        11.291
+      ],
+      "fisher_p": 4.922e-05
+    },
+    "pre_q4_metul_share": 0.3871,
+    "pre_q4_counts": "12/31",
+    "pre_q4_vs_s1": {
+      "odds_ratio": 4.168,
+      "ci95": [
+        1.826,
+        9.48
+      ],
+      "fisher_p": 0.001251
+    },
+    "pre_q4_vs_tannaitic_q1": {
+      "odds_ratio": 0.789,
+      "ci95": [
+        0.304,
+        2.083
+      ],
+      "fisher_p": 0.8042
+    }
+  }
+}
