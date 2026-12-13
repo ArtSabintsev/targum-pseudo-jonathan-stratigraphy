@@ -1,20 +1,15 @@
 #!/usr/bin/env python3
 """
-v3 Publication-Hardening Suite (Zero-Cherry-Picking Stylometry):
-Speaks directly in Moshe Koppel's methodological framework on the 5 diplomatic
-ETCBC/CAL Targum witnesses (BL Add. MS 27031, Vatican MS Neofiti 1, Cohen/Sperber
-Onqelos, Fragment Targums P/V/N, and 39 Cairo Genizah parchment MSS):
-
-  1. Pre-Registered Forced-Choice Aramaic Synonym-Pair Analysis (Koppel et al., ACL 2011):
+Zero-Cherry-Picking Stylometry on Five Diplomatic Aramaic Witnesses:
+  1. Pre-Registered Forced-Choice Aramaic Synonym-Pair Analysis (following Koppel et al., ACL 2011):
      Tests 8 classic textbook Aramaic dialect synonym pairs (zero post-hoc feature selection;
      topic confounding is mathematically eliminated because both members share identical meaning).
-  2. Koppel-Schler Unmasking (2004):
-     10-round iterative feature-elimination curves over equal-length 400-lexeme chunks using
-     ONLY closed-class + top-250 most frequent Aramaic function/morphological lexemes (zero
-     hand-picked diagnostic lists!), with explicit same-stratum negative control.
-  3. Full Tannaitic Hebrew Reference (adding Sifra for Leviticus alongside Mekhilta & Sifrei)
-     vs. 8th-9th c. Pirkei DeRabbi Eliezer, tested on Pre-Registered Causal Synonym Choice
-     (MVWL vs >RWM) inside S2 True Unique TgPsJ (100% zero-LLM!).
+  2. Iterative Feature-Elimination / Unmasking (following Koppel & Schler, 2004):
+     10-round strictly in-fold feature elimination over equal-length chunks using ONLY
+     closed-class function lexemes or top-250 most frequent lexemes, with same-stratum
+     negative control.
+  3. Full Tannaitic Hebrew Reference (Sifrei, Mekhilta, Sifra) vs. 8th-9th c. Pirkei DeRabbi
+     Eliezer, tested on Pre-Registered Causal Synonym Choice (metul vs. arum) inside S2.
 """
 import json
 import math
@@ -426,7 +421,7 @@ def main():
         "unmasking_top250_allpos": unmasking_top250,
         "zero_llm_sifra_tannaitic_vs_pre_causal_synonym": zero_llm_synonym_test,
     }
-    out_path = os.path.join(OUT_DIR, "koppel_stylometry_v3.json")
+    out_path = os.path.join(OUT_DIR, "synonym_and_unmasking_results.json")
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=2)
 

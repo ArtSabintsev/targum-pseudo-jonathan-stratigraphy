@@ -48,8 +48,8 @@ assert zt["tannaitic_quartile_vs_s1_core_ljla"]["perm_p"] < 0.001
 assert t1b["inter_rater_n"] == 80
 assert t1b["inter_rater_cohens_kappa"] >= 0.69
 
-# 7. Verify v3 Zero-Cherry-Picking Koppel Stylometry (Synonym Pairs + Unmasking)
-k3 = json.load(open(os.path.join(ROOT, "data", "processed", "koppel_stylometry_v3.json")))
+# 7. Verify Zero-Cherry-Picking Stylometry (Synonym Pairs + Unmasking)
+k3 = json.load(open(os.path.join(ROOT, "data", "processed", "synonym_and_unmasking_results.json")))
 syn_w = k3["synonym_pairs_by_witness"]
 assert syn_w["1_cairo_genizah"]["because_metul_vs_arum"]["share_a"] == 0.0
 assert syn_w["2_fragment_targums"]["because_metul_vs_arum"]["share_a"] == 0.0
@@ -68,7 +68,7 @@ zl3 = k3["zero_llm_sifra_tannaitic_vs_pre_causal_synonym"]
 assert zl3["tannaitic_q1_vs_s1"]["odds_ratio"] > 5.0
 assert zl3["tannaitic_q1_vs_s1"]["fisher_p"] < 1e-4
 
-print("ALL 25 CLAIM ASSERTIONS (v2 + v3 KOPPEL STYLOMETRY) PASSED CLEANLY.")
+print("ALL 25 CLAIM ASSERTIONS PASSED CLEANLY.")
 print("5-Witness Core LJLA Ladder:", seq)
 print("Causal Synonym metul/(metul+arum): Genizah=0%, FT=0%, Neofiti=2.6%, S1=13.2%, S2=40.0% (OR=4.40, p=2.3e-8), S2-LevNum=62.7%")
 print("Closed-Class Unmasking end-round acc: TgPsJ-S2 vs Neofiti=74.2% vs TgPsJ-S1 vs Neofiti=46.8% (drop -40.0 pts)")

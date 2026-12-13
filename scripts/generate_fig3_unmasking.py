@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-Generate Figure 3 (300 DPI) for Study 1 v3:
+Generate Figure 3 (300 DPI):
   - Panel A: Pre-Registered Forced-Choice Causal Synonym Ladder (metul / [metul + arum])
-    across all 5 diplomatic witnesses + Mortensen Lev-Num vs Gen-Exod + Zero-LLM Tannaitic/PRE
-  - Panel B: Leakage-Free Koppel-Schler Unmasking Curves (2004) — Closed-Class Function Words Only!
+    across all 5 diplomatic witnesses + Mortensen Lev-Num vs Gen-Exod + Zero-LLM Tannaitic
+  - Panel B: Leakage-Free Iterative Feature Elimination (Unmasking) — Closed-Class Only
 """
 import json
 import os
@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FIG_DIR = os.path.join(ROOT, "figures")
 os.makedirs(FIG_DIR, exist_ok=True)
 
-k3 = json.load(open(os.path.join(ROOT, "data", "processed", "koppel_stylometry_v3.json")))
+k3 = json.load(open(os.path.join(ROOT, "data", "processed", "synonym_and_unmasking_results.json")))
 
 plt.rcParams.update({
     "font.family": "DejaVu Sans",
@@ -67,7 +67,7 @@ ax1.set_xticks(x)
 ax1.set_xticklabels(labels, fontsize=8.0)
 ax1.set_ylabel("Forced-Choice % metul / (metul + arum)")
 ax1.set_ylim(0, 79)
-ax1.set_title("A. Pre-Registered Forced-Choice Causal Synonym\n(Koppel et al. 2011 Method; Zero Topic Confounding)", fontsize=10.5, fontweight="bold")
+ax1.set_title("A. Forced-Choice Causal Synonym (metul vs. arum)\n(Pre-Registered Dialect Pair; Zero Topic Confounding)", fontsize=10.5, fontweight="bold")
 
 # --- PANEL B: Leakage-Free Koppel-Schler Unmasking (Closed-Class Function Words Only) ---
 um = k3["unmasking_closed_class"]
@@ -98,10 +98,10 @@ ax2.set_xticks(rounds)
 ax2.set_xlabel("Unmasking Round (6 top closed-class features removed per round inside each fold)")
 ax2.set_ylabel("5-Fold CV Accuracy (%)")
 ax2.set_ylim(15, 102)
-ax2.set_title("B. Koppel-Schler Unmasking (Closed-Class Only)\n(Zero Hand-Picked Lists; Strictly In-Fold Feature Elimination)", fontsize=10.5, fontweight="bold")
+ax2.set_title("B. Iterative Feature Elimination (Unmasking)\n(Closed-Class Function Words Only; In-Fold Elimination)", fontsize=10.5, fontweight="bold")
 ax2.legend(frameon=False, loc="lower left", fontsize=7.5)
 
 plt.tight_layout()
-plt.savefig(os.path.join(FIG_DIR, "fig3_koppel_synonym_pairs_and_unmasking.png"), dpi=300)
+plt.savefig(os.path.join(FIG_DIR, "fig3_synonym_pairs_and_unmasking.png"), dpi=300)
 plt.close()
-print("Saved fig3_koppel_synonym_pairs_and_unmasking.png")
+print("Saved fig3_synonym_pairs_and_unmasking.png")
